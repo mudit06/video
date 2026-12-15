@@ -1,0 +1,272 @@
+{
+"id": "N13",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 1.84,
+"para": 0,
+"text": "That's real, more or less."
+},
+{
+"n": 21,
+"s": 2.31,
+"e": 9.64,
+"para": 0,
+"text": "The price of a pan went from about twenty cents to around fi"
+},
+{
+"n": 10,
+"s": 10.11,
+"e": 14.3,
+"para": 0,
+"text": "And he became California's first millionaire, without diggin"
+},
+{
+"n": 21,
+"s": 15.21,
+"e": 24.28,
+"para": 1,
+"text": "Within a year, tens of thousands of people pour into Califor"
+},
+{
+"n": 18,
+"s": 24.75,
+"e": 30.76,
+"para": 1,
+"text": "San Francisco goes from a village of about a thousand people"
+},
+{
+"n": 6,
+"s": 31.23,
+"e": 32.75,
+"para": 1,
+"text": "Eggs sell for a dollar each."
+},
+{
+"n": 14,
+"s": 33.22,
+"e": 37.6,
+"para": 1,
+"text": "Ships are abandoned in the bay because their crews run off t"
+},
+{
+"n": 7,
+"s": 38.51,
+"e": 40.687,
+"para": 2,
+"text": "Most of the miners never get rich."
+},
+{
+"n": 10,
+"s": 41.157,
+"e": 44.107,
+"para": 2,
+"text": "The people who do are the ones selling them things."
+},
+{
+"n": 1,
+"s": 44.577,
+"e": 45.247,
+"para": 2,
+"text": "Shovels."
+},
+{
+"n": 1,
+"s": 45.717,
+"e": 46.327,
+"para": 2,
+"text": "Food."
+},
+{
+"n": 2,
+"s": 46.797,
+"e": 47.777,
+"para": 2,
+"text": "Hotel beds."
+},
+{
+"n": 22,
+"s": 48.247,
+"e": 56.357,
+"para": 2,
+"text": "And a cloth merchant called Levi Strauss, who later makes tr"
+},
+{
+"n": 15,
+"s": 57.267,
+"e": 61.847,
+"para": 3,
+"text": "And then, three years later, it happens again on the other s"
+},
+{
+"n": 4,
+"s": 62.757,
+"e": 63.757,
+"para": 4,
+"text": "Look at this map."
+},
+{
+"n": 1,
+"s": 64.227,
+"e": 65.397,
+"para": 4,
+"text": "1851."
+},
+{
+"n": 2,
+"s": 65.867,
+"e": 67.407,
+"para": 4,
+"text": "Victoria, Australia."
+},
+{
+"n": 7,
+"s": 67.877,
+"e": 70.417,
+"para": 4,
+"text": "Gold is found near Ballarat and Bendigo."
+},
+{
+"n": 9,
+"s": 70.887,
+"e": 75.407,
+"para": 4,
+"text": "And within a decade, Victoria's population grows about seven"
+},
+{
+"n": 13,
+"s": 75.877,
+"e": 79.927,
+"para": 4,
+"text": "Melbourne becomes, for a while, one of the richest cities on"
+},
+{
+"n": 28,
+"s": 80.397,
+"e": 92.527,
+"para": 4,
+"text": "The miners there even fight a battle over their licence fees"
+},
+{
+"n": 3,
+"s": 93.437,
+"e": 94.547,
+"para": 5,
+"text": "Then New Zealand."
+},
+{
+"n": 11,
+"s": 95.017,
+"e": 99.707,
+"para": 5,
+"text": "Then the Klondike, in the frozen north of Canada, in 1896."
+},
+{
+"n": 7,
+"s": 100.617,
+"e": 102.377,
+"para": 6,
+"text": "And then the biggest of them all."
+},
+{
+"n": 1,
+"s": 102.847,
+"e": 104.087,
+"para": 6,
+"text": "1886."
+},
+{
+"n": 8,
+"s": 104.557,
+"e": 107.717,
+"para": 6,
+"text": "A ridge in South Africa called the Witwatersrand."
+},
+{
+"n": 9,
+"s": 108.187,
+"e": 111.777,
+"para": 6,
+"text": "A city called Johannesburg is born there almost overnight."
+},
+{
+"n": 23,
+"s": 112.247,
+"e": 119.797,
+"para": 6,
+"text": "And that one ridge goes on to produce something like a third"
+},
+{
+"n": 12,
+"s": 120.707,
+"e": 124.737,
+"para": 7,
+"text": "So every few decades, a flood of new gold enters the world."
+},
+{
+"n": 2,
+"s": 125.207,
+"e": 126.317,
+"para": 7,
+"text": "Prices rise."
+},
+{
+"n": 2,
+"s": 126.787,
+"e": 127.867,
+"para": 7,
+"text": "Economies boom."
+},
+{
+"n": 7,
+"s": 128.337,
+"e": 130.497,
+"para": 7,
+"text": "And the gold standard bends but holds."
+},
+{
+"n": 3,
+"s": 131.407,
+"e": 132.857,
+"para": 8,
+"text": "Remember Mansa Musa."
+},
+{
+"n": 11,
+"s": 133.327,
+"e": 136.717,
+"para": 8,
+"text": "Flood the world with gold, and gold buys a little less."
+},
+{
+"n": 16,
+"s": 137.187,
+"e": 141.877,
+"para": 8,
+"text": "But nobody can flood it with gold the way a government can f"
+},
+{
+"n": 3,
+"s": 142.787,
+"e": 143.737,
+"para": 9,
+"text": "Until a war."
+},
+{
+"n": 4,
+"s": 144.207,
+"e": 145.167,
+"para": 9,
+"text": "And then a crash."
+},
+{
+"n": 9,
+"s": 145.637,
+"e": 147.887,
+"para": 9,
+"text": "And then a man in a wheelchair in Washington."
+}
+]
+}

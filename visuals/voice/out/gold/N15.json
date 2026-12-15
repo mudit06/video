@@ -1,0 +1,258 @@
+{
+"id": "N15",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 8,
+"s": 0.33,
+"e": 2.87,
+"para": 0,
+"text": "The First World War breaks the gold standard."
+},
+{
+"n": 8,
+"s": 3.34,
+"e": 5.61,
+"para": 0,
+"text": "Countries print money to pay for the fighting."
+},
+{
+"n": 8,
+"s": 6.08,
+"e": 8.84,
+"para": 0,
+"text": "They try to rebuild it in the 1920s."
+},
+{
+"n": 7,
+"s": 9.31,
+"e": 12.414,
+"para": 0,
+"text": "And then, in 1929, comes the crash."
+},
+{
+"n": 12,
+"s": 13.324,
+"e": 18.224,
+"para": 1,
+"text": "By early 1933, America is in the worst depression in its his"
+},
+{
+"n": 7,
+"s": 18.694,
+"e": 20.674,
+"para": 1,
+"text": "A quarter of workers have no job."
+},
+{
+"n": 6,
+"s": 21.144,
+"e": 22.974,
+"para": 1,
+"text": "Banks are failing by the thousand."
+},
+{
+"n": 12,
+"s": 23.444,
+"e": 27.204,
+"para": 1,
+"text": "And people do what people always do when they stop trusting "
+},
+{
+"n": 3,
+"s": 28.114,
+"e": 29.254,
+"para": 2,
+"text": "Remember the scale."
+},
+{
+"n": 15,
+"s": 30.164,
+"e": 33.904,
+"para": 3,
+"text": "They go to the bank, take out their money, and ask for it in"
+},
+{
+"n": 10,
+"s": 34.374,
+"e": 39.64,
+"para": 3,
+"text": "Gold coins disappear into drawers, mattresses and safe-depos"
+},
+{
+"n": 6,
+"s": 40.11,
+"e": 41.55,
+"para": 3,
+"text": "And the banks start running out."
+},
+{
+"n": 10,
+"s": 42.46,
+"e": 47.67,
+"para": 4,
+"text": "On the fourth of March 1933, Franklin Roosevelt becomes pres"
+},
+{
+"n": 8,
+"s": 48.14,
+"e": 51.88,
+"para": 4,
+"text": "Within a month, he signs Executive Order 6102."
+},
+{
+"n": 22,
+"s": 52.79,
+"e": 61.05,
+"para": 5,
+"text": "Every American must hand in their gold coins, gold bullion a"
+},
+{
+"n": 9,
+"s": 61.52,
+"e": 63.89,
+"para": 5,
+"text": "You may keep up to a hundred dollars' worth."
+},
+{
+"n": 3,
+"s": 64.36,
+"e": 65.54,
+"para": 5,
+"text": "Jewellery is fine."
+},
+{
+"n": 5,
+"s": 66.01,
+"e": 67.75,
+"para": 5,
+"text": "Dentists can keep their gold."
+},
+{
+"n": 5,
+"s": 68.22,
+"e": 70.12,
+"para": 5,
+"text": "Collectors can keep rare coins."
+},
+{
+"n": 5,
+"s": 70.59,
+"e": 72.03,
+"para": 5,
+"text": "Everyone else hands it in."
+},
+{
+"n": 4,
+"s": 72.94,
+"e": 74.33,
+"para": 6,
+"text": "And most people comply."
+},
+{
+"n": 3,
+"s": 74.8,
+"e": 75.89,
+"para": 6,
+"text": "But not everyone."
+},
+{
+"n": 20,
+"s": 76.8,
+"e": 84.5,
+"para": 7,
+"text": "A New York lawyer named Frederick Barber Campbell had about "
+},
+{
+"n": 8,
+"s": 84.97,
+"e": 87.09,
+"para": 7,
+"text": "After the order, he asked for it back."
+},
+{
+"n": 3,
+"s": 87.56,
+"e": 88.75,
+"para": 7,
+"text": "The bank refused."
+},
+{
+"n": 5,
+"s": 89.22,
+"e": 90.36,
+"para": 7,
+"text": "So he sued the bank."
+},
+{
+"n": 7,
+"s": 90.83,
+"e": 92.91,
+"para": 7,
+"text": "And the government charged him with hoarding."
+},
+{
+"n": 3,
+"s": 93.82,
+"e": 94.82,
+"para": 8,
+"text": "Think about that."
+},
+{
+"n": 14,
+"s": 95.29,
+"e": 99.68,
+"para": 8,
+"text": "A man asked his bank for his own property, and ended up faci"
+},
+{
+"n": 6,
+"s": 100.59,
+"e": 102.75,
+"para": 9,
+"text": "The case collapsed on a technicality."
+},
+{
+"n": 5,
+"s": 103.22,
+"e": 104.67,
+"para": 9,
+"text": "But the message was clear."
+},
+{
+"n": 11,
+"s": 105.58,
+"e": 109.26,
+"para": 10,
+"text": "The price is twenty dollars and sixty-seven cents an ounce."
+},
+{
+"n": 11,
+"s": 109.73,
+"e": 112.66,
+"para": 10,
+"text": "The same as it had been for nearly a hundred years."
+},
+{
+"n": 10,
+"s": 113.57,
+"e": 116.73,
+"para": 11,
+"text": "And then Roosevelt begins pushing the price of gold up."
+},
+{
+"n": 3,
+"s": 117.2,
+"e": 118.07,
+"para": 11,
+"text": "Day by day."
+},
+{
+"n": 1,
+"s": 118.54,
+"e": 119.3,
+"para": 11,
+"text": "Personally."
+}
+]
+}

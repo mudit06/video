@@ -1,0 +1,20 @@
+{
+"id": "L31",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 0.86,
+"para": 0,
+"text": "Now?"
+},
+{
+"n": 8,
+"s": 1.33,
+"e": 2.9,
+"para": 0,
+"text": "The price is at a twenty-year low."
+}
+]
+}

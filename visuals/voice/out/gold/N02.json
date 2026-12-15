@@ -1,0 +1,139 @@
+{
+"id": "N02",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 8,
+"s": 0.33,
+"e": 3.07,
+"para": 0,
+"text": "Before gold was money, it was something else."
+},
+{
+"n": 3,
+"s": 3.54,
+"e": 4.43,
+"para": 0,
+"text": "It was holy."
+},
+{
+"n": 11,
+"s": 5.34,
+"e": 8.98,
+"para": 1,
+"text": "In ancient Egypt, gold was linked to the sun god, Ra."
+},
+{
+"n": 3,
+"s": 9.45,
+"e": 10.39,
+"para": 1,
+"text": "It doesn't rust."
+},
+{
+"n": 3,
+"s": 10.86,
+"e": 11.96,
+"para": 1,
+"text": "It doesn't tarnish."
+},
+{
+"n": 18,
+"s": 12.43,
+"e": 17.4,
+"para": 1,
+"text": "Bury it for three thousand years, dig it up, and it shines l"
+},
+{
+"n": 11,
+"s": 17.87,
+"e": 21.5,
+"para": 1,
+"text": "To the Egyptians, it looked like something that could not di"
+},
+{
+"n": 10,
+"s": 21.97,
+"e": 24.86,
+"para": 1,
+"text": "Some texts describe the skin of the gods as gold."
+},
+{
+"n": 14,
+"s": 25.77,
+"e": 29.44,
+"para": 2,
+"text": "So when a pharaoh died, he went into the next life wrapped i"
+},
+{
+"n": 22,
+"s": 29.91,
+"e": 39.94,
+"para": 2,
+"text": "When archaeologists opened the tomb of a teenage king called"
+},
+{
+"n": 7,
+"s": 40.41,
+"e": 42.28,
+"para": 2,
+"text": "More than a hundred kilos of it."
+},
+{
+"n": 12,
+"s": 42.75,
+"e": 46.24,
+"para": 2,
+"text": "And over his face was a mask of about ten kilos more."
+},
+{
+"n": 6,
+"s": 47.15,
+"e": 49.4,
+"para": 3,
+"text": "And Tutankhamun was a minor king."
+},
+{
+"n": 15,
+"s": 49.87,
+"e": 54.88,
+"para": 3,
+"text": "Imagine what the great ones took with them, before the tomb "
+},
+{
+"n": 7,
+"s": 55.79,
+"e": 58.21,
+"para": 4,
+"text": "But here's the thing about Egyptian gold."
+},
+{
+"n": 4,
+"s": 58.68,
+"e": 59.66,
+"para": 4,
+"text": "You couldn't spend it."
+},
+{
+"n": 3,
+"s": 60.13,
+"e": 61.2,
+"para": 4,
+"text": "Not as coins."
+},
+{
+"n": 19,
+"s": 61.67,
+"e": 67.0,
+"para": 4,
+"text": "It was treasure, and treasure only works if you can carry it"
+},
+{
+"n": 8,
+"s": 67.91,
+"e": 70.27,
+"para": 5,
+"text": "Someone had to make gold easy to trust."
+}
+]
+}

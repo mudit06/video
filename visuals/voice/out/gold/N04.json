@@ -1,0 +1,125 @@
+{
+"id": "N04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 10,
+"s": 1.67,
+"e": 4.85,
+"para": 0,
+"text": "At least, that's how the Greek historian Herodotus tells it."
+},
+{
+"n": 4,
+"s": 5.76,
+"e": 7.29,
+"para": 1,
+"text": "Croesus crosses the river."
+},
+{
+"n": 4,
+"s": 7.76,
+"e": 9.34,
+"para": 1,
+"text": "A great empire falls."
+},
+{
+"n": 1,
+"s": 9.81,
+"e": 10.35,
+"para": 1,
+"text": "His."
+},
+{
+"n": 4,
+"s": 11.26,
+"e": 12.9,
+"para": 2,
+"text": "The Persians take Sardis."
+},
+{
+"n": 4,
+"s": 13.37,
+"e": 14.64,
+"para": 2,
+"text": "They take the treasury."
+},
+{
+"n": 4,
+"s": 15.11,
+"e": 16.26,
+"para": 2,
+"text": "And here's the twist."
+},
+{
+"n": 4,
+"s": 16.73,
+"e": 18.0,
+"para": 2,
+"text": "They keep the coins."
+},
+{
+"n": 19,
+"s": 18.47,
+"e": 25.47,
+"para": 2,
+"text": "They copy the whole idea, and Persian gold coins spread acro"
+},
+{
+"n": 5,
+"s": 26.38,
+"e": 27.98,
+"para": 3,
+"text": "So the king lost everything."
+},
+{
+"n": 4,
+"s": 28.45,
+"e": 29.72,
+"para": 3,
+"text": "But his invention won."
+},
+{
+"n": 24,
+"s": 30.19,
+"e": 38.26,
+"para": 3,
+"text": "Because a coin is only as good as the trust behind it, and w"
+},
+{
+"n": 4,
+"s": 39.17,
+"e": 40.29,
+"para": 4,
+"text": "Hold on to that."
+},
+{
+"n": 7,
+"s": 40.76,
+"e": 42.76,
+"para": 4,
+"text": "It's going to happen again and again."
+},
+{
+"n": 2,
+"s": 43.23,
+"e": 44.22,
+"para": 4,
+"text": "Empires die."
+},
+{
+"n": 4,
+"s": 44.69,
+"e": 46.34,
+"para": 4,
+"text": "Gold just changes hands."
+}
+]
+}

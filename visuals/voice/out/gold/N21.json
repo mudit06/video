@@ -1,0 +1,349 @@
+{
+"id": "N21",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 9,
+"s": 0.33,
+"e": 4.637,
+"para": 0,
+"text": "By January 2026, gold has been climbing for years."
+},
+{
+"n": 3,
+"s": 5.107,
+"e": 6.277,
+"para": 0,
+"text": "Past two thousand."
+},
+{
+"n": 3,
+"s": 6.747,
+"e": 8.007,
+"para": 0,
+"text": "Past three thousand."
+},
+{
+"n": 2,
+"s": 8.477,
+"e": 9.317,
+"para": 0,
+"text": "Past four."
+},
+{
+"n": 2,
+"s": 9.787,
+"e": 10.627,
+"para": 0,
+"text": "Past five."
+},
+{
+"n": 19,
+"s": 11.537,
+"e": 19.207,
+"para": 1,
+"text": "On the twenty-ninth of January 2026, it reaches a record of "
+},
+{
+"n": 7,
+"s": 20.117,
+"e": 21.907,
+"para": 2,
+"text": "And then, the next day, one name."
+},
+{
+"n": 15,
+"s": 22.817,
+"e": 28.307,
+"para": 3,
+"text": "On the thirtieth of January, President Trump names Kevin War"
+},
+{
+"n": 6,
+"s": 28.777,
+"e": 30.397,
+"para": 3,
+"text": "Warsh is known as a hawk."
+},
+{
+"n": 11,
+"s": 30.867,
+"e": 34.877,
+"para": 3,
+"text": "Someone who would rather raise interest rates than let price"
+},
+{
+"n": 12,
+"s": 35.787,
+"e": 39.393,
+"para": 4,
+"text": "And that day, gold has one of its worst days in decades."
+},
+{
+"n": 6,
+"s": 40.303,
+"e": 41.803,
+"para": 5,
+"text": "Why would one name do that?"
+},
+{
+"n": 3,
+"s": 42.713,
+"e": 43.853,
+"para": 6,
+"text": "Remember the scale."
+},
+{
+"n": 11,
+"s": 44.323,
+"e": 48.073,
+"para": 6,
+"text": "Gold rises when people stop trusting the people who make mon"
+},
+{
+"n": 17,
+"s": 48.543,
+"e": 53.163,
+"para": 6,
+"text": "And on that day, the market decided it might be about to tru"
+},
+{
+"n": 9,
+"s": 53.633,
+"e": 57.053,
+"para": 6,
+"text": "Higher interest rates mean holding cash pays you something."
+},
+{
+"n": 5,
+"s": 57.523,
+"e": 59.203,
+"para": 6,
+"text": "Holding gold pays you nothing."
+},
+{
+"n": 8,
+"s": 60.113,
+"e": 62.953,
+"para": 7,
+"text": "Over the months that follow, gold keeps sliding."
+},
+{
+"n": 4,
+"s": 63.423,
+"e": 64.863,
+"para": 7,
+"text": "The Fed raises rates."
+},
+{
+"n": 19,
+"s": 65.333,
+"e": 71.059,
+"para": 7,
+"text": "By December, gold is down more than a tenth for the year, an"
+},
+{
+"n": 8,
+"s": 71.969,
+"e": 73.919,
+"para": 8,
+"text": "So is this the end of gold's run?"
+},
+{
+"n": 10,
+"s": 74.389,
+"e": 77.159,
+"para": 8,
+"text": "Or just another dip in a five-thousand-year chart?"
+},
+{
+"n": 1,
+"s": 78.069,
+"e": 78.819,
+"para": 9,
+"text": "Honestly?"
+},
+{
+"n": 2,
+"s": 79.289,
+"e": 80.399,
+"para": 9,
+"text": "Nobody knows."
+},
+{
+"n": 9,
+"s": 80.869,
+"e": 83.339,
+"para": 9,
+"text": "And anyone who tells you they know is guessing."
+},
+{
+"n": 7,
+"s": 84.249,
+"e": 86.209,
+"para": 10,
+"text": "But here's what history does tell us."
+},
+{
+"n": 22,
+"s": 86.679,
+"e": 92.819,
+"para": 10,
+"text": "Look at the whole line, from a lion's head stamped on a lump"
+},
+{
+"n": 8,
+"s": 93.289,
+"e": 96.149,
+"para": 10,
+"text": "The question has never really been about gold."
+},
+{
+"n": 4,
+"s": 97.059,
+"e": 98.249,
+"para": 11,
+"text": "It's been about trust."
+},
+{
+"n": 5,
+"s": 99.159,
+"e": 101.369,
+"para": 12,
+"text": "Go back to April 1933."
+},
+{
+"n": 11,
+"s": 101.839,
+"e": 105.019,
+"para": 12,
+"text": "A family hands in its gold coins at a bank counter."
+},
+{
+"n": 6,
+"s": 105.489,
+"e": 107.719,
+"para": 12,
+"text": "Twenty dollars sixty-seven an ounce."
+},
+{
+"n": 5,
+"s": 108.629,
+"e": 110.379,
+"para": 13,
+"text": "Those coins were not special."
+},
+{
+"n": 13,
+"s": 110.849,
+"e": 114.069,
+"para": 13,
+"text": "They were the same metal that sat in the river sand of Lydia"
+},
+{
+"n": 6,
+"s": 114.539,
+"e": 116.939,
+"para": 13,
+"text": "The same metal in Croesus's treasury."
+},
+{
+"n": 4,
+"s": 117.409,
+"e": 118.839,
+"para": 13,
+"text": "In the emperor's coins."
+},
+{
+"n": 4,
+"s": 119.309,
+"e": 120.869,
+"para": 13,
+"text": "In Mansa Musa's caravan."
+},
+{
+"n": 4,
+"s": 121.339,
+"e": 123.259,
+"para": 13,
+"text": "In Atahualpa's ransom room."
+},
+{
+"n": 7,
+"s": 123.729,
+"e": 126.139,
+"para": 13,
+"text": "In Newton's guineas, and in Fort Knox."
+},
+{
+"n": 7,
+"s": 127.049,
+"e": 129.099,
+"para": 14,
+"text": "Every one of those empires is gone."
+},
+{
+"n": 5,
+"s": 129.569,
+"e": 130.849,
+"para": 14,
+"text": "The metal is still here."
+},
+{
+"n": 5,
+"s": 131.319,
+"e": 132.779,
+"para": 14,
+"text": "Almost every ounce of it."
+},
+{
+"n": 7,
+"s": 133.689,
+"e": 136.019,
+"para": 15,
+"text": "Because gold was never really the point."
+},
+{
+"n": 9,
+"s": 136.489,
+"e": 138.899,
+"para": 15,
+"text": "Gold is just the other side of the scale."
+},
+{
+"n": 8,
+"s": 139.369,
+"e": 142.059,
+"para": 15,
+"text": "On one side, a metal nobody can print."
+},
+{
+"n": 10,
+"s": 142.529,
+"e": 145.369,
+"para": 15,
+"text": "On the other, the promise of whoever prints your money."
+},
+{
+"n": 6,
+"s": 146.279,
+"e": 148.349,
+"para": 16,
+"text": "When the promise holds, gold sleeps."
+},
+{
+"n": 6,
+"s": 148.819,
+"e": 150.509,
+"para": 16,
+"text": "When it breaks, gold wakes up."
+},
+{
+"n": 3,
+"s": 151.419,
+"e": 152.559,
+"para": 17,
+"text": "Remember the scale."
+}
+]
+}

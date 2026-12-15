@@ -1,0 +1,405 @@
+{
+"id": "N17",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 2.13,
+"para": 0,
+"text": "July 1944."
+},
+{
+"n": 5,
+"s": 2.6,
+"e": 4.05,
+"para": 0,
+"text": "The war isn't over yet."
+},
+{
+"n": 31,
+"s": 4.52,
+"e": 14.91,
+"para": 0,
+"text": "But in a hotel in the mountains of New Hampshire, at a place"
+},
+{
+"n": 12,
+"s": 15.82,
+"e": 19.41,
+"para": 1,
+"text": "And the deal they make puts America at the centre of everyth"
+},
+{
+"n": 8,
+"s": 20.32,
+"e": 22.69,
+"para": 2,
+"text": "Every other currency is fixed to the dollar."
+},
+{
+"n": 7,
+"s": 23.16,
+"e": 24.9,
+"para": 2,
+"text": "And the dollar is fixed to gold."
+},
+{
+"n": 5,
+"s": 25.37,
+"e": 27.15,
+"para": 2,
+"text": "Thirty-five dollars an ounce."
+},
+{
+"n": 16,
+"s": 27.62,
+"e": 33.67,
+"para": 2,
+"text": "Any foreign government can bring dollars to Washington and s"
+},
+{
+"n": 1,
+"s": 34.14,
+"e": 34.77,
+"para": 2,
+"text": "Forever."
+},
+{
+"n": 4,
+"s": 35.68,
+"e": 36.68,
+"para": 3,
+"text": "Look at this map."
+},
+{
+"n": 14,
+"s": 37.15,
+"e": 41.57,
+"para": 3,
+"text": "At the end of the war, America holds most of the world's off"
+},
+{
+"n": 15,
+"s": 42.04,
+"e": 45.93,
+"para": 3,
+"text": "Most of it sits in Fort Knox and the vaults of the New York "
+},
+{
+"n": 20,
+"s": 46.84,
+"e": 55.44,
+"para": 4,
+"text": "Fort Knox itself was built in the 1930s, right after Rooseve"
+},
+{
+"n": 2,
+"s": 55.91,
+"e": 56.93,
+"para": 4,
+"text": "Granite walls."
+},
+{
+"n": 8,
+"s": 57.4,
+"e": 59.823,
+"para": 4,
+"text": "A vault door weighing more than twenty tonnes."
+},
+{
+"n": 8,
+"s": 60.293,
+"e": 62.463,
+"para": 4,
+"text": "Its gold is not opened to the public."
+},
+{
+"n": 9,
+"s": 62.933,
+"e": 65.153,
+"para": 4,
+"text": "And that secrecy will come back to haunt it."
+},
+{
+"n": 3,
+"s": 66.063,
+"e": 67.203,
+"para": 5,
+"text": "Remember the scale."
+},
+{
+"n": 13,
+"s": 67.673,
+"e": 71.563,
+"para": 5,
+"text": "The world trusts the dollar, because the dollar is as good a"
+},
+{
+"n": 4,
+"s": 72.473,
+"e": 73.523,
+"para": 6,
+"text": "But there's a catch."
+},
+{
+"n": 8,
+"s": 73.993,
+"e": 76.943,
+"para": 6,
+"text": "And by the 1960s, everyone can see it."
+},
+{
+"n": 3,
+"s": 77.853,
+"e": 79.163,
+"para": 7,
+"text": "America is spending."
+},
+{
+"n": 3,
+"s": 79.633,
+"e": 80.873,
+"para": 7,
+"text": "On Europe's rebuilding."
+},
+{
+"n": 4,
+"s": 81.343,
+"e": 82.473,
+"para": 7,
+"text": "On the space race."
+},
+{
+"n": 5,
+"s": 82.943,
+"e": 84.383,
+"para": 7,
+"text": "On a war in Vietnam."
+},
+{
+"n": 9,
+"s": 84.853,
+"e": 87.413,
+"para": 7,
+"text": "More and more dollars pour out into the world."
+},
+{
+"n": 11,
+"s": 87.883,
+"e": 90.653,
+"para": 7,
+"text": "And the amount of gold in Fort Knox stays the same."
+},
+{
+"n": 8,
+"s": 91.563,
+"e": 94.023,
+"para": 8,
+"text": "So foreign governments start to do the maths."
+},
+{
+"n": 17,
+"s": 94.493,
+"e": 99.863,
+"para": 8,
+"text": "If everyone tried to swap their dollars for gold at the same"
+},
+{
+"n": 3,
+"s": 100.333,
+"e": 101.423,
+"para": 8,
+"text": "Not even close."
+},
+{
+"n": 3,
+"s": 102.333,
+"e": 103.463,
+"para": 9,
+"text": "France goes first."
+},
+{
+"n": 13,
+"s": 103.933,
+"e": 108.393,
+"para": 9,
+"text": "Under Charles de Gaulle, France swaps dollars for gold and s"
+},
+{
+"n": 2,
+"s": 108.863,
+"e": 109.743,
+"para": 9,
+"text": "Others follow."
+},
+{
+"n": 7,
+"s": 110.213,
+"e": 112.853,
+"para": 9,
+"text": "America's gold pile shrinks year after year."
+},
+{
+"n": 14,
+"s": 113.763,
+"e": 118.053,
+"para": 10,
+"text": "For a while, America and its allies try to hold the price do"
+},
+{
+"n": 18,
+"s": 118.523,
+"e": 125.923,
+"para": 10,
+"text": "Eight central banks pool their gold in London and sell whene"
+},
+{
+"n": 6,
+"s": 126.393,
+"e": 128.203,
+"para": 10,
+"text": "It's called the London Gold Pool."
+},
+{
+"n": 11,
+"s": 129.113,
+"e": 134.033,
+"para": 11,
+"text": "In March 1968, after a wave of buying, the pool collapses."
+},
+{
+"n": 9,
+"s": 134.503,
+"e": 137.203,
+"para": 11,
+"text": "The London gold market is shut for two weeks."
+},
+{
+"n": 4,
+"s": 138.113,
+"e": 139.273,
+"para": 12,
+"text": "The dam has cracked."
+},
+{
+"n": 6,
+"s": 139.743,
+"e": 141.553,
+"para": 12,
+"text": "It holds for three more years."
+},
+{
+"n": 8,
+"s": 142.463,
+"e": 145.923,
+"para": 13,
+"text": "And then comes a weekend in August 1971."
+},
+{
+"n": 11,
+"s": 146.833,
+"e": 151.733,
+"para": 14,
+"text": "President Richard Nixon takes his top economic advisers to C"
+},
+{
+"n": 7,
+"s": 152.203,
+"e": 154.503,
+"para": 14,
+"text": "They're told not to call their families."
+},
+{
+"n": 7,
+"s": 154.973,
+"e": 156.783,
+"para": 14,
+"text": "Not to tell anyone where they are."
+},
+{
+"n": 12,
+"s": 157.693,
+"e": 162.273,
+"para": 15,
+"text": "And on Sunday night, the fifteenth of August, Nixon goes on "
+},
+{
+"n": 13,
+"s": 163.183,
+"e": 167.597,
+"para": 16,
+"text": "He announces that the United States will no longer swap doll"
+},
+{
+"n": 5,
+"s": 168.067,
+"e": 169.697,
+"para": 16,
+"text": "The gold window is closed."
+},
+{
+"n": 3,
+"s": 170.167,
+"e": 171.607,
+"para": 16,
+"text": "\"Temporarily\", he says."
+},
+{
+"n": 2,
+"s": 172.517,
+"e": 173.387,
+"para": 17,
+"text": "That's real."
+},
+{
+"n": 5,
+"s": 173.857,
+"e": 175.297,
+"para": 17,
+"text": "And it's still closed today."
+},
+{
+"n": 14,
+"s": 176.207,
+"e": 181.147,
+"para": 18,
+"text": "From that night, the dollar is backed by nothing but the Ame"
+},
+{
+"n": 2,
+"s": 181.617,
+"e": 182.517,
+"para": 18,
+"text": "Not gold."
+},
+{
+"n": 1,
+"s": 182.987,
+"e": 183.607,
+"para": 18,
+"text": "Trust."
+},
+{
+"n": 2,
+"s": 184.077,
+"e": 184.957,
+"para": 18,
+"text": "Only trust."
+},
+{
+"n": 3,
+"s": 185.867,
+"e": 187.007,
+"para": 19,
+"text": "Remember the scale."
+},
+{
+"n": 8,
+"s": 187.477,
+"e": 189.917,
+"para": 19,
+"text": "You can probably guess what gold does next."
+}
+]
+}

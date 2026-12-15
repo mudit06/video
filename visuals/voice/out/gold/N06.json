@@ -1,0 +1,237 @@
+{
+"id": "N06",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 7,
+"s": 1.67,
+"e": 4.34,
+"para": 0,
+"text": "Emperor after emperor shaves the silver down."
+},
+{
+"n": 20,
+"s": 4.81,
+"e": 10.55,
+"para": 0,
+"text": "By the middle of the two hundreds AD, a denarius has only a "
+},
+{
+"n": 8,
+"s": 11.02,
+"e": 13.27,
+"para": 0,
+"text": "It's a copper coin wearing a silver coat."
+},
+{
+"n": 6,
+"s": 14.18,
+"e": 16.17,
+"para": 1,
+"text": "So what do ordinary Romans do?"
+},
+{
+"n": 5,
+"s": 17.08,
+"e": 18.49,
+"para": 2,
+"text": "They do the obvious thing."
+},
+{
+"n": 10,
+"s": 18.96,
+"e": 21.54,
+"para": 2,
+"text": "They spend the bad coins and keep the good ones."
+},
+{
+"n": 9,
+"s": 22.01,
+"e": 25.761,
+"para": 2,
+"text": "Old, heavy coins vanish into jars and under floors."
+},
+{
+"n": 5,
+"s": 26.231,
+"e": 27.511,
+"para": 2,
+"text": "Prices go up and up."
+},
+{
+"n": 16,
+"s": 27.981,
+"e": 33.387,
+"para": 2,
+"text": "The army wants its pay in gold, or in goods, not in the empe"
+},
+{
+"n": 3,
+"s": 34.297,
+"e": 35.437,
+"para": 3,
+"text": "Remember the scale."
+},
+{
+"n": 5,
+"s": 35.907,
+"e": 37.547,
+"para": 3,
+"text": "Trust in the emperor drops."
+},
+{
+"n": 3,
+"s": 38.017,
+"e": 39.257,
+"para": 3,
+"text": "And gold rises."
+},
+{
+"n": 12,
+"s": 40.167,
+"e": 44.997,
+"para": 4,
+"text": "Then, in the early three hundreds, the emperor Constantine d"
+},
+{
+"n": 8,
+"s": 45.467,
+"e": 48.087,
+"para": 4,
+"text": "He creates a new gold coin, the solidus."
+},
+{
+"n": 5,
+"s": 48.557,
+"e": 49.837,
+"para": 4,
+"text": "And he keeps it honest."
+},
+{
+"n": 4,
+"s": 50.747,
+"e": 52.177,
+"para": 5,
+"text": "Here's the surprising part."
+},
+{
+"n": 8,
+"s": 52.647,
+"e": 55.007,
+"para": 5,
+"text": "The Roman Empire in the west falls apart."
+},
+{
+"n": 19,
+"s": 55.477,
+"e": 62.607,
+"para": 5,
+"text": "But in the east, in Constantinople, the solidus keeps the sa"
+},
+{
+"n": 7,
+"s": 63.077,
+"e": 65.467,
+"para": 5,
+"text": "Merchants from Britain to China accept it."
+},
+{
+"n": 10,
+"s": 65.937,
+"e": 69.157,
+"para": 5,
+"text": "Historians have called it the dollar of the Middle Ages."
+},
+{
+"n": 5,
+"s": 70.067,
+"e": 71.887,
+"para": 6,
+"text": "Seven hundred years of trust."
+},
+{
+"n": 7,
+"s": 72.357,
+"e": 74.807,
+"para": 6,
+"text": "Because one government decided not to cheat."
+},
+{
+"n": 22,
+"s": 75.717,
+"e": 84.797,
+"para": 7,
+"text": "And then, in the 1000s, under pressure from wars and empty t"
+},
+{
+"n": 4,
+"s": 85.267,
+"e": 86.447,
+"para": 7,
+"text": "They thin the gold."
+},
+{
+"n": 15,
+"s": 86.917,
+"e": 91.797,
+"para": 7,
+"text": "Within a few decades, the famous solidus is worth a fraction"
+},
+{
+"n": 11,
+"s": 92.707,
+"e": 96.827,
+"para": 8,
+"text": "And merchants in Venice, in Genoa, in Florence, stop trustin"
+},
+{
+"n": 7,
+"s": 97.297,
+"e": 99.437,
+"para": 8,
+"text": "They make their own gold coins instead."
+},
+{
+"n": 2,
+"s": 99.907,
+"e": 100.727,
+"para": 8,
+"text": "The florin."
+},
+{
+"n": 2,
+"s": 101.197,
+"e": 101.987,
+"para": 8,
+"text": "The ducat."
+},
+{
+"n": 3,
+"s": 102.897,
+"e": 104.037,
+"para": 9,
+"text": "Remember the scale."
+},
+{
+"n": 4,
+"s": 104.507,
+"e": 106.197,
+"para": 9,
+"text": "The emperor's promise breaks."
+},
+{
+"n": 10,
+"s": 106.667,
+"e": 109.816,
+"para": 9,
+"text": "And the gold simply moves to someone who keeps theirs."
+}
+]
+}

@@ -1,0 +1,20 @@
+{
+"id": "L21",
+"voice": "bm_lewis",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.09,
+"para": 0,
+"text": "I'm not."
+},
+{
+"n": 3,
+"s": 1.56,
+"e": 2.93,
+"para": 0,
+"text": "I'm from Cambridge."
+}
+]
+}

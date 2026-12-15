@@ -1,0 +1,20 @@
+{
+"id": "L26",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.78,
+"para": 0,
+"text": "Good morning, Mr President."
+},
+{
+"n": 5,
+"s": 2.25,
+"e": 3.62,
+"para": 0,
+"text": "What's today's price of gold?"
+}
+]
+}

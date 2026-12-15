@@ -1,0 +1,27 @@
+{
+"id": "S02",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 11,
+"s": 0.33,
+"e": 2.99,
+"para": 0,
+"text": "Would you fill a room with gold to save your life?"
+},
+{
+"n": 5,
+"s": 3.46,
+"e": 6.27,
+"para": 0,
+"text": "In 1532, one emperor tried."
+},
+{
+"n": 3,
+"s": 6.74,
+"e": 7.56,
+"para": 0,
+"text": "Did it work?"
+}
+]
+}

@@ -1,0 +1,209 @@
+{
+"id": "N07",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 10,
+"s": 0.33,
+"e": 3.03,
+"para": 0,
+"text": "For the next big moment, look at this map again."
+},
+{
+"n": 5,
+"s": 3.5,
+"e": 4.76,
+"para": 0,
+"text": "But this time, look south."
+},
+{
+"n": 3,
+"s": 5.23,
+"e": 6.5,
+"para": 0,
+"text": "Across the Sahara."
+},
+{
+"n": 16,
+"s": 7.41,
+"e": 13.1,
+"para": 1,
+"text": "In the thirteen hundreds, West Africa is one of the biggest "
+},
+{
+"n": 16,
+"s": 13.57,
+"e": 18.36,
+"para": 1,
+"text": "And the richest ruler in that part of the world is Mansa Mus"
+},
+{
+"n": 11,
+"s": 19.27,
+"e": 24.0,
+"para": 2,
+"text": "In 1324, Mansa Musa sets out on the pilgrimage to Mecca."
+},
+{
+"n": 5,
+"s": 24.47,
+"e": 25.73,
+"para": 2,
+"text": "And he doesn't travel light."
+},
+{
+"n": 11,
+"s": 26.64,
+"e": 31.08,
+"para": 3,
+"text": "Arab writers describe tens of thousands of people in his car"
+},
+{
+"n": 4,
+"s": 31.55,
+"e": 33.03,
+"para": 3,
+"text": "Camels loaded with gold."
+},
+{
+"n": 4,
+"s": 33.5,
+"e": 35.3,
+"para": 3,
+"text": "Servants carrying gold staffs."
+},
+{
+"n": 9,
+"s": 35.77,
+"e": 38.75,
+"para": 3,
+"text": "Historians say the exact numbers are hard to check."
+},
+{
+"n": 12,
+"s": 39.22,
+"e": 42.85,
+"para": 3,
+"text": "But everyone agrees on one thing: it was a lot of gold."
+},
+{
+"n": 7,
+"s": 43.76,
+"e": 45.57,
+"para": 4,
+"text": "On the way, he stops in Cairo."
+},
+{
+"n": 6,
+"s": 46.04,
+"e": 48.34,
+"para": 4,
+"text": "And in Cairo, Mansa Musa spends."
+},
+{
+"n": 5,
+"s": 48.81,
+"e": 50.4,
+"para": 4,
+"text": "He gives gold to officials."
+},
+{
+"n": 4,
+"s": 50.87,
+"e": 51.95,
+"para": 4,
+"text": "Gold to the poor."
+},
+{
+"n": 5,
+"s": 52.42,
+"e": 53.98,
+"para": 4,
+"text": "Gold to anyone who asks."
+},
+{
+"n": 7,
+"s": 54.89,
+"e": 57.6,
+"para": 5,
+"text": "And then something happens that nobody expects."
+},
+{
+"n": 10,
+"s": 58.51,
+"e": 62.08,
+"para": 6,
+"text": "A writer in Cairo named al-Umari visits years later."
+},
+{
+"n": 21,
+"s": 62.55,
+"e": 69.95,
+"para": 6,
+"text": "He says the value of gold in Cairo fell after Mansa Musa's v"
+},
+{
+"n": 3,
+"s": 70.86,
+"e": 71.86,
+"para": 7,
+"text": "Think about that."
+},
+{
+"n": 23,
+"s": 72.33,
+"e": 79.255,
+"para": 7,
+"text": "One man gave away so much gold that he lowered the price of "
+},
+{
+"n": 4,
+"s": 80.165,
+"e": 81.285,
+"para": 8,
+"text": "Hold on to that."
+},
+{
+"n": 10,
+"s": 81.755,
+"e": 84.185,
+"para": 8,
+"text": "Because it shows us the other side of the scale."
+},
+{
+"n": 6,
+"s": 84.655,
+"e": 86.845,
+"para": 8,
+"text": "Gold is valuable because it's rare."
+},
+{
+"n": 12,
+"s": 87.315,
+"e": 90.795,
+"para": 8,
+"text": "Flood a market with it, and even gold can lose its shine."
+},
+{
+"n": 7,
+"s": 91.705,
+"e": 94.565,
+"para": 9,
+"text": "Mali's gold makes it onto European maps."
+},
+{
+"n": 18,
+"s": 95.035,
+"e": 101.275,
+"para": 9,
+"text": "The most famous Spanish map of the age shows Mansa Musa on h"
+},
+{
+"n": 15,
+"s": 102.185,
+"e": 106.006,
+"para": 10,
+"text": "And the kings of Europe look at that map, and they want what"
+}
+]
+}

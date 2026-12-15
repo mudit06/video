@@ -1,0 +1,90 @@
+{
+"id": "N05",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 16,
+"s": 0.33,
+"e": 5.65,
+"para": 0,
+"text": "Fast forward a few hundred years, and the biggest money mach"
+},
+{
+"n": 5,
+"s": 6.56,
+"e": 8.24,
+"para": 1,
+"text": "Rome runs on two coins."
+},
+{
+"n": 9,
+"s": 8.71,
+"e": 12.46,
+"para": 1,
+"text": "The silver denarius, which pays soldiers and buys bread."
+},
+{
+"n": 9,
+"s": 12.93,
+"e": 15.82,
+"para": 1,
+"text": "And the gold aureus, which is for serious money."
+},
+{
+"n": 11,
+"s": 16.73,
+"e": 21.38,
+"para": 2,
+"text": "Under the first emperor, Augustus, the denarius is almost pu"
+},
+{
+"n": 12,
+"s": 21.85,
+"e": 25.0,
+"para": 2,
+"text": "If you hold one in your hand, you hold the real thing."
+},
+{
+"n": 11,
+"s": 25.91,
+"e": 29.32,
+"para": 3,
+"text": "But Rome has a problem that every government since has had."
+},
+{
+"n": 6,
+"s": 29.79,
+"e": 31.57,
+"para": 3,
+"text": "It spends more than it earns."
+},
+{
+"n": 7,
+"s": 32.04,
+"e": 34.46,
+"para": 3,
+"text": "Armies, wars, games, bread for the crowd."
+},
+{
+"n": 6,
+"s": 34.93,
+"e": 36.53,
+"para": 3,
+"text": "And the emperors find a trick."
+},
+{
+"n": 5,
+"s": 37.0,
+"e": 38.37,
+"para": 3,
+"text": "They don't have more silver."
+},
+{
+"n": 6,
+"s": 38.84,
+"e": 40.53,
+"para": 3,
+"text": "But they do control the mint."
+}
+]
+}

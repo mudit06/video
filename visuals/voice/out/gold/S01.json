@@ -1,0 +1,20 @@
+{
+"id": "S01",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 15,
+"s": 0.33,
+"e": 6.24,
+"para": 0,
+"text": "Keep your gold coins in 1933 America, and you could face ten"
+},
+{
+"n": 1,
+"s": 6.71,
+"e": 7.21,
+"para": 0,
+"text": "Why?"
+}
+]
+}

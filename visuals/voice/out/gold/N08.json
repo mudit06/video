@@ -1,0 +1,69 @@
+{
+"id": "N08",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 2.0,
+"para": 0,
+"text": "November 1532."
+},
+{
+"n": 11,
+"s": 2.47,
+"e": 6.78,
+"para": 0,
+"text": "A town called Cajamarca, high in the Andes mountains of Peru"
+},
+{
+"n": 12,
+"s": 7.69,
+"e": 12.72,
+"para": 1,
+"text": "A Spanish adventurer named Francisco Pizarro has fewer than "
+},
+{
+"n": 8,
+"s": 13.19,
+"e": 17.01,
+"para": 1,
+"text": "The Inca emperor, Atahualpa, rules millions of people."
+},
+{
+"n": 14,
+"s": 17.48,
+"e": 22.34,
+"para": 1,
+"text": "And yet, in one afternoon, by surprise and by slaughter, the"
+},
+{
+"n": 4,
+"s": 23.25,
+"e": 25.0,
+"para": 2,
+"text": "Atahualpa is a prisoner."
+},
+{
+"n": 10,
+"s": 25.47,
+"e": 29.17,
+"para": 2,
+"text": "And he understands one thing about these strangers very quic"
+},
+{
+"n": 3,
+"s": 29.64,
+"e": 30.66,
+"para": 2,
+"text": "They want gold."
+},
+{
+"n": 5,
+"s": 31.57,
+"e": 32.83,
+"para": 3,
+"text": "So he makes an offer."
+}
+]
+}

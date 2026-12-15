@@ -1,0 +1,118 @@
+{
+"id": "N16",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 10,
+"s": 1.67,
+"e": 5.5,
+"para": 0,
+"text": "It's in the diary of his Treasury Secretary, Henry Morgentha"
+},
+{
+"n": 11,
+"s": 6.41,
+"e": 11.26,
+"para": 1,
+"text": "And in January 1934, the Gold Reserve Act makes it official."
+},
+{
+"n": 8,
+"s": 11.73,
+"e": 14.416,
+"para": 1,
+"text": "Gold is now thirty-five dollars an ounce."
+},
+{
+"n": 6,
+"s": 15.326,
+"e": 16.826,
+"para": 2,
+"text": "Go back to the cold open."
+},
+{
+"n": 18,
+"s": 17.296,
+"e": 23.596,
+"para": 2,
+"text": "People who handed in their gold at twenty dollars sixty-seve"
+},
+{
+"n": 10,
+"s": 24.066,
+"e": 28.066,
+"para": 2,
+"text": "The government's gold was suddenly worth almost seventy perc"
+},
+{
+"n": 19,
+"s": 28.536,
+"e": 36.276,
+"para": 2,
+"text": "In dollars, Americans who had kept their savings in cash had"
+},
+{
+"n": 6,
+"s": 37.186,
+"e": 39.316,
+"para": 3,
+"text": "Here's the question everyone should ask."
+},
+{
+"n": 4,
+"s": 39.786,
+"e": 40.726,
+"para": 3,
+"text": "Was it a theft?"
+},
+{
+"n": 3,
+"s": 41.196,
+"e": 42.196,
+"para": 3,
+"text": "Or a rescue?"
+},
+{
+"n": 3,
+"s": 43.106,
+"e": 44.666,
+"para": 4,
+"text": "Economists still argue."
+},
+{
+"n": 23,
+"s": 45.136,
+"e": 54.096,
+"para": 4,
+"text": "Many say breaking from gold helped America climb out of the "
+},
+{
+"n": 16,
+"s": 54.566,
+"e": 59.896,
+"para": 4,
+"text": "Others say a government that can change the rules this fast "
+},
+{
+"n": 6,
+"s": 60.806,
+"e": 62.476,
+"para": 5,
+"text": "Either way, the scale had tipped."
+},
+{
+"n": 16,
+"s": 62.946,
+"e": 68.706,
+"para": 5,
+"text": "And for the next forty years, ordinary Americans could not l"
+}
+]
+}

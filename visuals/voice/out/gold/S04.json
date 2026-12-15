@@ -1,0 +1,27 @@
+{
+"id": "S04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 12,
+"s": 0.33,
+"e": 3.06,
+"para": 0,
+"text": "You don't have to dig to get rich in a gold rush."
+},
+{
+"n": 6,
+"s": 3.53,
+"e": 6.11,
+"para": 0,
+"text": "In 1848, one man proved it."
+},
+{
+"n": 1,
+"s": 6.58,
+"e": 7.07,
+"para": 0,
+"text": "How?"
+}
+]
+}

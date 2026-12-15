@@ -1,0 +1,55 @@
+{
+"id": "N22",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 2.908,
+"para": 0,
+"text": "Gold rises when trust in money falls."
+},
+{
+"n": 6,
+"s": 3.378,
+"e": 5.358,
+"para": 0,
+"text": "But sometimes people trust too much."
+},
+{
+"n": 12,
+"s": 5.828,
+"e": 10.578,
+"para": 0,
+"text": "In 1637, one tulip bulb could cost as much as a house."
+},
+{
+"n": 5,
+"s": 11.048,
+"e": 13.078,
+"para": 0,
+"text": "Then, one morning, nobody bid."
+},
+{
+"n": 13,
+"s": 13.548,
+"e": 17.908,
+"para": 0,
+"text": "Click here for four hundred years of bubbles, and where AI f"
+},
+{
+"n": 21,
+"s": 18.818,
+"e": 25.698,
+"para": 1,
+"text": "And tell me in the comments: if you had to keep your savings"
+},
+{
+"n": 2,
+"s": 26.168,
+"e": 26.898,
+"para": 1,
+"text": "One word."
+}
+]
+}

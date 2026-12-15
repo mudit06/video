@@ -1,0 +1,90 @@
+{
+"id": "N10",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.63,
+"para": 0,
+"text": "You know Isaac Newton."
+},
+{
+"n": 1,
+"s": 2.1,
+"e": 2.79,
+"para": 0,
+"text": "Gravity."
+},
+{
+"n": 2,
+"s": 3.26,
+"e": 3.99,
+"para": 0,
+"text": "The apple."
+},
+{
+"n": 1,
+"s": 4.46,
+"e": 5.22,
+"para": 0,
+"text": "Calculus."
+},
+{
+"n": 4,
+"s": 5.69,
+"e": 6.94,
+"para": 0,
+"text": "The laws of motion."
+},
+{
+"n": 6,
+"s": 7.85,
+"e": 9.57,
+"para": 1,
+"text": "Here's what most people don't know."
+},
+{
+"n": 13,
+"s": 10.04,
+"e": 14.22,
+"para": 1,
+"text": "Newton spent the last thirty years of his life running the R"
+},
+{
+"n": 7,
+"s": 15.13,
+"e": 17.11,
+"para": 2,
+"text": "And he took the job very seriously."
+},
+{
+"n": 5,
+"s": 17.58,
+"e": 19.14,
+"para": 2,
+"text": "England's coins were a mess."
+},
+{
+"n": 18,
+"s": 19.61,
+"e": 26.95,
+"para": 2,
+"text": "People clipped tiny slivers off the edges of silver coins, m"
+},
+{
+"n": 3,
+"s": 27.42,
+"e": 28.74,
+"para": 2,
+"text": "Forgers made fakes."
+},
+{
+"n": 13,
+"s": 29.21,
+"e": 33.46,
+"para": 2,
+"text": "And the greatest scientist in the world decided to hunt them"
+}
+]
+}

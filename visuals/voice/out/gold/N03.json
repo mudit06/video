@@ -1,0 +1,216 @@
+{
+"id": "N03",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 11,
+"s": 1.8,
+"e": 5.37,
+"para": 0,
+"text": "This is Lydia, a kingdom in what is now western Turkey."
+},
+{
+"n": 11,
+"s": 5.84,
+"e": 10.13,
+"para": 0,
+"text": "Through its capital, Sardis, runs a small river called the P"
+},
+{
+"n": 8,
+"s": 10.6,
+"e": 12.96,
+"para": 0,
+"text": "And the Pactolus carries something in its sand."
+},
+{
+"n": 6,
+"s": 13.43,
+"e": 15.42,
+"para": 0,
+"text": "Flakes of gold, mixed with silver."
+},
+{
+"n": 10,
+"s": 16.33,
+"e": 19.88,
+"para": 1,
+"text": "For thousands of years, people had traded gold by weight."
+},
+{
+"n": 11,
+"s": 20.35,
+"e": 23.54,
+"para": 1,
+"text": "You bring your gold, I bring my scales, and we argue."
+},
+{
+"n": 3,
+"s": 24.01,
+"e": 24.86,
+"para": 1,
+"text": "Is it pure?"
+},
+{
+"n": 4,
+"s": 25.33,
+"e": 26.57,
+"para": 1,
+"text": "Is my scale honest?"
+},
+{
+"n": 2,
+"s": 27.04,
+"e": 27.84,
+"para": 1,
+"text": "Is yours?"
+},
+{
+"n": 11,
+"s": 28.75,
+"e": 33.36,
+"para": 2,
+"text": "Then, sometime around six hundred BC, the Lydians try someth"
+},
+{
+"n": 22,
+"s": 33.83,
+"e": 40.69,
+"para": 2,
+"text": "They take lumps of that gold-and-silver metal, make every lu"
+},
+{
+"n": 3,
+"s": 41.16,
+"e": 42.14,
+"para": 2,
+"text": "A lion's head."
+},
+{
+"n": 6,
+"s": 43.05,
+"e": 44.82,
+"para": 3,
+"text": "The stamp is the king's promise."
+},
+{
+"n": 8,
+"s": 45.29,
+"e": 47.17,
+"para": 3,
+"text": "It says: you don't need to weigh this."
+},
+{
+"n": 6,
+"s": 47.64,
+"e": 48.86,
+"para": 3,
+"text": "You don't need to test it."
+},
+{
+"n": 2,
+"s": 49.33,
+"e": 50.1,
+"para": 3,
+"text": "Trust me."
+},
+{
+"n": 4,
+"s": 51.01,
+"e": 52.25,
+"para": 4,
+"text": "That's the first coin."
+},
+{
+"n": 7,
+"s": 52.72,
+"e": 54.36,
+"para": 4,
+"text": "And look at what it really is."
+},
+{
+"n": 7,
+"s": 54.83,
+"e": 56.73,
+"para": 4,
+"text": "It's metal with trust pressed into it."
+},
+{
+"n": 3,
+"s": 57.64,
+"e": 58.78,
+"para": 5,
+"text": "Remember the scale."
+},
+{
+"n": 7,
+"s": 59.25,
+"e": 61.06,
+"para": 5,
+"text": "Because it was there from day one."
+},
+{
+"n": 8,
+"s": 61.97,
+"e": 64.29,
+"para": 6,
+"text": "The most famous king of Lydia is Croesus."
+},
+{
+"n": 14,
+"s": 64.76,
+"e": 69.76,
+"para": 6,
+"text": "He's credited with the next step: separate coins of pure gol"
+},
+{
+"n": 17,
+"s": 70.23,
+"e": 75.35,
+"para": 6,
+"text": "He's so rich that two and a half thousand years later, we st"
+},
+{
+"n": 18,
+"s": 76.26,
+"e": 81.36,
+"para": 7,
+"text": "And like a lot of very rich men, Croesus starts to wonder ho"
+},
+{
+"n": 8,
+"s": 82.27,
+"e": 84.82,
+"para": 8,
+"text": "East of Lydia, a new power is rising."
+},
+{
+"n": 1,
+"s": 85.29,
+"e": 85.9,
+"para": 8,
+"text": "Persia."
+},
+{
+"n": 11,
+"s": 86.37,
+"e": 89.9,
+"para": 8,
+"text": "So Croesus does what a careful king does before a war."
+},
+{
+"n": 4,
+"s": 90.37,
+"e": 91.59,
+"para": 8,
+"text": "He asks the gods."
+}
+]
+}

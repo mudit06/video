@@ -1,0 +1,27 @@
+{
+"id": "S05",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 12,
+"s": 0.33,
+"e": 3.54,
+"para": 0,
+"text": "You could crash the price of gold just by giving it away."
+},
+{
+"n": 5,
+"s": 4.01,
+"e": 6.58,
+"para": 0,
+"text": "In 1324, one king did."
+},
+{
+"n": 1,
+"s": 7.05,
+"e": 7.54,
+"para": 0,
+"text": "How?"
+}
+]
+}
