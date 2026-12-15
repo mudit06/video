@@ -1,0 +1,251 @@
+{
+"id": "N07",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 2.29,
+"para": 0,
+"text": "That conversation never happened."
+},
+{
+"n": 15,
+"s": 2.76,
+"e": 6.43,
+"para": 0,
+"text": "But by the end of this chapter, you'll see why it might as w"
+},
+{
+"n": 6,
+"s": 7.34,
+"e": 10.01,
+"para": 1,
+"text": "2013 is bitcoin's first big boom."
+},
+{
+"n": 31,
+"s": 10.48,
+"e": 21.05,
+"para": 1,
+"text": "In March, the island of Cyprus is hit by a banking crisis, a"
+},
+{
+"n": 7,
+"s": 21.52,
+"e": 24.12,
+"para": 1,
+"text": "Remember the headline in the genesis block."
+},
+{
+"n": 14,
+"s": 24.59,
+"e": 28.75,
+"para": 1,
+"text": "For a lot of people, Cyprus looks like proof that Satoshi ha"
+},
+{
+"n": 12,
+"s": 29.66,
+"e": 33.76,
+"para": 2,
+"text": "In November, a bitcoin briefly costs more than an ounce of g"
+},
+{
+"n": 4,
+"s": 34.23,
+"e": 35.76,
+"para": 2,
+"text": "Over a thousand dollars."
+},
+{
+"n": 3,
+"s": 36.67,
+"e": 37.88,
+"para": 3,
+"text": "Remember the pizza."
+},
+{
+"n": 2,
+"s": 38.79,
+"e": 39.7,
+"para": 4,
+"text": "Two pizzas."
+},
+{
+"n": 3,
+"s": 40.17,
+"e": 41.56,
+"para": 4,
+"text": "Eleven million dollars."
+},
+{
+"n": 9,
+"s": 42.47,
+"e": 45.79,
+"para": 5,
+"text": "But inside Mt. Gox, things are going badly wrong."
+},
+{
+"n": 8,
+"s": 46.26,
+"e": 49.02,
+"para": 5,
+"text": "Customers are waiting weeks to withdraw their money."
+},
+{
+"n": 2,
+"s": 49.49,
+"e": 50.31,
+"para": 5,
+"text": "Then months."
+},
+{
+"n": 8,
+"s": 50.78,
+"e": 55.42,
+"para": 5,
+"text": "In February 2014, the exchange stops withdrawals altogether."
+},
+{
+"n": 10,
+"s": 56.33,
+"e": 59.62,
+"para": 6,
+"text": "On the twenty-fifth of February, the website goes blank."
+},
+{
+"n": 10,
+"s": 60.53,
+"e": 64.62,
+"para": 7,
+"text": "Three days later, Mt. Gox files for bankruptcy in Tokyo."
+},
+{
+"n": 9,
+"s": 65.09,
+"e": 68.46,
+"para": 7,
+"text": "About eight hundred and fifty thousand bitcoin are missing."
+},
+{
+"n": 6,
+"s": 68.93,
+"e": 71.1,
+"para": 7,
+"text": "Most of them belong to customers."
+},
+{
+"n": 10,
+"s": 71.57,
+"e": 74.92,
+"para": 7,
+"text": "At the time, that's worth roughly half a billion dollars."
+},
+{
+"n": 15,
+"s": 75.83,
+"e": 81.14,
+"para": 8,
+"text": "It turns out hackers had been draining the exchange for year"
+},
+{
+"n": 17,
+"s": 81.61,
+"e": 87.63,
+"para": 8,
+"text": "Later, about two hundred thousand coins turn up in an old wa"
+},
+{
+"n": 17,
+"s": 88.54,
+"e": 94.69,
+"para": 9,
+"text": "The man who ran it is later convicted in Japan of falsifying"
+},
+{
+"n": 3,
+"s": 95.16,
+"e": 96.2,
+"para": 9,
+"text": "And the customers?"
+},
+{
+"n": 6,
+"s": 96.67,
+"e": 99.57,
+"para": 9,
+"text": "Their first repayments arrive in 2024."
+},
+{
+"n": 5,
+"s": 100.04,
+"e": 101.7,
+"para": 9,
+"text": "Ten years after the collapse."
+},
+{
+"n": 9,
+"s": 102.61,
+"e": 105.5,
+"para": 10,
+"text": "After Mt. Gox, the price slides for a year."
+},
+{
+"n": 12,
+"s": 105.97,
+"e": 111.045,
+"para": 10,
+"text": "By January 2015, a bitcoin is worth less than two hundred do"
+},
+{
+"n": 4,
+"s": 111.955,
+"e": 114.435,
+"para": 11,
+"text": "Newspapers write bitcoin's obituary."
+},
+{
+"n": 2,
+"s": 114.905,
+"e": 115.705,
+"para": 11,
+"text": "Then again."
+},
+{
+"n": 2,
+"s": 116.175,
+"e": 116.835,
+"para": 11,
+"text": "And again."
+},
+{
+"n": 17,
+"s": 117.745,
+"e": 123.605,
+"para": 12,
+"text": "And the lesson of Mt. Gox gets turned into a saying that cry"
+},
+{
+"n": 6,
+"s": 124.075,
+"e": 125.905,
+"para": 12,
+"text": "\"Not your keys, not your coins.\""
+},
+{
+"n": 11,
+"s": 126.375,
+"e": 129.865,
+"para": 12,
+"text": "If someone else holds your bitcoin for you, you're trusting "
+},
+{
+"n": 9,
+"s": 130.335,
+"e": 133.375,
+"para": 12,
+"text": "Which is exactly what bitcoin was invented to avoid."
+}
+]
+}

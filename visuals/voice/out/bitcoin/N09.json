@@ -1,0 +1,230 @@
+{
+"id": "N09",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 8,
+"s": 0.33,
+"e": 4.12,
+"para": 0,
+"text": "In 2015, a new network called Ethereum launches."
+},
+{
+"n": 5,
+"s": 4.59,
+"e": 6.03,
+"para": 0,
+"text": "And it changes the game."
+},
+{
+"n": 11,
+"s": 6.94,
+"e": 11.29,
+"para": 1,
+"text": "On Ethereum, anyone can create their own coin in an afternoo"
+},
+{
+"n": 2,
+"s": 11.76,
+"e": 12.56,
+"para": 1,
+"text": "A \"token\"."
+},
+{
+"n": 11,
+"s": 13.03,
+"e": 15.5,
+"para": 1,
+"text": "And if you can create a coin, you can sell it."
+},
+{
+"n": 13,
+"s": 15.97,
+"e": 20.32,
+"para": 1,
+"text": "All you need is a website and a white paper, just like Satos"
+},
+{
+"n": 4,
+"s": 21.23,
+"e": 22.59,
+"para": 2,
+"text": "This is the ICO."
+},
+{
+"n": 4,
+"s": 23.06,
+"e": 24.53,
+"para": 2,
+"text": "The initial coin offering."
+},
+{
+"n": 11,
+"s": 25.0,
+"e": 30.24,
+"para": 2,
+"text": "In 2017, projects raise somewhere around five billion dollar"
+},
+{
+"n": 3,
+"s": 30.71,
+"e": 31.7,
+"para": 2,
+"text": "Some are serious."
+},
+{
+"n": 10,
+"s": 32.17,
+"e": 35.24,
+"para": 2,
+"text": "Many have a website, a logo, and not much else."
+},
+{
+"n": 11,
+"s": 36.15,
+"e": 39.76,
+"para": 3,
+"text": "If you've seen our video on bubbles, this will sound familia"
+},
+{
+"n": 22,
+"s": 40.23,
+"e": 49.89,
+"para": 3,
+"text": "In 1720, a London company famously asked for money for \"an u"
+},
+{
+"n": 13,
+"s": 50.36,
+"e": 55.04,
+"para": 3,
+"text": "Three hundred years later, the same idea comes back with a t"
+},
+{
+"n": 26,
+"s": 55.95,
+"e": 66.68,
+"para": 4,
+"text": "In December 2017, a game where you collect and breed cartoon"
+},
+{
+"n": 12,
+"s": 67.15,
+"e": 70.43,
+"para": 4,
+"text": "Some of the cats sell for more than a hundred thousand dolla"
+},
+{
+"n": 7,
+"s": 71.34,
+"e": 73.76,
+"para": 5,
+"text": "And then it's not just crypto companies."
+},
+{
+"n": 23,
+"s": 74.67,
+"e": 84.46,
+"para": 6,
+"text": "On the twenty-first of December 2017, a small American drink"
+},
+{
+"n": 3,
+"s": 84.93,
+"e": 86.09,
+"para": 6,
+"text": "To Long Blockchain."
+},
+{
+"n": 5,
+"s": 87.0,
+"e": 88.48,
+"para": 7,
+"text": "It still sells iced tea."
+},
+{
+"n": 12,
+"s": 88.95,
+"e": 92.28,
+"para": 7,
+"text": "Its shares close the day up a hundred and eighty-three perce"
+},
+{
+"n": 5,
+"s": 93.19,
+"e": 94.43,
+"para": 8,
+"text": "Look at the bubble meter."
+},
+{
+"n": 6,
+"s": 94.9,
+"e": 97.31,
+"para": 8,
+"text": "Stage one, something new: the blockchain."
+},
+{
+"n": 4,
+"s": 97.78,
+"e": 99.07,
+"para": 8,
+"text": "Stage two, the boom."
+},
+{
+"n": 4,
+"s": 99.54,
+"e": 101.13,
+"para": 8,
+"text": "And stage three, euphoria."
+},
+{
+"n": 17,
+"s": 101.6,
+"e": 106.81,
+"para": 8,
+"text": "When people who know nothing about the thing start buying it"
+},
+{
+"n": 12,
+"s": 107.72,
+"e": 112.501,
+"para": 9,
+"text": "At the start of 2017, a bitcoin costs about a thousand dolla"
+},
+{
+"n": 9,
+"s": 112.971,
+"e": 116.031,
+"para": 9,
+"text": "By the middle of December, it's almost twenty thousand."
+},
+{
+"n": 5,
+"s": 116.941,
+"e": 119.081,
+"para": 10,
+"text": "Suddenly, everyone has an opinion."
+},
+{
+"n": 2,
+"s": 119.551,
+"e": 120.611,
+"para": 10,
+"text": "Taxi drivers."
+},
+{
+"n": 1,
+"s": 121.081,
+"e": 121.941,
+"para": 10,
+"text": "Hairdressers."
+},
+{
+"n": 12,
+"s": 122.411,
+"e": 126.615,
+"para": 10,
+"text": "And at family dinners all over the world, something like thi"
+}
+]
+}

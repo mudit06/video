@@ -1,0 +1,447 @@
+{
+"id": "N02",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 2.06,
+"para": 0,
+"text": "September 2008."
+},
+{
+"n": 10,
+"s": 2.53,
+"e": 6.53,
+"para": 0,
+"text": "Lehman Brothers, one of the biggest banks in America, collap"
+},
+{
+"n": 24,
+"s": 7.0,
+"e": 15.94,
+"para": 0,
+"text": "Within weeks, governments on both sides of the Atlantic are "
+},
+{
+"n": 8,
+"s": 16.85,
+"e": 19.98,
+"para": 1,
+"text": "Ordinary people lose their jobs and their homes."
+},
+{
+"n": 8,
+"s": 20.45,
+"e": 22.62,
+"para": 1,
+"text": "The banks that caused the mess get rescued."
+},
+{
+"n": 10,
+"s": 23.09,
+"e": 26.09,
+"para": 1,
+"text": "And a lot of people start asking a dangerous question."
+},
+{
+"n": 11,
+"s": 27.0,
+"e": 29.59,
+"para": 2,
+"text": "Why do we trust these people with our money at all?"
+},
+{
+"n": 18,
+"s": 30.5,
+"e": 38.215,
+"para": 3,
+"text": "On the thirty-first of October 2008, a short paper appears o"
+},
+{
+"n": 2,
+"s": 38.685,
+"e": 39.665,
+"para": 3,
+"text": "Nine pages."
+},
+{
+"n": 10,
+"s": 40.135,
+"e": 44.085,
+"para": 3,
+"text": "The title: \"Bitcoin: A Peer-to-Peer Electronic Cash System.\""
+},
+{
+"n": 6,
+"s": 44.995,
+"e": 47.755,
+"para": 4,
+"text": "The author calls themselves Satoshi Nakamoto."
+},
+{
+"n": 8,
+"s": 48.225,
+"e": 50.385,
+"para": 4,
+"text": "Nobody on the list has heard of them."
+},
+{
+"n": 11,
+"s": 50.855,
+"e": 54.025,
+"para": 4,
+"text": "Nobody knows if it's a man, a woman, or a group."
+},
+{
+"n": 10,
+"s": 54.495,
+"e": 57.355,
+"para": 4,
+"text": "And to this day, nobody has proved who it was."
+},
+{
+"n": 13,
+"s": 58.265,
+"e": 63.073,
+"para": 5,
+"text": "The paper solves a problem computer scientists had been stuc"
+},
+{
+"n": 5,
+"s": 63.543,
+"e": 65.353,
+"para": 5,
+"text": "Digital things can be copied."
+},
+{
+"n": 6,
+"s": 65.823,
+"e": 67.303,
+"para": 5,
+"text": "A song, a photo, a file."
+},
+{
+"n": 14,
+"s": 67.773,
+"e": 71.735,
+"para": 5,
+"text": "So how do you make digital money that can't be copied and sp"
+},
+{
+"n": 6,
+"s": 72.645,
+"e": 74.715,
+"para": 6,
+"text": "The usual answer is: a bank."
+},
+{
+"n": 5,
+"s": 75.185,
+"e": 76.565,
+"para": 6,
+"text": "The bank keeps the ledger."
+},
+{
+"n": 6,
+"s": 77.035,
+"e": 78.535,
+"para": 6,
+"text": "The bank says who owns what."
+},
+{
+"n": 6,
+"s": 79.445,
+"e": 81.145,
+"para": 7,
+"text": "But there's a much older answer."
+},
+{
+"n": 13,
+"s": 81.615,
+"e": 86.265,
+"para": 7,
+"text": "On the Pacific island of Yap, people used giant stone discs "
+},
+{
+"n": 12,
+"s": 86.735,
+"e": 90.435,
+"para": 7,
+"text": "Some were taller than a man, far too heavy to carry around."
+},
+{
+"n": 12,
+"s": 90.905,
+"e": 94.665,
+"para": 7,
+"text": "So when a stone changed hands, it often didn't move at all."
+},
+{
+"n": 10,
+"s": 95.135,
+"e": 98.705,
+"para": 7,
+"text": "Everyone on the island simply remembered who owned it now."
+},
+{
+"n": 21,
+"s": 99.615,
+"e": 105.615,
+"para": 8,
+"text": "There's a famous story that one of these stones sank to the "
+},
+{
+"n": 9,
+"s": 106.085,
+"e": 108.805,
+"para": 8,
+"text": "And people went on treating it as money anyway."
+},
+{
+"n": 4,
+"s": 109.275,
+"e": 110.375,
+"para": 8,
+"text": "Nobody could see it."
+},
+{
+"n": 5,
+"s": 110.845,
+"e": 112.375,
+"para": 8,
+"text": "Everyone agreed who owned it."
+},
+{
+"n": 3,
+"s": 113.285,
+"e": 114.355,
+"para": 9,
+"text": "That's the idea."
+},
+{
+"n": 5,
+"s": 114.825,
+"e": 116.375,
+"para": 9,
+"text": "Money as a shared memory."
+},
+{
+"n": 7,
+"s": 117.285,
+"e": 119.935,
+"para": 10,
+"text": "Satoshi's answer is: no bank at all."
+},
+{
+"n": 8,
+"s": 120.845,
+"e": 124.195,
+"para": 11,
+"text": "Satoshi's version of Yap is a computer network."
+},
+{
+"n": 4,
+"s": 124.665,
+"e": 125.975,
+"para": 11,
+"text": "The ledger is public."
+},
+{
+"n": 10,
+"s": 126.445,
+"e": 129.875,
+"para": 11,
+"text": "Thousands of computers around the world each keep a copy."
+},
+{
+"n": 26,
+"s": 130.345,
+"e": 139.975,
+"para": 11,
+"text": "Every few minutes, new transactions are bundled into a block"
+},
+{
+"n": 8,
+"s": 140.445,
+"e": 142.715,
+"para": 11,
+"text": "The winner gets paid in brand-new coins."
+},
+{
+"n": 4,
+"s": 143.185,
+"e": 144.635,
+"para": 11,
+"text": "That's what \"mining\" means."
+},
+{
+"n": 8,
+"s": 145.105,
+"e": 147.325,
+"para": 11,
+"text": "And that chain of blocks is the blockchain."
+},
+{
+"n": 10,
+"s": 148.235,
+"e": 151.145,
+"para": 12,
+"text": "Then comes the part that matters most for our story."
+},
+{
+"n": 9,
+"s": 151.615,
+"e": 154.385,
+"para": 12,
+"text": "There will only ever be twenty-one million bitcoin."
+},
+{
+"n": 18,
+"s": 154.855,
+"e": 161.095,
+"para": 12,
+"text": "Roughly every four years, the reward for mining is cut in ha"
+},
+{
+"n": 6,
+"s": 162.005,
+"e": 164.105,
+"para": 13,
+"text": "Money that no government could print."
+},
+{
+"n": 17,
+"s": 164.575,
+"e": 170.455,
+"para": 13,
+"text": "And if you've seen our video on inflation, you know exactly "
+},
+{
+"n": 17,
+"s": 171.365,
+"e": 178.725,
+"para": 14,
+"text": "On the third of January 2009, Satoshi switches the network o"
+},
+{
+"n": 3,
+"s": 179.195,
+"e": 180.425,
+"para": 14,
+"text": "The genesis block."
+},
+{
+"n": 10,
+"s": 181.335,
+"e": 184.215,
+"para": 15,
+"text": "And hidden inside it, in the code, is a message."
+},
+{
+"n": 9,
+"s": 184.685,
+"e": 188.215,
+"para": 15,
+"text": "A newspaper headline, from that morning's Times of London."
+},
+{
+"n": 8,
+"s": 189.125,
+"e": 192.205,
+"para": 16,
+"text": "\"Chancellor on brink of second bailout for banks.\""
+},
+{
+"n": 5,
+"s": 193.115,
+"e": 194.615,
+"para": 17,
+"text": "Hold on to that headline."
+},
+{
+"n": 5,
+"s": 195.085,
+"e": 197.025,
+"para": 17,
+"text": "It's the reason Bitcoin exists."
+},
+{
+"n": 10,
+"s": 197.495,
+"e": 199.655,
+"para": 17,
+"text": "And it's coming back at the end of this story."
+},
+{
+"n": 13,
+"s": 200.565,
+"e": 205.635,
+"para": 18,
+"text": "Nine days later, Satoshi sends ten bitcoin to a programmer n"
+},
+{
+"n": 7,
+"s": 206.105,
+"e": 209.045,
+"para": 18,
+"text": "The first bitcoin transaction between two people."
+},
+{
+"n": 10,
+"s": 209.955,
+"e": 213.555,
+"para": 19,
+"text": "Two days before that, Finney had posted two words online."
+},
+{
+"n": 2,
+"s": 214.025,
+"e": 215.155,
+"para": 19,
+"text": "\"Running bitcoin.\""
+},
+{
+"n": 18,
+"s": 215.625,
+"e": 222.755,
+"para": 19,
+"text": "Later that year, he was diagnosed with ALS, the disease that"
+},
+{
+"n": 10,
+"s": 223.225,
+"e": 225.585,
+"para": 19,
+"text": "He kept writing code for as long as he could."
+},
+{
+"n": 4,
+"s": 226.055,
+"e": 227.715,
+"para": 19,
+"text": "He died in 2014."
+},
+{
+"n": 31,
+"s": 228.625,
+"e": 240.105,
+"para": 20,
+"text": "For the next two years, Satoshi writes the code, answers que"
+},
+{
+"n": 21,
+"s": 241.015,
+"e": 249.195,
+"para": 21,
+"text": "And then, in the spring of 2011, Satoshi sends a message to "
+},
+{
+"n": 3,
+"s": 250.105,
+"e": 250.975,
+"para": 22,
+"text": "And they're gone."
+}
+]
+}

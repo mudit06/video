@@ -1,0 +1,132 @@
+{
+"id": "N03",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 2.84,
+"para": 0,
+"text": "In the beginning, bitcoin isn't worth anything."
+},
+{
+"n": 1,
+"s": 3.31,
+"e": 4.01,
+"para": 0,
+"text": "Literally."
+},
+{
+"n": 10,
+"s": 4.48,
+"e": 7.82,
+"para": 0,
+"text": "There's no price, because nobody is buying or selling it."
+},
+{
+"n": 10,
+"s": 8.73,
+"e": 12.58,
+"para": 1,
+"text": "The first attempt at a price comes in October 2009."
+},
+{
+"n": 25,
+"s": 13.05,
+"e": 21.22,
+"para": 1,
+"text": "A user called New Liberty Standard works out how much electr"
+},
+{
+"n": 11,
+"s": 21.69,
+"e": 25.82,
+"para": 1,
+"text": "One dollar buys you one thousand, three hundred and nine bit"
+},
+{
+"n": 7,
+"s": 26.73,
+"e": 28.62,
+"para": 2,
+"text": "For a year, bitcoin is a hobby."
+},
+{
+"n": 20,
+"s": 29.09,
+"e": 36.04,
+"para": 2,
+"text": "A few hundred people on a forum, mining coins on their home "
+},
+{
+"n": 10,
+"s": 36.95,
+"e": 40.96,
+"para": 3,
+"text": "One of them is Laszlo Hanyecz, a programmer in Jacksonville."
+},
+{
+"n": 25,
+"s": 41.43,
+"e": 49.1,
+"para": 3,
+"text": "He's one of the first people to work out how to mine bitcoin"
+},
+{
+"n": 7,
+"s": 49.57,
+"e": 51.2,
+"para": 3,
+"text": "So he has a lot of coins."
+},
+{
+"n": 13,
+"s": 52.11,
+"e": 55.91,
+"para": 4,
+"text": "And on the eighteenth of May 2010, he posts this on the foru"
+},
+{
+"n": 9,
+"s": 56.82,
+"e": 60.13,
+"para": 5,
+"text": "\"I'll pay 10,000 bitcoins for a couple of pizzas."
+},
+{
+"n": 15,
+"s": 60.6,
+"e": 64.75,
+"para": 5,
+"text": "Like maybe two large ones so I have some left over for the n"
+},
+{
+"n": 6,
+"s": 65.66,
+"e": 67.21,
+"para": 6,
+"text": "Nobody takes him up on it."
+},
+{
+"n": 2,
+"s": 67.68,
+"e": 68.44,
+"para": 6,
+"text": "For days."
+},
+{
+"n": 15,
+"s": 69.35,
+"e": 73.76,
+"para": 7,
+"text": "Now, you might picture him phoning the pizza shop and trying"
+},
+{
+"n": 3,
+"s": 74.23,
+"e": 75.37,
+"para": 7,
+"text": "Something like this."
+}
+]
+}

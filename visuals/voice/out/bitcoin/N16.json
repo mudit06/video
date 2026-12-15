@@ -1,0 +1,566 @@
+{
+"id": "N16",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 9,
+"s": 0.33,
+"e": 4.925,
+"para": 0,
+"text": "Bitcoin starts 2026 at about eighty-seven thousand dollars."
+},
+{
+"n": 5,
+"s": 5.395,
+"e": 7.045,
+"para": 0,
+"text": "Already well below its peak."
+},
+{
+"n": 5,
+"s": 7.955,
+"e": 9.165,
+"para": 1,
+"text": "And then it keeps sliding."
+},
+{
+"n": 8,
+"s": 9.635,
+"e": 11.885,
+"para": 1,
+"text": "Here are the reasons that have been reported."
+},
+{
+"n": 1,
+"s": 12.795,
+"e": 13.295,
+"para": 2,
+"text": "One."
+},
+{
+"n": 12,
+"s": 13.765,
+"e": 17.735,
+"para": 2,
+"text": "The money that rushed into those Wall Street funds starts ru"
+},
+{
+"n": 15,
+"s": 18.205,
+"e": 23.235,
+"para": 2,
+"text": "By early December, the bitcoin funds have seen six weeks in "
+},
+{
+"n": 4,
+"s": 23.705,
+"e": 25.475,
+"para": 2,
+"text": "Nearly eight billion dollars."
+},
+{
+"n": 11,
+"s": 26.385,
+"e": 29.905,
+"para": 3,
+"text": "Those funds were supposed to bring in steady, long-term mone"
+},
+{
+"n": 7,
+"s": 30.375,
+"e": 32.375,
+"para": 3,
+"text": "And many people did buy and hold."
+},
+{
+"n": 17,
+"s": 32.845,
+"e": 37.245,
+"para": 3,
+"text": "But a door that makes it easy to get in also makes it easy t"
+},
+{
+"n": 10,
+"s": 37.715,
+"e": 42.565,
+"para": 3,
+"text": "In 2024 and 2025, that door mostly swung one way."
+},
+{
+"n": 7,
+"s": 43.035,
+"e": 45.845,
+"para": 3,
+"text": "In late 2026, it swings the other."
+},
+{
+"n": 1,
+"s": 46.755,
+"e": 47.235,
+"para": 4,
+"text": "Two."
+},
+{
+"n": 2,
+"s": 47.705,
+"e": 48.705,
+"para": 4,
+"text": "Interest rates."
+},
+{
+"n": 11,
+"s": 49.175,
+"e": 53.535,
+"para": 4,
+"text": "The Federal Reserve raises rates in September, and again in "
+},
+{
+"n": 10,
+"s": 54.005,
+"e": 57.845,
+"para": 4,
+"text": "When safe savings pay more, riskier things look less attract"
+},
+{
+"n": 1,
+"s": 58.755,
+"e": 59.335,
+"para": 5,
+"text": "Three."
+},
+{
+"n": 3,
+"s": 59.805,
+"e": 60.715,
+"para": 5,
+"text": "A newer fear."
+},
+{
+"n": 21,
+"s": 61.185,
+"e": 70.175,
+"para": 5,
+"text": "Some people worry that powerful future computers, quantum co"
+},
+{
+"n": 7,
+"s": 70.645,
+"e": 73.055,
+"para": 5,
+"text": "Many experts say that worry is premature."
+},
+{
+"n": 10,
+"s": 73.525,
+"e": 76.893,
+"para": 5,
+"text": "But in a falling market, fear doesn't wait for experts."
+},
+{
+"n": 13,
+"s": 77.803,
+"e": 82.583,
+"para": 6,
+"text": "On the fifth of December, bitcoin touches close to forty-one"
+},
+{
+"n": 7,
+"s": 83.053,
+"e": 85.113,
+"para": 6,
+"text": "Its lowest point in almost two years."
+},
+{
+"n": 12,
+"s": 86.023,
+"e": 90.493,
+"para": 7,
+"text": "On the twelfth of December, it's around forty-seven thousand"
+},
+{
+"n": 7,
+"s": 90.963,
+"e": 92.593,
+"para": 7,
+"text": "Down by nearly half in a year."
+},
+{
+"n": 3,
+"s": 93.503,
+"e": 94.713,
+"para": 8,
+"text": "Remember the pizza."
+},
+{
+"n": 2,
+"s": 95.623,
+"e": 96.533,
+"para": 9,
+"text": "Two pizzas."
+},
+{
+"n": 7,
+"s": 97.003,
+"e": 100.103,
+"para": 9,
+"text": "Four hundred and seventy-seven million dollars."
+},
+{
+"n": 8,
+"s": 100.573,
+"e": 102.703,
+"para": 9,
+"text": "Still a lot of money for two pizzas."
+},
+{
+"n": 11,
+"s": 103.173,
+"e": 107.083,
+"para": 9,
+"text": "But almost eight hundred million dollars less than fourteen "
+},
+{
+"n": 5,
+"s": 107.993,
+"e": 109.123,
+"para": 10,
+"text": "Now look at this chart."
+},
+{
+"n": 10,
+"s": 109.593,
+"e": 112.993,
+"para": 10,
+"text": "Every time bitcoin has fallen by more than three-quarters."
+},
+{
+"n": 1,
+"s": 113.903,
+"e": 114.853,
+"para": 11,
+"text": "2011."
+},
+{
+"n": 5,
+"s": 115.323,
+"e": 116.983,
+"para": 11,
+"text": "Down more than ninety percent."
+},
+{
+"n": 3,
+"s": 117.893,
+"e": 119.833,
+"para": 12,
+"text": "2013 to 2015."
+},
+{
+"n": 4,
+"s": 120.303,
+"e": 121.453,
+"para": 12,
+"text": "Down more than eighty."
+},
+{
+"n": 3,
+"s": 122.363,
+"e": 124.393,
+"para": 13,
+"text": "2017 to 2018."
+},
+{
+"n": 3,
+"s": 124.863,
+"e": 125.993,
+"para": 13,
+"text": "Down eighty-four."
+},
+{
+"n": 3,
+"s": 126.903,
+"e": 129.103,
+"para": 14,
+"text": "2021 to 2022."
+},
+{
+"n": 3,
+"s": 129.573,
+"e": 130.923,
+"para": 14,
+"text": "Down seventy-seven."
+},
+{
+"n": 11,
+"s": 131.833,
+"e": 135.573,
+"para": 15,
+"text": "This fall, at its worst point, was about sixty-eight percent"
+},
+{
+"n": 9,
+"s": 136.483,
+"e": 140.343,
+"para": 16,
+"text": "Every one of those times, people wrote bitcoin's obituary."
+},
+{
+"n": 11,
+"s": 140.813,
+"e": 143.963,
+"para": 16,
+"text": "And every one of those times, so far, it came back."
+},
+{
+"n": 4,
+"s": 144.873,
+"e": 146.133,
+"para": 17,
+"text": "Is this time different?"
+},
+{
+"n": 2,
+"s": 146.603,
+"e": 147.713,
+"para": 17,
+"text": "Nobody knows."
+},
+{
+"n": 3,
+"s": 148.183,
+"e": 149.343,
+"para": 17,
+"text": "Not the experts."
+},
+{
+"n": 3,
+"s": 149.813,
+"e": 150.753,
+"para": 17,
+"text": "Not the funds."
+},
+{
+"n": 3,
+"s": 151.223,
+"e": 152.013,
+"para": 17,
+"text": "And not us."
+},
+{
+"n": 9,
+"s": 152.483,
+"e": 155.353,
+"para": 17,
+"text": "This is a history channel, not a crystal ball."
+},
+{
+"n": 8,
+"s": 155.823,
+"e": 158.843,
+"para": 17,
+"text": "And nothing in this video is financial advice."
+},
+{
+"n": 12,
+"s": 159.753,
+"e": 163.503,
+"para": 18,
+"text": "But there's one part of this story that hasn't changed since"
+},
+{
+"n": 15,
+"s": 164.413,
+"e": 169.563,
+"para": 19,
+"text": "Somewhere on that public ledger, there are about a million b"
+},
+{
+"n": 10,
+"s": 170.473,
+"e": 173.913,
+"para": 20,
+"text": "Researchers who studied the very first blocks found a patter"
+},
+{
+"n": 14,
+"s": 174.383,
+"e": 180.503,
+"para": 20,
+"text": "One miner, working almost alone in those early months, colle"
+},
+{
+"n": 6,
+"s": 180.973,
+"e": 183.053,
+"para": 20,
+"text": "Most people believe it was Satoshi."
+},
+{
+"n": 4,
+"s": 183.523,
+"e": 184.813,
+"para": 20,
+"text": "Nobody can prove it."
+},
+{
+"n": 9,
+"s": 185.723,
+"e": 188.183,
+"para": 21,
+"text": "Not one of those coins has ever been spent."
+},
+{
+"n": 5,
+"s": 188.653,
+"e": 190.303,
+"para": 21,
+"text": "Not at a thousand dollars."
+},
+{
+"n": 4,
+"s": 190.773,
+"e": 192.243,
+"para": 21,
+"text": "Not at twenty thousand."
+},
+{
+"n": 8,
+"s": 192.713,
+"e": 195.113,
+"para": 21,
+"text": "Not at a hundred and twenty-six thousand."
+},
+{
+"n": 12,
+"s": 196.023,
+"e": 199.693,
+"para": 22,
+"text": "Whoever controls them could be one of the richest people on "
+},
+{
+"n": 4,
+"s": 200.163,
+"e": 201.373,
+"para": 22,
+"text": "If they're still alive."
+},
+{
+"n": 6,
+"s": 201.843,
+"e": 203.353,
+"para": 22,
+"text": "If they still have the keys."
+},
+{
+"n": 5,
+"s": 204.263,
+"e": 205.633,
+"para": 23,
+"text": "They've never said a word."
+},
+{
+"n": 6,
+"s": 206.543,
+"e": 208.053,
+"para": 24,
+"text": "Now go back to the beginning."
+},
+{
+"n": 2,
+"s": 208.523,
+"e": 210.353,
+"para": 24,
+"text": "January 2009."
+},
+{
+"n": 3,
+"s": 210.823,
+"e": 212.053,
+"para": 24,
+"text": "The genesis block."
+},
+{
+"n": 6,
+"s": 212.523,
+"e": 214.763,
+"para": 24,
+"text": "The headline Satoshi hid inside it."
+},
+{
+"n": 8,
+"s": 215.673,
+"e": 218.753,
+"para": 25,
+"text": "\"Chancellor on brink of second bailout for banks.\""
+},
+{
+"n": 8,
+"s": 219.663,
+"e": 222.971,
+"para": 26,
+"text": "A coin invented because nobody trusted the banks."
+},
+{
+"n": 5,
+"s": 223.441,
+"e": 224.951,
+"para": 26,
+"text": "Now sold by Wall Street."
+},
+{
+"n": 4,
+"s": 225.421,
+"e": 226.831,
+"para": 26,
+"text": "Held in pension funds."
+},
+{
+"n": 6,
+"s": 227.301,
+"e": 229.181,
+"para": 26,
+"text": "And kept in a government reserve."
+},
+{
+"n": 1,
+"s": 230.091,
+"e": 230.821,
+"para": 27,
+"text": "Currency."
+},
+{
+"n": 1,
+"s": 231.291,
+"e": 231.821,
+"para": 27,
+"text": "Bubble."
+},
+{
+"n": 1,
+"s": 232.291,
+"e": 233.161,
+"para": 27,
+"text": "Revolution."
+},
+{
+"n": 5,
+"s": 233.631,
+"e": 235.111,
+"para": 27,
+"text": "It's been called all three."
+},
+{
+"n": 23,
+"s": 236.021,
+"e": 243.431,
+"para": 28,
+"text": "And in a house in Florida, a man who once paid ten thousand "
+},
+{
+"n": 3,
+"s": 244.341,
+"e": 245.551,
+"para": 29,
+"text": "Remember the pizza."
+}
+]
+}

@@ -1,0 +1,27 @@
+{
+"id": "N12",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 2.27,
+"para": 0,
+"text": "The dog coin, at least, is real."
+},
+{
+"n": 14,
+"s": 2.74,
+"e": 7.94,
+"para": 0,
+"text": "Dogecoin was created in 2013 as a joke, with a dog's face on"
+},
+{
+"n": 9,
+"s": 8.41,
+"e": 12.195,
+"para": 0,
+"text": "In 2021, it's worth tens of billions of dollars."
+}
+]
+}

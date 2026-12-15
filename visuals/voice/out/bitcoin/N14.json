@@ -1,0 +1,349 @@
+{
+"id": "N14",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 3.41,
+"para": 0,
+"text": "In March 2022, the cheap money stops."
+},
+{
+"n": 18,
+"s": 3.88,
+"e": 11.74,
+"para": 0,
+"text": "To fight rising prices, the US Federal Reserve starts raisin"
+},
+{
+"n": 14,
+"s": 12.65,
+"e": 16.32,
+"para": 1,
+"text": "And when the cheap money stops, you find out what was built "
+},
+{
+"n": 2,
+"s": 17.23,
+"e": 18.15,
+"para": 2,
+"text": "First, Terra."
+},
+{
+"n": 4,
+"s": 18.62,
+"e": 20.18,
+"para": 2,
+"text": "Terra was a \"stablecoin\"."
+},
+{
+"n": 11,
+"s": 20.65,
+"e": 24.93,
+"para": 2,
+"text": "A crypto coin designed to always be worth exactly one dollar"
+},
+{
+"n": 8,
+"s": 25.4,
+"e": 27.45,
+"para": 2,
+"text": "It wasn't backed by dollars in a bank."
+},
+{
+"n": 16,
+"s": 27.92,
+"e": 32.82,
+"para": 2,
+"text": "It was held at one dollar by an algorithm, and by a sister c"
+},
+{
+"n": 13,
+"s": 33.73,
+"e": 38.15,
+"para": 3,
+"text": "People were being offered around twenty percent interest a y"
+},
+{
+"n": 8,
+"s": 38.62,
+"e": 41.08,
+"para": 3,
+"text": "In a world where banks paid almost nothing."
+},
+{
+"n": 10,
+"s": 41.99,
+"e": 45.99,
+"para": 4,
+"text": "In May 2022, the dollar coin slips below one dollar."
+},
+{
+"n": 4,
+"s": 46.46,
+"e": 47.66,
+"para": 4,
+"text": "Then it keeps slipping."
+},
+{
+"n": 26,
+"s": 48.13,
+"e": 57.985,
+"para": 4,
+"text": "Holders rush for the exit, the algorithm prints more and mor"
+},
+{
+"n": 10,
+"s": 58.895,
+"e": 62.175,
+"para": 5,
+"text": "Tens of billions of dollars, gone in about a week."
+},
+{
+"n": 6,
+"s": 63.085,
+"e": 65.265,
+"para": 6,
+"text": "And bitcoin gets dragged in directly."
+},
+{
+"n": 19,
+"s": 65.735,
+"e": 72.605,
+"para": 6,
+"text": "To protect the dollar coin, the people behind Terra had buil"
+},
+{
+"n": 15,
+"s": 73.075,
+"e": 77.745,
+"para": 6,
+"text": "As the coin collapsed, almost all of that reserve was spent "
+},
+{
+"n": 14,
+"s": 78.655,
+"e": 83.105,
+"para": 7,
+"text": "Like dominoes, the lenders and funds that had bet on it star"
+},
+{
+"n": 12,
+"s": 83.575,
+"e": 89.375,
+"para": 7,
+"text": "In June, a major crypto lender called Celsius freezes its cu"
+},
+{
+"n": 6,
+"s": 89.845,
+"e": 92.075,
+"para": 7,
+"text": "A big crypto hedge fund collapses."
+},
+{
+"n": 3,
+"s": 92.545,
+"e": 93.615,
+"para": 7,
+"text": "Then another lender."
+},
+{
+"n": 7,
+"s": 94.525,
+"e": 96.335,
+"para": 8,
+"text": "And then, the biggest one of all."
+},
+{
+"n": 11,
+"s": 97.245,
+"e": 101.235,
+"para": 9,
+"text": "FTX was one of the largest crypto exchanges in the world."
+},
+{
+"n": 10,
+"s": 101.705,
+"e": 104.805,
+"para": 9,
+"text": "It had a Super Bowl advert starring a famous comedian."
+},
+{
+"n": 9,
+"s": 105.275,
+"e": 108.365,
+"para": 9,
+"text": "Its name was on a basketball arena in Miami."
+},
+{
+"n": 7,
+"s": 108.835,
+"e": 111.545,
+"para": 9,
+"text": "Its young founder was on magazine covers."
+},
+{
+"n": 13,
+"s": 112.455,
+"e": 117.005,
+"para": 10,
+"text": "If you've seen our bubbles video: Pets.com had a Super Bowl "
+},
+{
+"n": 17,
+"s": 117.915,
+"e": 125.695,
+"para": 11,
+"text": "In November 2022, a crypto news site publishes a leaked bala"
+},
+{
+"n": 18,
+"s": 126.165,
+"e": 131.395,
+"para": 11,
+"text": "It shows that a lot of its money is tied up in a token that "
+},
+{
+"n": 2,
+"s": 132.305,
+"e": 133.395,
+"para": 12,
+"text": "Customers panic."
+},
+{
+"n": 11,
+"s": 133.865,
+"e": 137.344,
+"para": 12,
+"text": "In three days, they try to take out billions of dollars."
+},
+{
+"n": 4,
+"s": 137.814,
+"e": 138.904,
+"para": 12,
+"text": "And it isn't there."
+},
+{
+"n": 10,
+"s": 139.814,
+"e": 144.654,
+"para": 13,
+"text": "On the eleventh of November 2022, FTX files for bankruptcy."
+},
+{
+"n": 9,
+"s": 145.124,
+"e": 148.814,
+"para": 13,
+"text": "Roughly eight billion dollars of customers' money is missing"
+},
+{
+"n": 3,
+"s": 149.724,
+"e": 151.064,
+"para": 14,
+"text": "Remember Mt. Gox."
+},
+{
+"n": 2,
+"s": 151.534,
+"e": 152.424,
+"para": 14,
+"text": "Same lesson."
+},
+{
+"n": 3,
+"s": 152.894,
+"e": 153.934,
+"para": 14,
+"text": "Eight years later."
+},
+{
+"n": 6,
+"s": 154.404,
+"e": 156.304,
+"para": 14,
+"text": "Not your keys, not your coins."
+},
+{
+"n": 21,
+"s": 157.214,
+"e": 167.014,
+"para": 15,
+"text": "In November 2023, FTX's founder, Sam Bankman-Fried, is found"
+},
+{
+"n": 11,
+"s": 167.484,
+"e": 171.954,
+"para": 15,
+"text": "In March 2024, he's sentenced to twenty-five years in prison"
+},
+{
+"n": 10,
+"s": 172.864,
+"e": 176.314,
+"para": 16,
+"text": "Bitcoin falls to around fifteen and a half thousand dollars."
+},
+{
+"n": 5,
+"s": 177.224,
+"e": 178.994,
+"para": 17,
+"text": "And here's the strange postscript."
+},
+{
+"n": 22,
+"s": 179.464,
+"e": 188.654,
+"para": 17,
+"text": "The people cleaning up FTX recover so much that most custome"
+},
+{
+"n": 6,
+"s": 189.124,
+"e": 192.314,
+"para": 17,
+"text": "But measured at November 2022 prices."
+},
+{
+"n": 23,
+"s": 192.784,
+"e": 201.544,
+"para": 17,
+"text": "If you'd had one bitcoin on FTX, you were paid back in dolla"
+},
+{
+"n": 5,
+"s": 202.014,
+"e": 203.434,
+"para": 17,
+"text": "Close to the very bottom."
+},
+{
+"n": 10,
+"s": 204.344,
+"e": 207.254,
+"para": 18,
+"text": "That year, a lot of people said crypto was finished."
+},
+{
+"n": 3,
+"s": 208.164,
+"e": 208.944,
+"para": 19,
+"text": "They were wrong."
+},
+{
+"n": 7,
+"s": 209.414,
+"e": 211.414,
+"para": 19,
+"text": "But not in the way anyone expected."
+}
+]
+}

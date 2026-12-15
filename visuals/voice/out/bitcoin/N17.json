@@ -1,0 +1,41 @@
+{
+"id": "N17",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.62,
+"para": 0,
+"text": "Was bitcoin a bubble?"
+},
+{
+"n": 9,
+"s": 2.09,
+"e": 5.845,
+"para": 0,
+"text": "Every bubble in history follows the same five stages."
+},
+{
+"n": 25,
+"s": 6.315,
+"e": 15.125,
+"para": 0,
+"text": "Click here for the ENTIRE history of stock market bubbles, f"
+},
+{
+"n": 9,
+"s": 16.035,
+"e": 19.505,
+"para": 1,
+"text": "And in the comments: currency, bubble, or digital gold?"
+},
+{
+"n": 2,
+"s": 19.975,
+"e": 20.705,
+"para": 1,
+"text": "One word."
+}
+]
+}

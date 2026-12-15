@@ -1,0 +1,174 @@
+{
+"id": "N11",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.54,
+"para": 0,
+"text": "March 2020."
+},
+{
+"n": 6,
+"s": 2.01,
+"e": 4.25,
+"para": 0,
+"text": "The pandemic hits, and markets crash."
+},
+{
+"n": 12,
+"s": 4.72,
+"e": 8.58,
+"para": 0,
+"text": "Bitcoin falls to under five thousand dollars in a couple of "
+},
+{
+"n": 16,
+"s": 9.49,
+"e": 14.55,
+"para": 1,
+"text": "And then governments and central banks do something on a sca"
+},
+{
+"n": 8,
+"s": 15.02,
+"e": 17.84,
+"para": 1,
+"text": "They pump trillions of dollars into the economy."
+},
+{
+"n": 6,
+"s": 18.31,
+"e": 20.36,
+"para": 1,
+"text": "Interest rates go to almost zero."
+},
+{
+"n": 3,
+"s": 21.27,
+"e": 22.8,
+"para": 2,
+"text": "Remember Satoshi's pitch."
+},
+{
+"n": 6,
+"s": 23.27,
+"e": 25.35,
+"para": 2,
+"text": "Money that no government can print."
+},
+{
+"n": 8,
+"s": 25.82,
+"e": 28.78,
+"para": 2,
+"text": "Right now, governments are printing like never before."
+},
+{
+"n": 9,
+"s": 29.25,
+"e": 32.29,
+"para": 2,
+"text": "And for the first time, big companies start listening."
+},
+{
+"n": 14,
+"s": 33.2,
+"e": 39.25,
+"para": 3,
+"text": "In August 2020, an American software company starts swapping"
+},
+{
+"n": 7,
+"s": 39.72,
+"e": 41.65,
+"para": 3,
+"text": "Then it borrows money to buy more."
+},
+{
+"n": 15,
+"s": 42.12,
+"e": 48.16,
+"para": 3,
+"text": "In February 2021, Tesla announces it has bought one and a ha"
+},
+{
+"n": 12,
+"s": 49.07,
+"e": 53.24,
+"para": 4,
+"text": "But that same year, the world starts paying attention to som"
+},
+{
+"n": 2,
+"s": 53.71,
+"e": 54.72,
+"para": 4,
+"text": "Remember mining?"
+},
+{
+"n": 7,
+"s": 55.19,
+"e": 58.116,
+"para": 4,
+"text": "All those computers racing to solve puzzles."
+},
+{
+"n": 15,
+"s": 58.586,
+"e": 64.206,
+"para": 4,
+"text": "By now, there are whole warehouses of specialised machines d"
+},
+{
+"n": 18,
+"s": 65.116,
+"e": 74.466,
+"para": 5,
+"text": "Researchers at the University of Cambridge estimate that bit"
+},
+{
+"n": 15,
+"s": 74.936,
+"e": 80.196,
+"para": 5,
+"text": "Supporters say much of it uses cheap, clean power that would"
+},
+{
+"n": 12,
+"s": 80.666,
+"e": 84.886,
+"para": 5,
+"text": "Critics say it's an enormous amount of energy for a payment "
+},
+{
+"n": 6,
+"s": 85.356,
+"e": 87.586,
+"para": 5,
+"text": "That argument still hasn't been settled."
+},
+{
+"n": 20,
+"s": 88.496,
+"e": 96.436,
+"para": 6,
+"text": "In May 2021, Tesla stops accepting bitcoin for its cars, say"
+},
+{
+"n": 8,
+"s": 97.346,
+"e": 100.156,
+"para": 7,
+"text": "And everywhere else, crypto turns into a game."
+},
+{
+"n": 2,
+"s": 100.626,
+"e": 101.796,
+"para": 7,
+"text": "Remember Grandpa?"
+}
+]
+}

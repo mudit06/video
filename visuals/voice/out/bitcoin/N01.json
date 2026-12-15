@@ -1,0 +1,195 @@
+{
+"id": "N01",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 20,
+"s": 0.33,
+"e": 9.811,
+"para": 0,
+"text": "Living people (Hanyecz, Ulbricht, Bankman-Fried and others) "
+},
+{
+"n": 9,
+"s": 10.281,
+"e": 13.181,
+"para": 0,
+"text": "No sketch puts words in a real person's mouth."
+},
+{
+"n": 6,
+"s": 13.651,
+"e": 16.681,
+"para": 0,
+"text": "Satoshi Nakamoto is presented as unknown."
+},
+{
+"n": 11,
+"s": 17.591,
+"e": 21.841,
+"para": 1,
+"text": "Fourteen months ago, bitcoin hit the highest price in its hi"
+},
+{
+"n": 9,
+"s": 22.311,
+"e": 24.921,
+"para": 1,
+"text": "Since then, it has lost more than sixty percent."
+},
+{
+"n": 7,
+"s": 25.391,
+"e": 27.291,
+"para": 1,
+"text": "And this isn't even its worst crash."
+},
+{
+"n": 3,
+"s": 27.761,
+"e": 28.851,
+"para": 1,
+"text": "Not even close."
+},
+{
+"n": 14,
+"s": 29.761,
+"e": 33.821,
+"para": 2,
+"text": "There's a decent chance some of your retirement money is cau"
+},
+{
+"n": 23,
+"s": 34.291,
+"e": 43.541,
+"para": 2,
+"text": "Since January 2024, Wall Street has sold bitcoin funds you c"
+},
+{
+"n": 1,
+"s": 44.451,
+"e": 44.991,
+"para": 3,
+"text": "Now."
+},
+{
+"n": 9,
+"s": 45.461,
+"e": 48.201,
+"para": 3,
+"text": "Go back to the twenty-second of May, 2010."
+},
+{
+"n": 2,
+"s": 49.111,
+"e": 50.481,
+"para": 4,
+"text": "Jacksonville, Florida."
+},
+{
+"n": 14,
+"s": 50.951,
+"e": 56.509,
+"para": 4,
+"text": "A programmer opens his front door to a delivery driver holdi"
+},
+{
+"n": 18,
+"s": 56.979,
+"e": 63.039,
+"para": 4,
+"text": "And he's paying for them, in a roundabout way, with somethin"
+},
+{
+"n": 3,
+"s": 63.949,
+"e": 65.199,
+"para": 5,
+"text": "Ten thousand bitcoin."
+},
+{
+"n": 6,
+"s": 65.669,
+"e": 68.163,
+"para": 5,
+"text": "Worth, that evening, about forty dollars."
+},
+{
+"n": 15,
+"s": 69.073,
+"e": 74.64,
+"para": 6,
+"text": "Fifteen years later, those same ten thousand coins were wort"
+},
+{
+"n": 13,
+"s": 75.55,
+"e": 79.44,
+"para": 7,
+"text": "And this month, they lost almost half their value in a singl"
+},
+{
+"n": 5,
+"s": 80.35,
+"e": 81.6,
+"para": 8,
+"text": "So what is this thing?"
+},
+{
+"n": 2,
+"s": 82.07,
+"e": 82.91,
+"para": 8,
+"text": "A currency?"
+},
+{
+"n": 2,
+"s": 83.38,
+"e": 84.01,
+"para": 8,
+"text": "A bubble?"
+},
+{
+"n": 2,
+"s": 84.48,
+"e": 85.44,
+"para": 8,
+"text": "A revolution?"
+},
+{
+"n": 3,
+"s": 85.91,
+"e": 87.0,
+"para": 8,
+"text": "Who invented it?"
+},
+{
+"n": 10,
+"s": 87.47,
+"e": 90.39,
+"para": 8,
+"text": "And why did they vanish without spending a single coin?"
+},
+{
+"n": 3,
+"s": 91.3,
+"e": 92.51,
+"para": 9,
+"text": "Remember the pizza."
+},
+{
+"n": 11,
+"s": 92.98,
+"e": 96.22,
+"para": 9,
+"text": "Because every chapter of this story comes with a price tag."
+},
+{
+"n": 17,
+"s": 97.13,
+"e": 101.975,
+"para": 10,
+"text": "And to understand it, we start in the worst year the banks h"
+}
+]
+}

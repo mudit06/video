@@ -1,0 +1,146 @@
+{
+"id": "N13",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 2.63,
+"para": 0,
+"text": "And then, whole countries get involved."
+},
+{
+"n": 4,
+"s": 3.1,
+"e": 4.1,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 24,
+"s": 5.01,
+"e": 15.2,
+"para": 1,
+"text": "On the seventh of September 2021, El Salvador becomes the fi"
+},
+{
+"n": 6,
+"s": 15.67,
+"e": 17.35,
+"para": 1,
+"text": "Shops are supposed to accept it."
+},
+{
+"n": 18,
+"s": 17.82,
+"e": 24.02,
+"para": 1,
+"text": "The government launches its own app, and gives thirty dollar"
+},
+{
+"n": 6,
+"s": 24.93,
+"e": 26.7,
+"para": 2,
+"text": "On launch day, the app struggles."
+},
+{
+"n": 5,
+"s": 27.17,
+"e": 29.21,
+"para": 2,
+"text": "And bitcoin's price falls sharply."
+},
+{
+"n": 12,
+"s": 30.12,
+"e": 33.48,
+"para": 3,
+"text": "At the other end of the map, China goes the opposite way."
+},
+{
+"n": 12,
+"s": 33.95,
+"e": 40.59,
+"para": 3,
+"text": "In 2021, it bans bitcoin mining, then declares all crypto tr"
+},
+{
+"n": 15,
+"s": 41.5,
+"e": 48.97,
+"para": 4,
+"text": "In 2022, the Central African Republic follows El Salvador, a"
+},
+{
+"n": 7,
+"s": 49.44,
+"e": 52.07,
+"para": 4,
+"text": "A year later, it quietly reverses course."
+},
+{
+"n": 5,
+"s": 52.98,
+"e": 54.61,
+"para": 5,
+"text": "And in El Salvador itself?"
+},
+{
+"n": 22,
+"s": 55.08,
+"e": 64.72,
+"para": 5,
+"text": "A university survey later finds that, in 2023, almost nine o"
+},
+{
+"n": 20,
+"s": 65.63,
+"e": 75.24,
+"para": 6,
+"text": "In early 2025, as part of a loan deal with the International"
+},
+{
+"n": 8,
+"s": 75.71,
+"e": 78.03,
+"para": 6,
+"text": "It's no longer something shops have to take."
+},
+{
+"n": 9,
+"s": 78.94,
+"e": 83.08,
+"para": 7,
+"text": "But back in November 2021, nobody's thinking about that."
+},
+{
+"n": 7,
+"s": 83.55,
+"e": 86.44,
+"para": 7,
+"text": "Bitcoin hits about sixty-nine thousand dollars."
+},
+{
+"n": 3,
+"s": 87.35,
+"e": 88.56,
+"para": 8,
+"text": "Remember the pizza."
+},
+{
+"n": 2,
+"s": 89.47,
+"e": 90.38,
+"para": 9,
+"text": "Two pizzas."
+},
+{
+"n": 6,
+"s": 90.85,
+"e": 93.43,
+"para": 9,
+"text": "Six hundred and ninety million dollars."
+}
+]
+}

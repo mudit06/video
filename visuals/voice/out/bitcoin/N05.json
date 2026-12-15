@@ -1,0 +1,370 @@
+{
+"id": "N05",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.7,
+"para": 0,
+"text": "February 2011."
+},
+{
+"n": 5,
+"s": 2.17,
+"e": 3.64,
+"para": 0,
+"text": "A new website goes live."
+},
+{
+"n": 6,
+"s": 4.11,
+"e": 5.63,
+"para": 0,
+"text": "You can't find it on Google."
+},
+{
+"n": 18,
+"s": 6.1,
+"e": 11.74,
+"para": 0,
+"text": "You need special software just to reach it, software that hi"
+},
+{
+"n": 4,
+"s": 12.65,
+"e": 14.02,
+"para": 1,
+"text": "It's called Silk Road."
+},
+{
+"n": 4,
+"s": 14.49,
+"e": 15.69,
+"para": 1,
+"text": "And it sells drugs."
+},
+{
+"n": 8,
+"s": 16.6,
+"e": 18.78,
+"para": 2,
+"text": "It looks a bit like an online shop."
+},
+{
+"n": 4,
+"s": 19.25,
+"e": 21.243,
+"para": 2,
+"text": "Sellers, reviews, star ratings."
+},
+{
+"n": 9,
+"s": 21.713,
+"e": 24.103,
+"para": 2,
+"text": "But no bank will touch a business like this."
+},
+{
+"n": 7,
+"s": 24.573,
+"e": 27.263,
+"para": 2,
+"text": "No card company will process its payments."
+},
+{
+"n": 13,
+"s": 28.173,
+"e": 31.583,
+"para": 3,
+"text": "So it uses the one kind of money that doesn't need a bank."
+},
+{
+"n": 9,
+"s": 32.493,
+"e": 35.313,
+"para": 4,
+"text": "This is where bitcoin gets its first real job."
+},
+{
+"n": 2,
+"s": 35.783,
+"e": 36.713,
+"para": 4,
+"text": "Not pizza."
+},
+{
+"n": 2,
+"s": 37.183,
+"e": 38.153,
+"para": 4,
+"text": "Not coffee."
+},
+{
+"n": 10,
+"s": 38.623,
+"e": 41.813,
+"para": 4,
+"text": "Paying for things that people didn't want anyone to see."
+},
+{
+"n": 12,
+"s": 42.723,
+"e": 48.083,
+"para": 5,
+"text": "In June 2011, a news website publishes an article about Silk"
+},
+{
+"n": 14,
+"s": 48.553,
+"e": 53.113,
+"para": 5,
+"text": "Within days, a United States senator is calling for it to be"
+},
+{
+"n": 5,
+"s": 54.023,
+"e": 55.883,
+"para": 6,
+"text": "And bitcoin's price goes wild."
+},
+{
+"n": 9,
+"s": 56.353,
+"e": 60.333,
+"para": 6,
+"text": "In early June 2011, it hits about thirty dollars."
+},
+{
+"n": 6,
+"s": 60.803,
+"e": 62.893,
+"para": 6,
+"text": "By November, it's worth about two."
+},
+{
+"n": 7,
+"s": 63.363,
+"e": 65.383,
+"para": 6,
+"text": "A fall of more than ninety percent."
+},
+{
+"n": 3,
+"s": 66.293,
+"e": 67.683,
+"para": 7,
+"text": "Bitcoin's first crash."
+},
+{
+"n": 4,
+"s": 68.153,
+"e": 69.353,
+"para": 7,
+"text": "Far from its last."
+},
+{
+"n": 6,
+"s": 70.263,
+"e": 71.933,
+"para": 8,
+"text": "And it isn't only Silk Road."
+},
+{
+"n": 12,
+"s": 72.403,
+"e": 76.723,
+"para": 8,
+"text": "That same June, the biggest bitcoin exchange in the world is"
+},
+{
+"n": 16,
+"s": 77.193,
+"e": 81.773,
+"para": 8,
+"text": "For a few minutes, on its screens, the price of a bitcoin fa"
+},
+{
+"n": 3,
+"s": 82.243,
+"e": 83.633,
+"para": 8,
+"text": "Remember that exchange."
+},
+{
+"n": 3,
+"s": 84.103,
+"e": 85.063,
+"para": 8,
+"text": "It's coming back."
+},
+{
+"n": 9,
+"s": 85.973,
+"e": 88.643,
+"para": 9,
+"text": "Here's the thing people get wrong about Silk Road."
+},
+{
+"n": 4,
+"s": 89.113,
+"e": 91.213,
+"para": 9,
+"text": "Bitcoin isn't actually anonymous."
+},
+{
+"n": 9,
+"s": 91.683,
+"e": 95.383,
+"para": 9,
+"text": "Every single transaction sits on that public ledger forever."
+},
+{
+"n": 18,
+"s": 95.853,
+"e": 101.283,
+"para": 9,
+"text": "If anyone ever connects a name to a wallet, they can follow "
+},
+{
+"n": 7,
+"s": 102.193,
+"e": 104.963,
+"para": 10,
+"text": "And that, slowly, is what investigators do."
+},
+{
+"n": 11,
+"s": 105.873,
+"e": 110.173,
+"para": 11,
+"text": "The person running Silk Road calls himself the Dread Pirate "
+},
+{
+"n": 29,
+"s": 110.643,
+"e": 120.853,
+"para": 11,
+"text": "A name borrowed from the film The Princess Bride, where the "
+},
+{
+"n": 9,
+"s": 121.763,
+"e": 124.283,
+"para": 12,
+"text": "The trail that leads to him isn't high-tech."
+},
+{
+"n": 21,
+"s": 124.753,
+"e": 132.653,
+"para": 12,
+"text": "A tax investigator working on the case goes back through old"
+},
+{
+"n": 12,
+"s": 133.123,
+"e": 137.833,
+"para": 12,
+"text": "He finds a user called \"altoid\" promoting the site in early "
+},
+{
+"n": 14,
+"s": 138.303,
+"e": 143.073,
+"para": 12,
+"text": "And months later, the same user posting a job advert on a bi"
+},
+{
+"n": 5,
+"s": 143.543,
+"e": 145.413,
+"para": 12,
+"text": "With a personal email address."
+},
+{
+"n": 9,
+"s": 146.323,
+"e": 148.893,
+"para": 13,
+"text": "The email address has a real name in it."
+},
+{
+"n": 25,
+"s": 149.803,
+"e": 160.343,
+"para": 14,
+"text": "On the first of October 2013, in a public library in San Fra"
+},
+{
+"n": 11,
+"s": 160.813,
+"e": 164.173,
+"para": 14,
+"text": "They take his laptop while it's still open and logged in."
+},
+{
+"n": 17,
+"s": 165.083,
+"e": 171.943,
+"para": 15,
+"text": "He's convicted of running Silk Road, and in 2015, he's sente"
+},
+{
+"n": 23,
+"s": 172.853,
+"e": 181.993,
+"para": 16,
+"text": "The government seizes about a hundred and seventy-four thous"
+},
+{
+"n": 6,
+"s": 182.463,
+"e": 184.243,
+"para": 16,
+"text": "A few hundred dollars per coin."
+},
+{
+"n": 3,
+"s": 185.153,
+"e": 186.363,
+"para": 17,
+"text": "Remember the pizza."
+},
+{
+"n": 18,
+"s": 186.833,
+"e": 193.011,
+"para": 17,
+"text": "On the day of the arrest, Laszlo's ten thousand coins are al"
+},
+{
+"n": 18,
+"s": 193.921,
+"e": 202.081,
+"para": 18,
+"text": "And in January 2025, nearly twelve years after the arrest, R"
+},
+{
+"n": 10,
+"s": 202.991,
+"e": 206.669,
+"para": 19,
+"text": "But by 2013, bitcoin is moving out of the shadows."
+},
+{
+"n": 6,
+"s": 207.139,
+"e": 208.829,
+"para": 19,
+"text": "Ordinary people want to buy it."
+},
+{
+"n": 11,
+"s": 209.299,
+"e": 212.181,
+"para": 19,
+"text": "And most of them are buying it in the same place."
+}
+]
+}

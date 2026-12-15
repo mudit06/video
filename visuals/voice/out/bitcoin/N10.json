@@ -1,0 +1,118 @@
+{
+"id": "N10",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.54,
+"para": 0,
+"text": "Remember the pizza."
+},
+{
+"n": 2,
+"s": 2.45,
+"e": 3.36,
+"para": 1,
+"text": "Two pizzas."
+},
+{
+"n": 4,
+"s": 3.83,
+"e": 5.37,
+"para": 1,
+"text": "Two hundred million dollars."
+},
+{
+"n": 16,
+"s": 6.28,
+"e": 12.767,
+"para": 2,
+"text": "And that same month, the big Chicago futures exchanges start"
+},
+{
+"n": 19,
+"s": 13.237,
+"e": 18.637,
+"para": 2,
+"text": "For the first time, Wall Street has an easy way to bet again"
+},
+{
+"n": 13,
+"s": 19.107,
+"e": 23.877,
+"para": 2,
+"text": "The biggest of them opens for business on the very weekend b"
+},
+{
+"n": 2,
+"s": 24.787,
+"e": 25.687,
+"para": 3,
+"text": "Stage four."
+},
+{
+"n": 2,
+"s": 26.157,
+"e": 27.057,
+"para": 3,
+"text": "Stage five."
+},
+{
+"n": 11,
+"s": 27.967,
+"e": 32.117,
+"para": 4,
+"text": "Over the next twelve months, bitcoin falls about eighty-four"
+},
+{
+"n": 11,
+"s": 32.587,
+"e": 37.545,
+"para": 4,
+"text": "By December 2018, it's worth around three thousand, two hund"
+},
+{
+"n": 7,
+"s": 38.455,
+"e": 41.153,
+"para": 5,
+"text": "Most of the ICO coins become worthless."
+},
+{
+"n": 4,
+"s": 41.623,
+"e": 42.803,
+"para": 5,
+"text": "And the drinks company?"
+},
+{
+"n": 12,
+"s": 43.273,
+"e": 47.893,
+"para": 5,
+"text": "A few years later, regulators remove its shares from the sto"
+},
+{
+"n": 10,
+"s": 48.803,
+"e": 51.833,
+"para": 6,
+"text": "Every stage of the bubble meter, in a single year."
+},
+{
+"n": 2,
+"s": 52.743,
+"e": 53.623,
+"para": 7,
+"text": "And Grandpa?"
+},
+{
+"n": 3,
+"s": 54.093,
+"e": 54.983,
+"para": 7,
+"text": "He'll be back."
+}
+]
+}

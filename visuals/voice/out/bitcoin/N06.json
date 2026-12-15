@@ -1,0 +1,62 @@
+{
+"id": "N06",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 2.21,
+"para": 0,
+"text": "The place is called Mt. Gox."
+},
+{
+"n": 6,
+"s": 3.12,
+"e": 4.73,
+"para": 1,
+"text": "The name sounds like a mountain."
+},
+{
+"n": 2,
+"s": 5.2,
+"e": 5.98,
+"para": 1,
+"text": "It isn't."
+},
+{
+"n": 8,
+"s": 6.45,
+"e": 10.0,
+"para": 1,
+"text": "It stands for \"Magic: The Gathering Online eXchange\"."
+},
+{
+"n": 14,
+"s": 10.47,
+"e": 14.6,
+"para": 1,
+"text": "The website was first set up for trading cards from a fantas"
+},
+{
+"n": 11,
+"s": 15.51,
+"e": 19.94,
+"para": 2,
+"text": "In 2010, its founder turns it into a bitcoin exchange instea"
+},
+{
+"n": 13,
+"s": 20.41,
+"e": 24.43,
+"para": 2,
+"text": "A year later, he sells it to a French programmer living in T"
+},
+{
+"n": 22,
+"s": 24.9,
+"e": 33.62,
+"para": 2,
+"text": "And by 2013, this former card-trading site is handling somet"
+}
+]
+}

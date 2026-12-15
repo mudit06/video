@@ -1,0 +1,27 @@
+{
+"id": "L06",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.26,
+"para": 0,
+"text": "We take cash."
+},
+{
+"n": 2,
+"s": 1.73,
+"e": 2.48,
+"para": 0,
+"text": "Or cards."
+},
+{
+"n": 2,
+"s": 2.95,
+"e": 3.8,
+"para": 0,
+"text": "Or coupons."
+}
+]
+}
