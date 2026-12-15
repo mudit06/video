@@ -1,0 +1,48 @@
+{
+"id": "N23",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 10,
+"s": 0.33,
+"e": 3.87,
+"para": 0,
+"text": "When bubbles burst, people always run to the same place."
+},
+{
+"n": 11,
+"s": 4.34,
+"e": 8.24,
+"para": 0,
+"text": "For five thousand years, it's been the same soft yellow meta"
+},
+{
+"n": 22,
+"s": 8.71,
+"e": 16.73,
+"para": 0,
+"text": "Click here for the ENTIRE history of gold, and why kings, em"
+},
+{
+"n": 5,
+"s": 17.64,
+"e": 19.33,
+"para": 1,
+"text": "And in the comments: AI."
+},
+{
+"n": 3,
+"s": 19.8,
+"e": 21.26,
+"para": 1,
+"text": "Bubble, or revolution?"
+},
+{
+"n": 2,
+"s": 21.73,
+"e": 22.46,
+"para": 1,
+"text": "One word."
+}
+]
+}

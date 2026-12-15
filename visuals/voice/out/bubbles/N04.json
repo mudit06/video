@@ -1,0 +1,146 @@
+{
+"id": "N04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 1.85,
+"para": 0,
+"text": "That's real, or close to it."
+},
+{
+"n": 5,
+"s": 2.32,
+"e": 3.96,
+"para": 0,
+"text": "The Dutch called it \"windhandel\"."
+},
+{
+"n": 3,
+"s": 4.43,
+"e": 5.47,
+"para": 0,
+"text": "Trading in wind."
+},
+{
+"n": 2,
+"s": 6.38,
+"e": 7.27,
+"para": 1,
+"text": "Stage two."
+},
+{
+"n": 2,
+"s": 7.74,
+"e": 8.66,
+"para": 1,
+"text": "Stage three."
+},
+{
+"n": 25,
+"s": 9.13,
+"e": 17.38,
+"para": 1,
+"text": "Prices for the rarest bulbs climb into the thousands of guil"
+},
+{
+"n": 17,
+"s": 18.29,
+"e": 25.19,
+"para": 2,
+"text": "And then, in the first week of February 1637, in Haarlem, th"
+},
+{
+"n": 8,
+"s": 25.66,
+"e": 28.51,
+"para": 2,
+"text": "Within days, the panic spreads across the country."
+},
+{
+"n": 9,
+"s": 28.98,
+"e": 32.6,
+"para": 2,
+"text": "Promises to buy bulbs become worthless pieces of paper."
+},
+{
+"n": 2,
+"s": 33.51,
+"e": 34.41,
+"para": 3,
+"text": "Stage five."
+},
+{
+"n": 10,
+"s": 35.32,
+"e": 37.79,
+"para": 4,
+"text": "Now, here's where we have to be honest with you."
+},
+{
+"n": 11,
+"s": 38.26,
+"e": 41.93,
+"para": 4,
+"text": "You may have heard that tulip mania ruined the Dutch economy"
+},
+{
+"n": 6,
+"s": 42.4,
+"e": 44.73,
+"para": 4,
+"text": "That people threw themselves into canals."
+},
+{
+"n": 13,
+"s": 45.2,
+"e": 49.08,
+"para": 4,
+"text": "That a sailor once ate a priceless bulb thinking it was an o"
+},
+{
+"n": 22,
+"s": 49.99,
+"e": 57.1,
+"para": 5,
+"text": "Most of that comes from a book written two hundred years lat"
+},
+{
+"n": 24,
+"s": 57.57,
+"e": 66.79,
+"para": 5,
+"text": "When the historian Anne Goldgar went through the actual Dutc"
+},
+{
+"n": 8,
+"s": 67.7,
+"e": 69.917,
+"para": 6,
+"text": "The legend is much bigger than the crash."
+},
+{
+"n": 9,
+"s": 70.827,
+"e": 73.097,
+"para": 7,
+"text": "But the shape of it, the meter, was real."
+},
+{
+"n": 10,
+"s": 73.567,
+"e": 76.705,
+"para": 7,
+"text": "And the next time it happened, it wasn't over flowers."
+},
+{
+"n": 5,
+"s": 77.175,
+"e": 78.645,
+"para": 7,
+"text": "It was over money itself."
+}
+]
+}

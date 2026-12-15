@@ -1,0 +1,167 @@
+{
+"id": "N10",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 2.066,
+"para": 0,
+"text": "Britain, the 1840s."
+},
+{
+"n": 16,
+"s": 2.536,
+"e": 8.056,
+"para": 0,
+"text": "The richest country on the planet, and the inventor of somet"
+},
+{
+"n": 3,
+"s": 8.526,
+"e": 9.676,
+"para": 0,
+"text": "The steam railway."
+},
+{
+"n": 2,
+"s": 10.586,
+"e": 11.446,
+"para": 1,
+"text": "Stage one."
+},
+{
+"n": 3,
+"s": 11.916,
+"e": 13.406,
+"para": 1,
+"text": "Something genuinely new."
+},
+{
+"n": 7,
+"s": 14.316,
+"e": 16.426,
+"para": 2,
+"text": "The first lines are a huge success."
+},
+{
+"n": 11,
+"s": 16.896,
+"e": 21.276,
+"para": 2,
+"text": "Trains go faster than anything humans have ever travelled on"
+},
+{
+"n": 5,
+"s": 21.746,
+"e": 23.576,
+"para": 2,
+"text": "Towns connected by rail boom."
+},
+{
+"n": 9,
+"s": 24.046,
+"e": 27.855,
+"para": 2,
+"text": "And investors notice that railway shares pay good dividends."
+},
+{
+"n": 7,
+"s": 28.765,
+"e": 32.265,
+"para": 3,
+"text": "So by 1845, everyone wants a railway."
+},
+{
+"n": 5,
+"s": 32.735,
+"e": 34.745,
+"para": 3,
+"text": "And everyone wants railway shares."
+},
+{
+"n": 7,
+"s": 35.655,
+"e": 38.435,
+"para": 4,
+"text": "Hundreds of new railway companies are proposed."
+},
+{
+"n": 5,
+"s": 38.905,
+"e": 40.795,
+"para": 4,
+"text": "Lines from everywhere to everywhere."
+},
+{
+"n": 6,
+"s": 41.265,
+"e": 43.315,
+"para": 4,
+"text": "Parliament approves them by the hundred."
+},
+{
+"n": 12,
+"s": 44.225,
+"e": 47.135,
+"para": 5,
+"text": "And the man at the centre of it all is George Hudson."
+},
+{
+"n": 10,
+"s": 47.605,
+"e": 51.295,
+"para": 5,
+"text": "A draper's apprentice from York who becomes the \"Railway Kin"
+},
+{
+"n": 9,
+"s": 51.765,
+"e": 54.615,
+"para": 5,
+"text": "He controls more than a thousand miles of line."
+},
+{
+"n": 4,
+"s": 55.085,
+"e": 56.645,
+"para": 5,
+"text": "He's elected to Parliament."
+},
+{
+"n": 6,
+"s": 57.115,
+"e": 58.765,
+"para": 5,
+"text": "People queue to shake his hand."
+},
+{
+"n": 2,
+"s": 59.675,
+"e": 60.595,
+"para": 6,
+"text": "Stage three."
+},
+{
+"n": 4,
+"s": 61.065,
+"e": 62.475,
+"para": 6,
+"text": "And everyone is buying."
+},
+{
+"n": 6,
+"s": 62.945,
+"e": 65.615,
+"para": 6,
+"text": "Even Charles Darwin buys railway shares."
+},
+{
+"n": 5,
+"s": 66.085,
+"e": 67.715,
+"para": 6,
+"text": "So do the Bront\u00eb sisters."
+}
+]
+}

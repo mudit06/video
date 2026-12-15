@@ -1,0 +1,356 @@
+{
+"id": "N12",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 1.04,
+"para": 0,
+"text": "America."
+},
+{
+"n": 2,
+"s": 1.51,
+"e": 2.89,
+"para": 0,
+"text": "The 1920s."
+},
+{
+"n": 15,
+"s": 3.36,
+"e": 8.49,
+"para": 0,
+"text": "The First World War is over, and America is the new richest "
+},
+{
+"n": 7,
+"s": 9.4,
+"e": 11.46,
+"para": 1,
+"text": "And there's a flood of new technology."
+},
+{
+"n": 1,
+"s": 11.93,
+"e": 12.55,
+"para": 1,
+"text": "Cars."
+},
+{
+"n": 4,
+"s": 13.02,
+"e": 14.72,
+"para": 1,
+"text": "Electricity in every home."
+},
+{
+"n": 1,
+"s": 15.19,
+"e": 16.32,
+"para": 1,
+"text": "Refrigerators."
+},
+{
+"n": 7,
+"s": 16.79,
+"e": 19.16,
+"para": 1,
+"text": "And the most exciting of all: radio."
+},
+{
+"n": 2,
+"s": 20.07,
+"e": 20.93,
+"para": 2,
+"text": "Stage one."
+},
+{
+"n": 11,
+"s": 21.84,
+"e": 24.77,
+"para": 3,
+"text": "And the first sign of what's coming isn't on Wall Street."
+},
+{
+"n": 3,
+"s": 25.24,
+"e": 26.28,
+"para": 3,
+"text": "It's in Florida."
+},
+{
+"n": 12,
+"s": 27.19,
+"e": 32.22,
+"para": 4,
+"text": "In the mid-1920s, Florida land becomes the hottest thing in "
+},
+{
+"n": 17,
+"s": 32.69,
+"e": 39.37,
+"para": 4,
+"text": "Swamp is divided into building plots and sold from glossy br"
+},
+{
+"n": 11,
+"s": 39.84,
+"e": 44.27,
+"para": 4,
+"text": "Plots are bought and resold several times before anyone even"
+},
+{
+"n": 24,
+"s": 44.74,
+"e": 53.55,
+"para": 4,
+"text": "In Miami, so many people are trading land that the city repo"
+},
+{
+"n": 7,
+"s": 54.46,
+"e": 57.54,
+"para": 5,
+"text": "Then in 1926, the buyers dry up."
+},
+{
+"n": 6,
+"s": 58.01,
+"e": 59.87,
+"para": 5,
+"text": "And then a hurricane hits Miami."
+},
+{
+"n": 5,
+"s": 60.34,
+"e": 61.88,
+"para": 5,
+"text": "The Florida boom is over."
+},
+{
+"n": 2,
+"s": 62.79,
+"e": 63.69,
+"para": 6,
+"text": "Stage five."
+},
+{
+"n": 2,
+"s": 64.16,
+"e": 64.85,
+"para": 6,
+"text": "A warning."
+},
+{
+"n": 3,
+"s": 65.32,
+"e": 66.85,
+"para": 6,
+"text": "Almost nobody listens."
+},
+{
+"n": 12,
+"s": 67.76,
+"e": 73.16,
+"para": 7,
+"text": "The hottest stock in America is RCA, the Radio Corporation o"
+},
+{
+"n": 11,
+"s": 73.63,
+"e": 77.43,
+"para": 7,
+"text": "Through the late twenties, its share price climbs many times"
+},
+{
+"n": 10,
+"s": 78.34,
+"e": 82.3,
+"para": 8,
+"text": "But the real fuel of the 1920s boom isn't radio."
+},
+{
+"n": 7,
+"s": 82.77,
+"e": 84.87,
+"para": 8,
+"text": "It's a trick called buying on margin."
+},
+{
+"n": 7,
+"s": 85.78,
+"e": 87.911,
+"para": 9,
+"text": "You want a thousand dollars of shares?"
+},
+{
+"n": 4,
+"s": 88.381,
+"e": 89.491,
+"para": 9,
+"text": "Put down a hundred."
+},
+{
+"n": 8,
+"s": 89.961,
+"e": 92.461,
+"para": 9,
+"text": "Borrow the other nine hundred from your broker."
+},
+{
+"n": 11,
+"s": 92.931,
+"e": 96.311,
+"para": 9,
+"text": "If the shares go up ten percent, you've doubled your money."
+},
+{
+"n": 7,
+"s": 97.221,
+"e": 99.031,
+"para": 10,
+"text": "And if they go down ten percent?"
+},
+{
+"n": 3,
+"s": 99.941,
+"e": 100.951,
+"para": 11,
+"text": "Hold that thought."
+},
+{
+"n": 2,
+"s": 101.861,
+"e": 102.751,
+"para": 12,
+"text": "Stage two."
+},
+{
+"n": 2,
+"s": 103.221,
+"e": 104.141,
+"para": 12,
+"text": "Stage three."
+},
+{
+"n": 10,
+"s": 104.611,
+"e": 109.931,
+"para": 12,
+"text": "By 1929, ordinary Americans are buying shares with borrowed "
+},
+{
+"n": 2,
+"s": 110.401,
+"e": 111.461,
+"para": 12,
+"text": "Taxi drivers."
+},
+{
+"n": 1,
+"s": 111.931,
+"e": 112.611,
+"para": 12,
+"text": "Waiters."
+},
+{
+"n": 1,
+"s": 113.081,
+"e": 113.961,
+"para": 12,
+"text": "Housewives."
+},
+{
+"n": 22,
+"s": 114.431,
+"e": 121.901,
+"para": 12,
+"text": "There's a famous story that the banker Joseph Kennedy sold a"
+},
+{
+"n": 4,
+"s": 122.371,
+"e": 123.731,
+"para": 12,
+"text": "It's probably a legend."
+},
+{
+"n": 9,
+"s": 124.201,
+"e": 126.301,
+"para": 12,
+"text": "But it tells you what the mood felt like."
+},
+{
+"n": 10,
+"s": 127.211,
+"e": 131.401,
+"para": 13,
+"text": "The Dow Jones peaks on the third of September 1929."
+},
+{
+"n": 32,
+"s": 132.311,
+"e": 145.311,
+"para": 14,
+"text": "And in the middle of October, one of America's most famous e"
+},
+{
+"n": 4,
+"s": 146.221,
+"e": 147.471,
+"para": 15,
+"text": "This time is different."
+},
+{
+"n": 5,
+"s": 148.381,
+"e": 150.201,
+"para": 16,
+"text": "Nine days later, it begins."
+},
+{
+"n": 6,
+"s": 151.111,
+"e": 153.121,
+"para": 17,
+"text": "Thursday, the twenty-fourth of October."
+},
+{
+"n": 2,
+"s": 153.591,
+"e": 154.611,
+"para": 17,
+"text": "Black Thursday."
+},
+{
+"n": 11,
+"s": 155.081,
+"e": 158.691,
+"para": 17,
+"text": "Prices fall so fast that the ticker machines can't keep up."
+},
+{
+"n": 8,
+"s": 159.161,
+"e": 162.221,
+"para": 17,
+"text": "Crowds gather outside the New York Stock Exchange."
+},
+{
+"n": 6,
+"s": 163.131,
+"e": 165.091,
+"para": 18,
+"text": "And then Tuesday, the twenty-ninth."
+},
+{
+"n": 2,
+"s": 165.561,
+"e": 166.531,
+"para": 18,
+"text": "Black Tuesday."
+}
+]
+}

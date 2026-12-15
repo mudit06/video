@@ -1,0 +1,97 @@
+{
+"id": "N02",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 1.84,
+"para": 0,
+"text": "Before we start, one tool."
+},
+{
+"n": 13,
+"s": 2.75,
+"e": 8.76,
+"para": 1,
+"text": "Economists who study manias describe five stages, and they r"
+},
+{
+"n": 6,
+"s": 9.67,
+"e": 12.59,
+"para": 2,
+"text": "Stage one: something genuinely new appears."
+},
+{
+"n": 9,
+"s": 13.06,
+"e": 16.09,
+"para": 2,
+"text": "A new trade, a new technology, a new idea."
+},
+{
+"n": 4,
+"s": 17.0,
+"e": 18.34,
+"para": 3,
+"text": "Stage two: the boom."
+},
+{
+"n": 8,
+"s": 18.81,
+"e": 22.07,
+"para": 3,
+"text": "Prices rise, and borrowed money starts pouring in."
+},
+{
+"n": 3,
+"s": 22.98,
+"e": 24.55,
+"para": 4,
+"text": "Stage three: euphoria."
+},
+{
+"n": 16,
+"s": 25.02,
+"e": 30.06,
+"para": 4,
+"text": "People who know nothing about the thing start buying it, bec"
+},
+{
+"n": 9,
+"s": 30.53,
+"e": 33.29,
+"para": 4,
+"text": "And the experts explain why this time is different."
+},
+{
+"n": 8,
+"s": 34.2,
+"e": 37.56,
+"para": 5,
+"text": "Stage four: the smart money quietly starts selling."
+},
+{
+"n": 3,
+"s": 38.47,
+"e": 39.83,
+"para": 6,
+"text": "Stage five: panic."
+},
+{
+"n": 6,
+"s": 40.74,
+"e": 42.3,
+"para": 7,
+"text": "Keep your eye on this meter."
+},
+{
+"n": 10,
+"s": 42.77,
+"e": 45.37,
+"para": 7,
+"text": "By the end, you'll be able to read it yourself."
+}
+]
+}

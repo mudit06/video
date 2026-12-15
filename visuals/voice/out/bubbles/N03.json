@@ -1,0 +1,195 @@
+{
+"id": "N03",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 12,
+"s": 1.8,
+"e": 6.24,
+"para": 0,
+"text": "In the 1600s, the Dutch Republic is the richest place in Eur"
+},
+{
+"n": 8,
+"s": 6.71,
+"e": 9.16,
+"para": 0,
+"text": "Its ships trade from Japan to the Caribbean."
+},
+{
+"n": 10,
+"s": 9.63,
+"e": 13.34,
+"para": 0,
+"text": "It has the world's first big stock exchange, in Amsterdam."
+},
+{
+"n": 8,
+"s": 13.81,
+"e": 15.99,
+"para": 0,
+"text": "And its merchants have money to show off."
+},
+{
+"n": 11,
+"s": 16.9,
+"e": 19.92,
+"para": 1,
+"text": "And the most fashionable way to show off is a tulip."
+},
+{
+"n": 6,
+"s": 20.83,
+"e": 22.96,
+"para": 2,
+"text": "Tulips came from the Ottoman Empire."
+},
+{
+"n": 7,
+"s": 23.43,
+"e": 25.54,
+"para": 2,
+"text": "They were exotic, and they were beautiful."
+},
+{
+"n": 20,
+"s": 26.01,
+"e": 33.075,
+"para": 2,
+"text": "And the most beautiful of all were the \"broken\" tulips, with"
+},
+{
+"n": 3,
+"s": 33.545,
+"e": 34.465,
+"para": 2,
+"text": "White and red."
+},
+{
+"n": 3,
+"s": 34.935,
+"e": 35.975,
+"para": 2,
+"text": "White and purple."
+},
+{
+"n": 8,
+"s": 36.885,
+"e": 39.295,
+"para": 3,
+"text": "Here's the twist nobody knew at the time."
+},
+{
+"n": 11,
+"s": 39.765,
+"e": 43.935,
+"para": 3,
+"text": "Those flames were caused by a virus, carried by tiny insects"
+},
+{
+"n": 8,
+"s": 44.405,
+"e": 46.845,
+"para": 3,
+"text": "The most expensive flowers in Europe were sick."
+},
+{
+"n": 13,
+"s": 47.755,
+"e": 53.153,
+"para": 4,
+"text": "And because nobody understood the virus, nobody could breed "
+},
+{
+"n": 7,
+"s": 53.623,
+"e": 56.143,
+"para": 4,
+"text": "Every flamed bulb was a lottery ticket."
+},
+{
+"n": 5,
+"s": 57.053,
+"e": 58.483,
+"para": 5,
+"text": "Stage one on the meter."
+},
+{
+"n": 2,
+"s": 58.953,
+"e": 59.843,
+"para": 5,
+"text": "Something new."
+},
+{
+"n": 10,
+"s": 60.753,
+"e": 64.593,
+"para": 6,
+"text": "By the mid-1630s, ordinary people start to join in."
+},
+{
+"n": 1,
+"s": 65.063,
+"e": 65.743,
+"para": 6,
+"text": "Weavers."
+},
+{
+"n": 1,
+"s": 66.213,
+"e": 66.923,
+"para": 6,
+"text": "Bakers."
+},
+{
+"n": 1,
+"s": 67.393,
+"e": 68.223,
+"para": 6,
+"text": "Innkeepers."
+},
+{
+"n": 5,
+"s": 68.693,
+"e": 70.023,
+"para": 6,
+"text": "And they discover a trick."
+},
+{
+"n": 7,
+"s": 70.493,
+"e": 71.943,
+"para": 6,
+"text": "You don't have to own the bulb."
+},
+{
+"n": 7,
+"s": 72.413,
+"e": 74.333,
+"para": 6,
+"text": "Bulbs sit in the ground all winter."
+},
+{
+"n": 6,
+"s": 74.803,
+"e": 76.733,
+"para": 6,
+"text": "So people trade pieces of paper."
+},
+{
+"n": 8,
+"s": 77.203,
+"e": 79.673,
+"para": 6,
+"text": "Promises to deliver a bulb in the spring."
+}
+]
+}

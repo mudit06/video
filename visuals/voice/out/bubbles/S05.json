@@ -1,0 +1,27 @@
+{
+"id": "S05",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 10,
+"s": 0.33,
+"e": 3.26,
+"para": 0,
+"text": "Would you buy shares in a company with zero profit?"
+},
+{
+"n": 6,
+"s": 3.73,
+"e": 6.28,
+"para": 0,
+"text": "In 2000, millions of people did."
+},
+{
+"n": 1,
+"s": 6.75,
+"e": 7.25,
+"para": 0,
+"text": "Why?"
+}
+]
+}

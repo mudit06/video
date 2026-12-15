@@ -1,0 +1,174 @@
+{
+"id": "N07",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 0.95,
+"para": 0,
+"text": "London."
+},
+{
+"n": 7,
+"s": 1.42,
+"e": 3.807,
+"para": 0,
+"text": "Britain has the same problem as France."
+},
+{
+"n": 3,
+"s": 4.277,
+"e": 5.407,
+"para": 0,
+"text": "Huge war debts."
+},
+{
+"n": 8,
+"s": 6.317,
+"e": 8.227,
+"para": 1,
+"text": "And it has a company with a solution."
+},
+{
+"n": 4,
+"s": 8.697,
+"e": 9.997,
+"para": 1,
+"text": "The South Sea Company."
+},
+{
+"n": 14,
+"s": 10.467,
+"e": 15.277,
+"para": 1,
+"text": "On paper, it has the right to trade with Spain's colonies in"
+},
+{
+"n": 7,
+"s": 15.747,
+"e": 18.027,
+"para": 1,
+"text": "In practice, it barely trades at all."
+},
+{
+"n": 10,
+"s": 18.937,
+"e": 21.657,
+"para": 2,
+"text": "What it really does is a deal with the government."
+},
+{
+"n": 12,
+"s": 22.127,
+"e": 25.917,
+"para": 2,
+"text": "People who own government debt can swap it for South Sea sha"
+},
+{
+"n": 5,
+"s": 26.387,
+"e": 27.967,
+"para": 2,
+"text": "The government gets cheaper debt."
+},
+{
+"n": 6,
+"s": 28.437,
+"e": 30.597,
+"para": 2,
+"text": "The company gets a guaranteed income."
+},
+{
+"n": 9,
+"s": 31.067,
+"e": 33.637,
+"para": 2,
+"text": "And the shareholders get to ride the share price."
+},
+{
+"n": 14,
+"s": 34.547,
+"e": 40.307,
+"para": 3,
+"text": "In January 1720, a South Sea share costs about a hundred and"
+},
+{
+"n": 7,
+"s": 40.777,
+"e": 42.877,
+"para": 3,
+"text": "By the summer, it's around a thousand."
+},
+{
+"n": 2,
+"s": 43.787,
+"e": 44.707,
+"para": 4,
+"text": "Stage three."
+},
+{
+"n": 11,
+"s": 45.177,
+"e": 49.057,
+"para": 4,
+"text": "And when there's euphoria in one stock, people want more sto"
+},
+{
+"n": 2,
+"s": 49.527,
+"e": 50.367,
+"para": 4,
+"text": "Any stocks."
+},
+{
+"n": 6,
+"s": 51.277,
+"e": 53.417,
+"para": 5,
+"text": "So hundreds of new companies appear."
+},
+{
+"n": 12,
+"s": 53.887,
+"e": 57.457,
+"para": 5,
+"text": "Look at a few of the ideas investors were offered that year."
+},
+{
+"n": 5,
+"s": 57.927,
+"e": 59.627,
+"para": 5,
+"text": "A wheel for perpetual motion."
+},
+{
+"n": 4,
+"s": 60.097,
+"e": 61.997,
+"para": 5,
+"text": "Importing jackasses from Spain."
+},
+{
+"n": 4,
+"s": 62.467,
+"e": 63.807,
+"para": 5,
+"text": "Trading in human hair."
+},
+{
+"n": 6,
+"s": 64.717,
+"e": 66.127,
+"para": 6,
+"text": "And the most famous of all."
+},
+{
+"n": 17,
+"s": 66.597,
+"e": 72.732,
+"para": 6,
+"text": "\"A company for carrying out an undertaking of great advantag"
+}
+]
+}

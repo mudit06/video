@@ -1,0 +1,146 @@
+{
+"id": "N21",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 16,
+"s": 0.33,
+"e": 5.2,
+"para": 0,
+"text": "We'll go fast through the next two, because each deserves a "
+},
+{
+"n": 3,
+"s": 5.67,
+"e": 6.6,
+"para": 0,
+"text": "Watch the meter."
+},
+{
+"n": 1,
+"s": 7.51,
+"e": 8.81,
+"para": 1,
+"text": "2008."
+},
+{
+"n": 10,
+"s": 9.28,
+"e": 13.704,
+"para": 1,
+"text": "Stage one: new financial products that bundle up home loans."
+},
+{
+"n": 13,
+"s": 14.174,
+"e": 19.244,
+"para": 1,
+"text": "Stage two: banks lend to almost anyone, because house prices"
+},
+{
+"n": 8,
+"s": 19.714,
+"e": 23.614,
+"para": 1,
+"text": "Stage three: \"house prices have never fallen nationwide\"."
+},
+{
+"n": 8,
+"s": 24.084,
+"e": 27.394,
+"para": 1,
+"text": "Stage four: some investors quietly bet against it."
+},
+{
+"n": 14,
+"s": 27.864,
+"e": 33.674,
+"para": 1,
+"text": "Stage five: Lehman Brothers collapses, and the world's banki"
+},
+{
+"n": 1,
+"s": 34.584,
+"e": 35.734,
+"para": 2,
+"text": "2021."
+},
+{
+"n": 16,
+"s": 36.204,
+"e": 41.584,
+"para": 2,
+"text": "Stage one: cheap money in the pandemic, and apps that let an"
+},
+{
+"n": 5,
+"s": 42.054,
+"e": 44.134,
+"para": 2,
+"text": "Stage two, three: meme stocks."
+},
+{
+"n": 9,
+"s": 44.604,
+"e": 47.864,
+"para": 2,
+"text": "Digital art selling for tens of millions of dollars."
+},
+{
+"n": 6,
+"s": 48.334,
+"e": 50.544,
+"para": 2,
+"text": "A cryptocurrency named after a dog."
+},
+{
+"n": 3,
+"s": 51.014,
+"e": 52.904,
+"para": 2,
+"text": "Stage five: 2022."
+},
+{
+"n": 15,
+"s": 53.374,
+"e": 57.524,
+"para": 2,
+"text": "We tell that one in full in our video on the entire history "
+},
+{
+"n": 2,
+"s": 58.434,
+"e": 59.594,
+"para": 3,
+"text": "Notice anything?"
+},
+{
+"n": 2,
+"s": 60.504,
+"e": 61.634,
+"para": 4,
+"text": "Different decades."
+},
+{
+"n": 2,
+"s": 62.104,
+"e": 63.394,
+"para": 4,
+"text": "Different technology."
+},
+{
+"n": 3,
+"s": 63.864,
+"e": 65.164,
+"para": 4,
+"text": "Same five stages."
+},
+{
+"n": 5,
+"s": 66.074,
+"e": 67.444,
+"para": 5,
+"text": "Which brings us to now."
+}
+]
+}

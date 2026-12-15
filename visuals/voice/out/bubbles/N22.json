@@ -1,0 +1,496 @@
+{
+"id": "N22",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 2.07,
+"para": 0,
+"text": "November 2022."
+},
+{
+"n": 9,
+"s": 2.54,
+"e": 7.34,
+"para": 0,
+"text": "A company called OpenAI releases a chatbot called ChatGPT."
+},
+{
+"n": 14,
+"s": 7.81,
+"e": 12.51,
+"para": 0,
+"text": "Within about two months, it has more users than almost any a"
+},
+{
+"n": 2,
+"s": 13.42,
+"e": 14.28,
+"para": 1,
+"text": "Stage one."
+},
+{
+"n": 3,
+"s": 14.75,
+"e": 16.24,
+"para": 1,
+"text": "Something genuinely new."
+},
+{
+"n": 5,
+"s": 17.15,
+"e": 18.58,
+"para": 2,
+"text": "And then the money arrives."
+},
+{
+"n": 12,
+"s": 19.49,
+"e": 24.38,
+"para": 3,
+"text": "To build and run AI, you need enormous numbers of specialise"
+},
+{
+"n": 10,
+"s": 24.85,
+"e": 27.93,
+"para": 3,
+"text": "And the company that makes most of them is Nvidia."
+},
+{
+"n": 24,
+"s": 28.4,
+"e": 37.48,
+"para": 3,
+"text": "In a few years, Nvidia goes from a company most people assoc"
+},
+{
+"n": 13,
+"s": 37.95,
+"e": 44.04,
+"para": 3,
+"text": "In October 2025, it becomes the first company ever worth fiv"
+},
+{
+"n": 2,
+"s": 44.95,
+"e": 45.84,
+"para": 4,
+"text": "Stage two."
+},
+{
+"n": 28,
+"s": 46.31,
+"e": 57.945,
+"para": 4,
+"text": "The world's biggest tech companies spend hundreds of billion"
+},
+{
+"n": 10,
+"s": 58.855,
+"e": 61.305,
+"para": 5,
+"text": "And a new kind of company appears to build them."
+},
+{
+"n": 5,
+"s": 61.775,
+"e": 63.955,
+"para": 5,
+"text": "Some people call them \"neoclouds\"."
+},
+{
+"n": 13,
+"s": 64.425,
+"e": 68.715,
+"para": 5,
+"text": "Many of them borrow heavily to buy the chips and build the b"
+},
+{
+"n": 17,
+"s": 69.185,
+"e": 74.575,
+"para": 5,
+"text": "And some of that borrowing is backed, in one way or another,"
+},
+{
+"n": 3,
+"s": 75.485,
+"e": 76.685,
+"para": 6,
+"text": "Remember John Law?"
+},
+{
+"n": 4,
+"s": 77.155,
+"e": 78.275,
+"para": 6,
+"text": "Hold on to that."
+},
+{
+"n": 8,
+"s": 79.185,
+"e": 83.075,
+"para": 7,
+"text": "In 2026, the Fed starts raising interest rates."
+},
+{
+"n": 4,
+"s": 83.545,
+"e": 85.305,
+"para": 7,
+"text": "Borrowing gets more expensive."
+},
+{
+"n": 26,
+"s": 86.215,
+"e": 97.095,
+"para": 8,
+"text": "And on the ninth of December 2026, a company called Nscale p"
+},
+{
+"n": 12,
+"s": 97.565,
+"e": 101.695,
+"para": 8,
+"text": "Reports say it was still waiting on a credit guarantee from "
+},
+{
+"n": 10,
+"s": 102.165,
+"e": 106.305,
+"para": 8,
+"text": "The next day, the S&P 500 falls about three percent."
+},
+{
+"n": 15,
+"s": 106.775,
+"e": 111.915,
+"para": 8,
+"text": "By then, Nvidia's shares are reported to be down by almost h"
+},
+{
+"n": 1,
+"s": 112.825,
+"e": 113.365,
+"para": 9,
+"text": "So."
+},
+{
+"n": 4,
+"s": 113.835,
+"e": 114.975,
+"para": 9,
+"text": "Is AI a bubble?"
+},
+{
+"n": 5,
+"s": 115.885,
+"e": 117.185,
+"para": 10,
+"text": "Let's hold up the meter."
+},
+{
+"n": 7,
+"s": 117.655,
+"e": 119.425,
+"para": 10,
+"text": "And let's be fair to both sides."
+},
+{
+"n": 7,
+"s": 120.335,
+"e": 122.325,
+"para": 11,
+"text": "Here's what looks like the old bubbles."
+},
+{
+"n": 7,
+"s": 122.795,
+"e": 125.455,
+"para": 11,
+"text": "Prices that rose much faster than profits."
+},
+{
+"n": 5,
+"s": 125.925,
+"e": 127.775,
+"para": 11,
+"text": "Huge amounts of borrowed money."
+},
+{
+"n": 27,
+"s": 128.245,
+"e": 137.969,
+"para": 11,
+"text": "Companies lending to their own customers so the customers ca"
+},
+{
+"n": 9,
+"s": 138.439,
+"e": 141.099,
+"para": 11,
+"text": "And plenty of people saying this time is different."
+},
+{
+"n": 10,
+"s": 142.009,
+"e": 144.869,
+"para": 12,
+"text": "And here's what looks like the railways and the internet."
+},
+{
+"n": 4,
+"s": 145.339,
+"e": 146.929,
+"para": 12,
+"text": "The technology is real."
+},
+{
+"n": 9,
+"s": 147.399,
+"e": 150.469,
+"para": 12,
+"text": "Hundreds of millions of people use it every week."
+},
+{
+"n": 19,
+"s": 150.939,
+"e": 157.789,
+"para": 12,
+"text": "The chips, the buildings and the power lines are physical th"
+},
+{
+"n": 24,
+"s": 158.259,
+"e": 166.979,
+"para": 12,
+"text": "Even if many of today's AI companies fail, what they built c"
+},
+{
+"n": 4,
+"s": 167.889,
+"e": 168.889,
+"para": 13,
+"text": "So which is it?"
+},
+{
+"n": 1,
+"s": 169.799,
+"e": 170.549,
+"para": 14,
+"text": "Honestly?"
+},
+{
+"n": 3,
+"s": 171.019,
+"e": 172.199,
+"para": 14,
+"text": "Nobody knows yet."
+},
+{
+"n": 5,
+"s": 172.669,
+"e": 174.449,
+"para": 14,
+"text": "Not the analysts on TV."
+},
+{
+"n": 2,
+"s": 174.919,
+"e": 175.599,
+"para": 14,
+"text": "Not us."
+},
+{
+"n": 11,
+"s": 176.069,
+"e": 179.109,
+"para": 14,
+"text": "And anyone who tells you they know for sure is guessing."
+},
+{
+"n": 7,
+"s": 180.019,
+"e": 182.089,
+"para": 15,
+"text": "What history does tell us is this."
+},
+{
+"n": 13,
+"s": 182.559,
+"e": 186.549,
+"para": 15,
+"text": "A technology can be real and the prices can still be a bubbl"
+},
+{
+"n": 8,
+"s": 187.019,
+"e": 189.009,
+"para": 15,
+"text": "Both can be true at the same time."
+},
+{
+"n": 5,
+"s": 189.479,
+"e": 190.849,
+"para": 15,
+"text": "They were with the railways."
+},
+{
+"n": 5,
+"s": 191.319,
+"e": 192.629,
+"para": 15,
+"text": "They were with the internet."
+},
+{
+"n": 5,
+"s": 193.539,
+"e": 194.799,
+"para": 16,
+"text": "You've got the meter now."
+},
+{
+"n": 6,
+"s": 195.269,
+"e": 196.979,
+"para": 16,
+"text": "You decide where the needle is."
+},
+{
+"n": 4,
+"s": 197.889,
+"e": 199.089,
+"para": 17,
+"text": "Go back to Haarlem."
+},
+{
+"n": 2,
+"s": 199.559,
+"e": 201.439,
+"para": 17,
+"text": "February 1637."
+},
+{
+"n": 5,
+"s": 201.909,
+"e": 203.319,
+"para": 17,
+"text": "The room above the tavern."
+},
+{
+"n": 15,
+"s": 203.789,
+"e": 208.169,
+"para": 17,
+"text": "The auctioneer holding up a bulb that, a week ago, could hav"
+},
+{
+"n": 21,
+"s": 209.079,
+"e": 219.399,
+"para": 18,
+"text": "Every bubble we've seen, tulips, Mississippi, South Sea, rai"
+},
+{
+"n": 5,
+"s": 219.869,
+"e": 221.279,
+"para": 18,
+"text": "Not always with a bang."
+},
+{
+"n": 4,
+"s": 221.749,
+"e": 223.439,
+"para": 18,
+"text": "Sometimes just with silence."
+},
+{
+"n": 14,
+"s": 223.909,
+"e": 228.059,
+"para": 18,
+"text": "A room full of people where, for the first time, nobody want"
+},
+{
+"n": 9,
+"s": 228.969,
+"e": 231.539,
+"para": 19,
+"text": "And every one of them started with something real."
+},
+{
+"n": 3,
+"s": 232.009,
+"e": 233.219,
+"para": 19,
+"text": "A beautiful flower."
+},
+{
+"n": 5,
+"s": 233.689,
+"e": 234.819,
+"para": 19,
+"text": "A new kind of money."
+},
+{
+"n": 2,
+"s": 235.289,
+"e": 236.039,
+"para": 19,
+"text": "A railway."
+},
+{
+"n": 2,
+"s": 236.509,
+"e": 237.279,
+"para": 19,
+"text": "A radio."
+},
+{
+"n": 2,
+"s": 237.749,
+"e": 238.549,
+"para": 19,
+"text": "The internet."
+},
+{
+"n": 9,
+"s": 239.459,
+"e": 241.649,
+"para": 20,
+"text": "It's not the new thing that makes a bubble."
+},
+{
+"n": 7,
+"s": 242.119,
+"e": 243.889,
+"para": 20,
+"text": "It's what we tell ourselves about it."
+},
+{
+"n": 4,
+"s": 244.799,
+"e": 246.049,
+"para": 21,
+"text": "This time is different."
+},
+{
+"n": 1,
+"s": 246.959,
+"e": 247.549,
+"para": 22,
+"text": "Maybe."
+},
+{
+"n": 4,
+"s": 248.019,
+"e": 249.289,
+"para": 22,
+"text": "It's been said before."
+}
+]
+}

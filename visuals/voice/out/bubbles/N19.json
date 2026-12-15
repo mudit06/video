@@ -1,0 +1,174 @@
+{
+"id": "N19",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.7,
+"para": 0,
+"text": "The 1990s."
+},
+{
+"n": 6,
+"s": 2.17,
+"e": 4.893,
+"para": 0,
+"text": "And something genuinely world-changing arrives."
+},
+{
+"n": 2,
+"s": 5.363,
+"e": 6.163,
+"para": 0,
+"text": "The internet."
+},
+{
+"n": 2,
+"s": 7.073,
+"e": 7.933,
+"para": 1,
+"text": "Stage one."
+},
+{
+"n": 8,
+"s": 8.403,
+"e": 10.793,
+"para": 1,
+"text": "And this time, it really is a revolution."
+},
+{
+"n": 1,
+"s": 11.263,
+"e": 11.853,
+"para": 1,
+"text": "Email."
+},
+{
+"n": 2,
+"s": 12.323,
+"e": 12.963,
+"para": 1,
+"text": "The web."
+},
+{
+"n": 2,
+"s": 13.433,
+"e": 14.473,
+"para": 1,
+"text": "Online shopping."
+},
+{
+"n": 9,
+"s": 14.943,
+"e": 18.039,
+"para": 1,
+"text": "Everything about how we live is about to change."
+},
+{
+"n": 22,
+"s": 18.949,
+"e": 27.909,
+"para": 2,
+"text": "In August 1995, a small company called Netscape, which makes"
+},
+{
+"n": 11,
+"s": 28.379,
+"e": 31.789,
+"para": 2,
+"text": "On its first day of trading, the price more than doubles."
+},
+{
+"n": 6,
+"s": 32.259,
+"e": 34.229,
+"para": 2,
+"text": "Netscape has barely made a profit."
+},
+{
+"n": 3,
+"s": 34.699,
+"e": 35.649,
+"para": 2,
+"text": "It doesn't matter."
+},
+{
+"n": 2,
+"s": 36.559,
+"e": 37.449,
+"para": 3,
+"text": "Stage two."
+},
+{
+"n": 27,
+"s": 38.359,
+"e": 50.939,
+"para": 4,
+"text": "In December 1996, the chairman of the Federal Reserve, Alan "
+},
+{
+"n": 5,
+"s": 51.409,
+"e": 52.939,
+"para": 4,
+"text": "Markets wobble for a day."
+},
+{
+"n": 10,
+"s": 53.409,
+"e": 56.129,
+"para": 4,
+"text": "And then they keep climbing for more than three years."
+},
+{
+"n": 2,
+"s": 57.039,
+"e": 57.959,
+"para": 5,
+"text": "Stage three."
+},
+{
+"n": 8,
+"s": 58.429,
+"e": 60.789,
+"para": 5,
+"text": "And the new phrase is \"the new economy\"."
+},
+{
+"n": 7,
+"s": 61.259,
+"e": 63.959,
+"para": 5,
+"text": "Old rules about profits don't apply anymore."
+},
+{
+"n": 4,
+"s": 64.429,
+"e": 65.979,
+"para": 5,
+"text": "What matters is \"eyeballs\"."
+},
+{
+"n": 1,
+"s": 66.449,
+"e": 67.139,
+"para": 5,
+"text": "Users."
+},
+{
+"n": 1,
+"s": 67.609,
+"e": 68.229,
+"para": 5,
+"text": "Growth."
+},
+{
+"n": 4,
+"s": 69.139,
+"e": 70.389,
+"para": 6,
+"text": "This time is different."
+}
+]
+}

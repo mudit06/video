@@ -1,0 +1,111 @@
+{
+"id": "N15",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 9,
+"s": 0.33,
+"e": 4.18,
+"para": 0,
+"text": "The crash of October 1929 is just the start."
+},
+{
+"n": 6,
+"s": 4.65,
+"e": 7.11,
+"para": 0,
+"text": "The market falls, bounces, falls again."
+},
+{
+"n": 4,
+"s": 7.58,
+"e": 8.94,
+"para": 0,
+"text": "For almost three years."
+},
+{
+"n": 14,
+"s": 9.85,
+"e": 15.54,
+"para": 1,
+"text": "By July 1932, the Dow has lost about eighty-nine percent fro"
+},
+{
+"n": 5,
+"s": 16.45,
+"e": 17.93,
+"para": 2,
+"text": "Think about what that means."
+},
+{
+"n": 26,
+"s": 18.4,
+"e": 28.69,
+"para": 2,
+"text": "If you put a thousand dollars into the market in September 1"
+},
+{
+"n": 9,
+"s": 29.6,
+"e": 31.885,
+"para": 3,
+"text": "And it doesn't come back for twenty-five years."
+},
+{
+"n": 11,
+"s": 32.355,
+"e": 38.465,
+"para": 3,
+"text": "The Dow doesn't return to its 1929 high until November 1954."
+},
+{
+"n": 10,
+"s": 39.375,
+"e": 42.435,
+"para": 4,
+"text": "The crash doesn't cause the Great Depression on its own."
+},
+{
+"n": 13,
+"s": 42.905,
+"e": 47.745,
+"para": 4,
+"text": "Bank failures, a shrinking money supply and trade wars all p"
+},
+{
+"n": 8,
+"s": 48.215,
+"e": 50.625,
+"para": 4,
+"text": "But it's the moment the whole world remembers."
+},
+{
+"n": 6,
+"s": 51.535,
+"e": 54.355,
+"para": 5,
+"text": "And afterwards, America changes the rules."
+},
+{
+"n": 11,
+"s": 54.825,
+"e": 59.175,
+"para": 5,
+"text": "It creates the Securities and Exchange Commission to police "
+},
+{
+"n": 4,
+"s": 59.645,
+"e": 61.145,
+"para": 5,
+"text": "It limits margin lending."
+},
+{
+"n": 7,
+"s": 62.055,
+"e": 64.635,
+"para": 6,
+"text": "Everyone swears it will never happen again."
+}
+]
+}

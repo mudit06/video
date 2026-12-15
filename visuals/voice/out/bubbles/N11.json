@@ -1,0 +1,111 @@
+{
+"id": "N11",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 28,
+"s": 1.67,
+"e": 12.833,
+"para": 0,
+"text": "When investigators went through Hudson's companies in 1849, "
+},
+{
+"n": 10,
+"s": 13.303,
+"e": 16.663,
+"para": 0,
+"text": "He was disgraced and fled abroad to escape his debts."
+},
+{
+"n": 3,
+"s": 17.573,
+"e": 18.963,
+"para": 1,
+"text": "Railway shares crash."
+},
+{
+"n": 6,
+"s": 19.433,
+"e": 22.103,
+"para": 1,
+"text": "Thousands of investors lose their savings."
+},
+{
+"n": 8,
+"s": 23.013,
+"e": 25.463,
+"para": 2,
+"text": "But here's the twist this whole video needs."
+},
+{
+"n": 6,
+"s": 25.933,
+"e": 27.633,
+"para": 2,
+"text": "And it's the most important one."
+},
+{
+"n": 8,
+"s": 28.543,
+"e": 31.453,
+"para": 3,
+"text": "When the bubble burst, the railways didn't disappear."
+},
+{
+"n": 4,
+"s": 32.363,
+"e": 33.553,
+"para": 4,
+"text": "The tracks were real."
+},
+{
+"n": 4,
+"s": 34.023,
+"e": 35.353,
+"para": 4,
+"text": "The stations were real."
+},
+{
+"n": 25,
+"s": 35.823,
+"e": 44.753,
+"para": 4,
+"text": "Within a few years, Britain had one of the densest railway n"
+},
+{
+"n": 4,
+"s": 45.663,
+"e": 46.783,
+"para": 5,
+"text": "Hold on to that."
+},
+{
+"n": 7,
+"s": 47.253,
+"e": 49.893,
+"para": 5,
+"text": "Some bubbles leave nothing behind but paper."
+},
+{
+"n": 6,
+"s": 50.363,
+"e": 52.133,
+"para": 5,
+"text": "And some leave behind a railway."
+},
+{
+"n": 25,
+"s": 53.043,
+"e": 62.213,
+"para": 6,
+"text": "That difference, between a bubble that builds something and "
+}
+]
+}

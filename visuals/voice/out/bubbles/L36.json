@@ -1,0 +1,20 @@
+{
+"id": "L36",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.1,
+"para": 0,
+"text": "Doesn't matter."
+},
+{
+"n": 3,
+"s": 1.57,
+"e": 2.29,
+"para": 0,
+"text": "Any of them."
+}
+]
+}

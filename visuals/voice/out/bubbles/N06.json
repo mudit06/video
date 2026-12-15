@@ -1,0 +1,188 @@
+{
+"id": "N06",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 4,
+"s": 1.67,
+"e": 3.0,
+"para": 0,
+"text": "The bank printed notes."
+},
+{
+"n": 7,
+"s": 3.47,
+"e": 5.56,
+"para": 0,
+"text": "People used the notes to buy shares."
+},
+{
+"n": 9,
+"s": 6.03,
+"e": 9.35,
+"para": 0,
+"text": "The share price rose, so people wanted more notes."
+},
+{
+"n": 5,
+"s": 9.82,
+"e": 11.16,
+"para": 0,
+"text": "And the bank printed more."
+},
+{
+"n": 4,
+"s": 12.07,
+"e": 13.19,
+"para": 1,
+"text": "Hold on to that."
+},
+{
+"n": 20,
+"s": 13.66,
+"e": 19.86,
+"para": 1,
+"text": "When the money buying the shares is being printed by the sam"
+},
+{
+"n": 14,
+"s": 20.33,
+"e": 24.31,
+"para": 1,
+"text": "Remember it, because we'll need it again at the very end of "
+},
+{
+"n": 17,
+"s": 25.22,
+"e": 33.01,
+"para": 2,
+"text": "In 1719, shares in the Mississippi Company go from about fiv"
+},
+{
+"n": 15,
+"s": 33.48,
+"e": 39.36,
+"para": 2,
+"text": "Crowds pack a narrow street in Paris, the rue Quincampoix, t"
+},
+{
+"n": 11,
+"s": 39.83,
+"e": 43.46,
+"para": 2,
+"text": "A hunchback reportedly rents out his back as a writing desk."
+},
+{
+"n": 12,
+"s": 43.93,
+"e": 47.56,
+"para": 2,
+"text": "And a new word is born for the people getting rich: milliona"
+},
+{
+"n": 2,
+"s": 48.47,
+"e": 49.39,
+"para": 3,
+"text": "Stage three."
+},
+{
+"n": 1,
+"s": 49.86,
+"e": 50.65,
+"para": 3,
+"text": "Euphoria."
+},
+{
+"n": 22,
+"s": 51.56,
+"e": 61.492,
+"para": 4,
+"text": "In January 1720, John Law, the gambler who escaped from a Lo"
+},
+{
+"n": 7,
+"s": 62.402,
+"e": 64.382,
+"para": 5,
+"text": "And then people do the sensible thing."
+},
+{
+"n": 8,
+"s": 64.852,
+"e": 67.342,
+"para": 5,
+"text": "They start turning their paper back into gold."
+},
+{
+"n": 2,
+"s": 68.252,
+"e": 69.152,
+"para": 6,
+"text": "Stage four."
+},
+{
+"n": 3,
+"s": 70.062,
+"e": 71.322,
+"para": 7,
+"text": "Law tries everything."
+},
+{
+"n": 7,
+"s": 71.792,
+"e": 74.082,
+"para": 7,
+"text": "He bans people from holding much gold."
+},
+{
+"n": 6,
+"s": 74.552,
+"e": 76.502,
+"para": 7,
+"text": "He devalues the shares by decree."
+},
+{
+"n": 2,
+"s": 76.972,
+"e": 77.922,
+"para": 7,
+"text": "Nothing works."
+},
+{
+"n": 22,
+"s": 78.392,
+"e": 87.482,
+"para": 7,
+"text": "By the end of 1720, the shares have collapsed, the banknotes"
+},
+{
+"n": 7,
+"s": 88.392,
+"e": 91.582,
+"para": 8,
+"text": "He dies poor, in Venice, in 1729."
+},
+{
+"n": 12,
+"s": 92.492,
+"e": 96.382,
+"para": 9,
+"text": "And France doesn't trust paper money again for a very long t"
+},
+{
+"n": 14,
+"s": 97.292,
+"e": 103.772,
+"para": 10,
+"text": "But that same year, 1720, something even stranger was happen"
+}
+]
+}

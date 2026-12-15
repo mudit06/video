@@ -1,0 +1,104 @@
+{
+"id": "N17",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.47,
+"para": 0,
+"text": "That's close to real."
+},
+{
+"n": 22,
+"s": 1.94,
+"e": 9.69,
+"para": 0,
+"text": "Dozens of tiny companies with a few claims in the desert see"
+},
+{
+"n": 2,
+"s": 10.16,
+"e": 11.08,
+"para": 0,
+"text": "Stage three."
+},
+{
+"n": 7,
+"s": 11.99,
+"e": 13.59,
+"para": 1,
+"text": "And then people look at the numbers."
+},
+{
+"n": 16,
+"s": 14.06,
+"e": 19.551,
+"para": 1,
+"text": "The Windarra find is real, but it's smaller and harder to mi"
+},
+{
+"n": 6,
+"s": 20.021,
+"e": 21.611,
+"para": 1,
+"text": "And the nickel price falls back."
+},
+{
+"n": 3,
+"s": 22.521,
+"e": 23.941,
+"para": 2,
+"text": "Poseidon's shares collapse."
+},
+{
+"n": 13,
+"s": 24.411,
+"e": 28.321,
+"para": 2,
+"text": "Many of the other nickel companies turn out to have nothing "
+},
+{
+"n": 9,
+"s": 28.791,
+"e": 32.611,
+"para": 2,
+"text": "By the mid-1970s, Poseidon itself is in trouble."
+},
+{
+"n": 17,
+"s": 33.521,
+"e": 39.271,
+"para": 3,
+"text": "Australians still use the phrase \"you've backed a Poseidon\" "
+},
+{
+"n": 14,
+"s": 39.741,
+"e": 45.681,
+"para": 3,
+"text": "And the government holds an inquiry that changes how Austral"
+},
+{
+"n": 3,
+"s": 46.591,
+"e": 47.891,
+"para": 4,
+"text": "Same five stages."
+},
+{
+"n": 3,
+"s": 48.361,
+"e": 49.541,
+"para": 4,
+"text": "A different continent."
+},
+{
+"n": 10,
+"s": 50.011,
+"e": 52.461,
+"para": 4,
+"text": "And this time, it was a metal, not a flower."
+}
+]
+}

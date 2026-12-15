@@ -1,0 +1,90 @@
+{
+"id": "N16",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 2,
+"s": 1.8,
+"e": 3.06,
+"para": 0,
+"text": "Western Australia."
+},
+{
+"n": 1,
+"s": 3.53,
+"e": 4.93,
+"para": 0,
+"text": "1969."
+},
+{
+"n": 4,
+"s": 5.84,
+"e": 7.11,
+"para": 1,
+"text": "The world needs nickel."
+},
+{
+"n": 10,
+"s": 7.58,
+"e": 11.0,
+"para": 1,
+"text": "For steel, for jet engines, for the war in Vietnam."
+},
+{
+"n": 16,
+"s": 11.47,
+"e": 17.39,
+"para": 1,
+"text": "And a strike by miners in Canada, the world's biggest suppli"
+},
+{
+"n": 2,
+"s": 18.3,
+"e": 19.16,
+"para": 2,
+"text": "Stage one."
+},
+{
+"n": 22,
+"s": 20.07,
+"e": 30.25,
+"para": 3,
+"text": "In September 1969, a small mining company called Poseidon an"
+},
+{
+"n": 11,
+"s": 31.16,
+"e": 34.78,
+"para": 4,
+"text": "Before the news, Poseidon shares are worth well under a doll"
+},
+{
+"n": 13,
+"s": 35.69,
+"e": 39.341,
+"para": 5,
+"text": "Over the next few months, they go to more than a hundred dol"
+},
+{
+"n": 3,
+"s": 39.811,
+"e": 40.891,
+"para": 5,
+"text": "Then two hundred."
+},
+{
+"n": 14,
+"s": 41.361,
+"e": 47.021,
+"para": 5,
+"text": "In February 1970, they briefly touch about two hundred and e"
+}
+]
+}

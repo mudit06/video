@@ -1,0 +1,153 @@
+{
+"id": "N05",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.42,
+"para": 0,
+"text": "Meet John Law."
+},
+{
+"n": 10,
+"s": 1.89,
+"e": 6.59,
+"para": 0,
+"text": "A Scottish gambler, a brilliant mathematician, and a convict"
+},
+{
+"n": 14,
+"s": 7.5,
+"e": 12.39,
+"para": 1,
+"text": "In 1694, in London, he kills a man in a duel over a woman."
+},
+{
+"n": 4,
+"s": 12.86,
+"e": 14.06,
+"para": 1,
+"text": "He's sentenced to death."
+},
+{
+"n": 10,
+"s": 14.53,
+"e": 17.82,
+"para": 1,
+"text": "And he escapes from prison, and flees to the continent."
+},
+{
+"n": 17,
+"s": 18.73,
+"e": 25.02,
+"para": 2,
+"text": "Twenty years later, he's in Paris, explaining a big idea to "
+},
+{
+"n": 3,
+"s": 25.93,
+"e": 26.95,
+"para": 3,
+"text": "France is broke."
+},
+{
+"n": 21,
+"s": 27.42,
+"e": 35.407,
+"para": 3,
+"text": "The old king, Louis the Fourteenth, has spent the country in"
+},
+{
+"n": 22,
+"s": 35.877,
+"e": 43.237,
+"para": 3,
+"text": "And now he's dead, and the man running France on behalf of t"
+},
+{
+"n": 4,
+"s": 44.147,
+"e": 45.487,
+"para": 4,
+"text": "Law's idea is this."
+},
+{
+"n": 6,
+"s": 45.957,
+"e": 47.937,
+"para": 4,
+"text": "Gold and silver are too scarce."
+},
+{
+"n": 8,
+"s": 48.407,
+"e": 50.737,
+"para": 4,
+"text": "So let a bank issue paper money instead."
+},
+{
+"n": 5,
+"s": 51.207,
+"e": 52.877,
+"para": 4,
+"text": "More money means more trade."
+},
+{
+"n": 5,
+"s": 53.347,
+"e": 55.207,
+"para": 4,
+"text": "More trade means more taxes."
+},
+{
+"n": 2,
+"s": 55.677,
+"e": 56.747,
+"para": 4,
+"text": "Problem solved."
+},
+{
+"n": 2,
+"s": 57.657,
+"e": 58.517,
+"para": 5,
+"text": "Stage one."
+},
+{
+"n": 6,
+"s": 58.987,
+"e": 61.347,
+"para": 5,
+"text": "Something new: paper money in France."
+},
+{
+"n": 4,
+"s": 62.257,
+"e": 63.547,
+"para": 6,
+"text": "The Regent says yes."
+},
+{
+"n": 6,
+"s": 64.017,
+"e": 67.027,
+"para": 6,
+"text": "In 1716, Law opens a bank."
+},
+{
+"n": 20,
+"s": 67.497,
+"e": 75.347,
+"para": 6,
+"text": "And then he takes over a trading company with rights to Fran"
+},
+{
+"n": 6,
+"s": 76.257,
+"e": 77.737,
+"para": 7,
+"text": "And then he combines the two."
+}
+]
+}

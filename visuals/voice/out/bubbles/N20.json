@@ -1,0 +1,181 @@
+{
+"id": "N20",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.2,
+"para": 0,
+"text": "That's real."
+},
+{
+"n": 14,
+"s": 1.67,
+"e": 8.19,
+"para": 0,
+"text": "Pets.com ran a Super Bowl advert in January 2000, starring i"
+},
+{
+"n": 5,
+"s": 8.66,
+"e": 10.27,
+"para": 0,
+"text": "It went public in February."
+},
+{
+"n": 11,
+"s": 10.74,
+"e": 13.9,
+"para": 0,
+"text": "And by November of the same year, it was shutting down."
+},
+{
+"n": 15,
+"s": 14.81,
+"e": 20.24,
+"para": 1,
+"text": "The Nasdaq, the index packed with tech stocks, peaks on the "
+},
+{
+"n": 9,
+"s": 20.71,
+"e": 25.21,
+"para": 1,
+"text": "By October 2002, it's fallen about seventy-eight percent."
+},
+{
+"n": 6,
+"s": 26.12,
+"e": 28.68,
+"para": 2,
+"text": "Thousands of dot-com companies disappear."
+},
+{
+"n": 7,
+"s": 29.15,
+"e": 31.813,
+"para": 2,
+"text": "Trillions of dollars of paper wealth vanish."
+},
+{
+"n": 5,
+"s": 32.723,
+"e": 34.233,
+"para": 3,
+"text": "But remember the railway king."
+},
+{
+"n": 8,
+"s": 35.143,
+"e": 37.813,
+"para": 4,
+"text": "The dot-com bubble left something behind too."
+},
+{
+"n": 16,
+"s": 38.283,
+"e": 45.299,
+"para": 4,
+"text": "Telecom companies had buried enormous amounts of fibre-optic"
+},
+{
+"n": 8,
+"s": 45.769,
+"e": 48.219,
+"para": 4,
+"text": "After the crash, most of it sat unused."
+},
+{
+"n": 1,
+"s": 48.689,
+"e": 49.309,
+"para": 4,
+"text": "Dark."
+},
+{
+"n": 23,
+"s": 49.779,
+"e": 59.259,
+"para": 4,
+"text": "And over the next twenty years, that cheap, unused cable is "
+},
+{
+"n": 8,
+"s": 59.729,
+"e": 62.739,
+"para": 4,
+"text": "Including the very website you're watching this on."
+},
+{
+"n": 7,
+"s": 63.649,
+"e": 65.997,
+"para": 5,
+"text": "And some of the survivors became giants."
+},
+{
+"n": 10,
+"s": 66.467,
+"e": 69.897,
+"para": 5,
+"text": "Amazon's shares fell more than ninety percent from their pea"
+},
+{
+"n": 12,
+"s": 70.367,
+"e": 74.667,
+"para": 5,
+"text": "The company survived, and became one of the most valuable on"
+},
+{
+"n": 8,
+"s": 75.577,
+"e": 77.547,
+"para": 6,
+"text": "So was the dot-com boom a bubble?"
+},
+{
+"n": 1,
+"s": 78.017,
+"e": 78.907,
+"para": 6,
+"text": "Absolutely."
+},
+{
+"n": 4,
+"s": 79.377,
+"e": 80.697,
+"para": 6,
+"text": "Was the internet real?"
+},
+{
+"n": 1,
+"s": 81.167,
+"e": 82.057,
+"para": 6,
+"text": "Absolutely."
+},
+{
+"n": 8,
+"s": 82.527,
+"e": 84.607,
+"para": 6,
+"text": "Both things were true at the same time."
+},
+{
+"n": 4,
+"s": 85.517,
+"e": 86.637,
+"para": 7,
+"text": "Hold on to that."
+},
+{
+"n": 7,
+"s": 87.107,
+"e": 88.817,
+"para": 7,
+"text": "It's the key to the last chapter."
+}
+]
+}

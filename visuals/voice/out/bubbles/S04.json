@@ -1,0 +1,27 @@
+{
+"id": "S04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 11,
+"s": 0.33,
+"e": 4.63,
+"para": 0,
+"text": "In 1637, you could trade a house for one tulip bulb."
+},
+{
+"n": 3,
+"s": 5.1,
+"e": 6.31,
+"para": 0,
+"text": "Then nobody bid."
+},
+{
+"n": 2,
+"s": 6.78,
+"e": 7.62,
+"para": 0,
+"text": "What happened?"
+}
+]
+}

@@ -1,0 +1,251 @@
+{
+"id": "N18",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 1,
+"s": 1.8,
+"e": 2.49,
+"para": 0,
+"text": "Tokyo."
+},
+{
+"n": 2,
+"s": 2.96,
+"e": 4.26,
+"para": 0,
+"text": "The 1980s."
+},
+{
+"n": 11,
+"s": 5.17,
+"e": 9.66,
+"para": 1,
+"text": "After the war, Japan has rebuilt itself into an economic mir"
+},
+{
+"n": 6,
+"s": 10.13,
+"e": 14.02,
+"para": 1,
+"text": "Japanese cars, Japanese electronics, Japanese banks."
+},
+{
+"n": 16,
+"s": 14.49,
+"e": 20.05,
+"para": 1,
+"text": "By the late eighties, it looks to many people like Japan is "
+},
+{
+"n": 4,
+"s": 20.96,
+"e": 22.57,
+"para": 2,
+"text": "Stage one: something new."
+},
+{
+"n": 11,
+"s": 23.04,
+"e": 26.09,
+"para": 2,
+"text": "A whole economy that seems to have found a better way."
+},
+{
+"n": 4,
+"s": 27.0,
+"e": 28.14,
+"para": 3,
+"text": "And money is cheap."
+},
+{
+"n": 4,
+"s": 28.61,
+"e": 30.05,
+"para": 3,
+"text": "Interest rates are low."
+},
+{
+"n": 6,
+"s": 30.52,
+"e": 32.98,
+"para": 3,
+"text": "Banks lend almost anything against land."
+},
+{
+"n": 9,
+"s": 33.45,
+"e": 36.5,
+"para": 3,
+"text": "And land prices rise, so the banks lend more."
+},
+{
+"n": 2,
+"s": 37.41,
+"e": 38.3,
+"para": 4,
+"text": "Stage two."
+},
+{
+"n": 2,
+"s": 38.77,
+"e": 39.69,
+"para": 4,
+"text": "Stage three."
+},
+{
+"n": 49,
+"s": 40.6,
+"e": 57.38,
+"para": 5,
+"text": "By the end of the 1980s, a popular calculation went around t"
+},
+{
+"n": 12,
+"s": 58.29,
+"e": 63.236,
+"para": 6,
+"text": "Golf club memberships trade like shares, for hundreds of tho"
+},
+{
+"n": 9,
+"s": 63.706,
+"e": 67.426,
+"para": 6,
+"text": "Japanese companies buy the Rockefeller Center in New York."
+},
+{
+"n": 6,
+"s": 67.896,
+"e": 69.756,
+"para": 6,
+"text": "And the stock market keeps climbing."
+},
+{
+"n": 23,
+"s": 70.666,
+"e": 80.636,
+"para": 7,
+"text": "On the twenty-ninth of December 1989, the last trading day o"
+},
+{
+"n": 4,
+"s": 81.546,
+"e": 82.796,
+"para": 8,
+"text": "This time is different."
+},
+{
+"n": 4,
+"s": 83.266,
+"e": 84.766,
+"para": 8,
+"text": "That's what everyone says."
+},
+{
+"n": 4,
+"s": 85.236,
+"e": 86.986,
+"para": 8,
+"text": "Japan's economy is different."
+},
+{
+"n": 8,
+"s": 87.896,
+"e": 90.786,
+"para": 9,
+"text": "Then the Bank of Japan raises interest rates."
+},
+{
+"n": 5,
+"s": 91.696,
+"e": 93.036,
+"para": 10,
+"text": "And here's the scary part."
+},
+{
+"n": 5,
+"s": 93.506,
+"e": 95.366,
+"para": 10,
+"text": "There's no single Black Tuesday."
+},
+{
+"n": 4,
+"s": 95.836,
+"e": 97.236,
+"para": 10,
+"text": "The Nikkei just falls."
+},
+{
+"n": 3,
+"s": 97.706,
+"e": 98.756,
+"para": 10,
+"text": "And keeps falling."
+},
+{
+"n": 7,
+"s": 99.226,
+"e": 102.686,
+"para": 10,
+"text": "By 2003, it's lost about eighty percent."
+},
+{
+"n": 5,
+"s": 103.156,
+"e": 104.966,
+"para": 10,
+"text": "Land prices fall for years."
+},
+{
+"n": 11,
+"s": 105.436,
+"e": 108.496,
+"para": 10,
+"text": "The banks are stuck with loans that will never be repaid."
+},
+{
+"n": 9,
+"s": 108.966,
+"e": 112.389,
+"para": 10,
+"text": "Japanese call the years that follow \"the lost decades\"."
+},
+{
+"n": 14,
+"s": 113.299,
+"e": 117.639,
+"para": 11,
+"text": "How long did it take the Nikkei to get back to its 1989 peak"
+},
+{
+"n": 3,
+"s": 118.549,
+"e": 119.729,
+"para": 12,
+"text": "Thirty-four years."
+},
+{
+"n": 2,
+"s": 120.199,
+"e": 121.909,
+"para": 12,
+"text": "February 2024."
+},
+{
+"n": 20,
+"s": 122.819,
+"e": 129.909,
+"para": 13,
+"text": "There are people who bought at the top in 1989 and didn't ge"
+}
+]
+}

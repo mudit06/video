@@ -1,0 +1,76 @@
+{
+"id": "N09",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 1.44,
+"para": 0,
+"text": "Now look at this map."
+},
+{
+"n": 1,
+"s": 1.91,
+"e": 2.76,
+"para": 0,
+"text": "Amsterdam."
+},
+{
+"n": 1,
+"s": 3.23,
+"e": 3.8,
+"para": 0,
+"text": "Paris."
+},
+{
+"n": 1,
+"s": 4.27,
+"e": 4.89,
+"para": 0,
+"text": "London."
+},
+{
+"n": 8,
+"s": 5.36,
+"e": 7.844,
+"para": 0,
+"text": "Three bubbles in less than a hundred years."
+},
+{
+"n": 14,
+"s": 8.314,
+"e": 12.204,
+"para": 0,
+"text": "And each one happened in the richest city in the world at th"
+},
+{
+"n": 4,
+"s": 13.114,
+"e": 14.654,
+"para": 1,
+"text": "That's not a coincidence."
+},
+{
+"n": 7,
+"s": 15.124,
+"e": 17.284,
+"para": 1,
+"text": "Bubbles don't happen where people are poor."
+},
+{
+"n": 17,
+"s": 17.754,
+"e": 23.574,
+"para": 1,
+"text": "They happen where people have money, and believe something n"
+},
+{
+"n": 9,
+"s": 24.484,
+"e": 26.744,
+"para": 2,
+"text": "So where was the next richest place on Earth?"
+}
+]
+}
