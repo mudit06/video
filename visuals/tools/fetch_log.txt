@@ -1,0 +1,3 @@
+  429, waiting 30
+  429, waiting 60
+  429, waiting 90

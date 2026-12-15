@@ -1,0 +1,14 @@
+# rendered videos and rebuildable intermediates (too large; rebuild with produce.sh)
+*.mp4
+visuals/archive/*/voice.wav
+visuals/archive/*/_aud/
+visuals/archive/out/*/frames/
+visuals/archive/out/*/*.jpg
+# TTS model files (>100 MB; download per README)
+visuals/voice/models/
+__pycache__/
+node_modules/
+.venv/
+# secrets never go in this repo
+.env
+.env.*

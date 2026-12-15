@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>gold</title>
+<style>html,body{margin:0;background:#111}canvas{width:100vw;height:auto;display:block}</style></head>
+<body><canvas id="cv"></canvas>
+<script src="assets/gold.js"></script>
+<script src="assets/world.js"></script>
+<script src="timeline.js"></script>
+<script src="core.js"></script>
+<script src="scenes.js"></script>
+<script>
+const NF = Math.ceil(window.DUR * FPS);
+function sceneAt(t) { const T = window.TL; for (let i = T.length - 1; i >= 0; i--) if (t >= T[i].s) return i; return 0; }
+function render(f) {
+  if (X.reset) X.reset(); X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over'; X.filter = 'none'; X.setLineDash([]);
+  performanceFrame = f; f_ = f;
+  const t = f / FPS, i = sceneAt(t), sc = window.TL[i], lt = t - sc.s;
+  X.save(); background(sc.look, f);
+  // hand-held drift on paper looks: tiny, slow, never on terminal
+  if (!LOOK[sc.look].dark) { X.translate(Math.sin(t * .37) * 1.5, Math.cos(t * .29) * 1.2); }
+  SCENES[sc.type](lt, sc.c, sc, f);
+  X.restore();
+  // chapter tag: lower-left, inked underline, first 4.5 s of a chapter
+  for (const k in CHAPTERS) if (+k === i) {
+    const a = prog(lt, .4, .5) * (1 - prog(lt, 4.2, .6)); if (a > 0) {
+      const col = LOOK[sc.look].dark ? (sc.look === 'terminal' ? C.amber : C.vaultPaper) : LOOK[sc.look].ink;
+      X.save(); X.globalAlpha = a; txt(CHAPTERS[k], 80, H - 70, F.mono(26, 1), col); X.restore();
+      inkSeg(80, H - 56, 80 + 520 * eOut(prog(lt, .5, .8)), H - 56, 3, C.gold, 1, f, 300);
+    }
+  }
+  finish(sc.look, f);
+}
+(async () => {
+  const fonts = [['Fraunces', 'Fraunces.ttf', { weight: '100 900' }], ['PlexMono', 'PlexMono.ttf', { weight: '400' }], ['PlexMono', 'PlexMono-Bold.ttf', { weight: '700' }], ['SpecialElite', 'SpecialElite.ttf'], ['Caveat', 'Caveat.ttf', { weight: '400 700' }], ['OldStandard', 'OldStandard-Bold.ttf']];
+  for (const [n, file, d] of fonts) { const ff = new FontFace(n, `url(assets/fonts/${file})`, d || {}); await ff.load(); document.fonts.add(ff); }
+  bakeAll();
+  window.NF = NF; window.READY = true;
+  if (!location.search.includes('render')) { let s = performance.now(); const q = new URLSearchParams(location.search); const off = +(q.get('t') || 0); const loop = () => { render(Math.floor(((performance.now() - s) / 1000 + off) * FPS) % NF); requestAnimationFrame(loop); }; loop(); }
+})();
+</script></body></html>

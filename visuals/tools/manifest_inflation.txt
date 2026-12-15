@@ -1,0 +1,31 @@
+# Inflation (video 3): slug | File:Title | kind   -- one comment per line names the licence
+edict_stone|File:Fragment of Edict of Diocletian limiting prices for products and wages found in Aigeira 301 AD.jpg|h   # CC BY 2.0, TimeTravelRome (Flickr)
+edict_fragment|File:Edict on Maximum Prices Diocletian piece in Berlin.jpg|h   # CC BY-SA 3.0, MatthiasKabel (Pergamonmuseum Berlin)
+roman_relief|File:Relief of a butcher's shop (SK Dresden Hm 418) 01.jpg|h   # CC BY 4.0, Mark Landon (user:Choliamb)
+diocletian|File:Istanbul Archaeology Museum Bust of Diocletian, from Nikomedia, Izmit, end 3rd century AD 7189.jpg|h   # CC BY-SA 4.0, Dosseman
+continental_1|File:Recto The United Colonies 30 dollars 1776 urn-3 HBS.Baker.AC 1083796.jpeg|d   # Public domain (1776 note; Harvard Baker Library scan)
+continental_2|File:Recto The United States 20 dollars 1779 urn-3 HBS.Baker.AC 1085983.jpeg|d   # Public domain (1779 note; Harvard Baker Library scan)
+revolution_painting|File:Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg|p   # Public domain (Leutze 1851, Met Museum)
+assignat_1|File:FRA-A73-République Française-400 livres (1792).jpg|d   # Public domain (1792 note; NMAH, image by Godot13)
+french_revolution|File:A Versailles, à Versailles 5 octobre 1789.jpg|d   # Public domain (anonymous 1789 print, Gallica/BnF)
+napoleon|File:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg|p   # Public domain (David 1812)
+weimar_children|File:Children using bundles of marks as toys in Germany, Literary Digest (1923-12-08), p17.jpg|h   # Public domain (US publication 1923)
+ruhr_troops|File:French enter Essen LCCN2014715614.jpg|h   # Public domain (Bain News Service 1923, Library of Congress)
+mark_note|File:100-Billionen-Geldschein.jpg|d   # Public domain (Reichsbank 1924 note, 100 trillion marks)
+weimar_wages|File:Inflatie honderden mensen staan bij de bankgebouwen, SFA022005506.jpg|h   # Public domain (PD-old / PD-US; Walter Gircke 1923, Spaarnestad Photo)
+rentenmark|File:Rentenmark5avers.jpg|d   # Public domain (Deutsche Rentenbank note)
+budapest_ruins|File:A budai Duna-part és a lerombolt Margit híd a Kossuth híd pesti hídfője felől nézve. Fortepan 78944.jpg|h   # CC BY-SA 3.0, Fortepan 78944 / donor Berkó Pál (1946)
+pengo_sextillion|File:Hungarian One Sextillion Pengő Paper Money in 1946.jpg|h   # CC BY-SA 4.0, KKPCW (photo of the unissued 1 sextillion pengő note)
+supermarket_70s|File:Interior of Morrisons, Merrion Centre, Leeds in the 1970s.jpg|h   # CC BY 2.0, Brian Townsley (Flickr) - replaced DOCUMERICA 555651 (recognisable 1974 shopper)
+oil_1973|File:SOLID LINES OF CARS SUCH AS THIS SCENE IN PORTLAND, RESULTED IN A FIRST-COME, FIRST-SERVED LIMIT OF FIVE GALLONS PER... - NARA - 555458.jpg|h   # Public domain (US Gov, EPA DOCUMERICA, David Falconer Dec 1973)
+zim_100t|File:Zimbabwe $100 trillion 2009 Obverse.jpg|d   # Public domain per Commons tag PD-ZW-currency; Commons flags "may be protected by currency protection laws" - show reduced size / not as a facsimile
+zim_usd|File:Harare - Harare3492.jpg|h   # CC0, lumoplank (Flickr)
+supermarket_2022|File:Interior of Morrisons, Wetherby (8th October 2022).jpg|h   # CC BY-SA 4.0, Mtaylor848
+banknotes_modern|File:1000 United States two-dollar bills in shrink wrap.jpg|h   # CC BY-SA 3.0, Edward Betts (US notes, Jefferson portrait only; no living people)
+constitution|File:Declaration of Independence (1819), by John Trumbull.jpg|p   # Public domain (John Trumbull 1819, US Capitol) - Continental Congress; Christy's Constitution painting skipped (no clear licence tag)
+prairial_1795|File:1er prairial an III.jpg|d   # Public domain (Helman / Duplessis-Bertaux engraving 1796, Gallica/BnF)
+germany_1919|File:Orpen, William (Sir) (RA) - The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 - Google Art Project.jpg|p   # Public domain (William Orpen 1919, d. 1931; IWM)
+ruhr_strike|File:Mich zwingt ihr nicht (1923).jpg|d   # Public domain (anonymous 1923 passive-resistance poster, Haus der Deutschen Geschichte)
+reichsbank_print|File:In a Berlin Bank LCCN2014716642.jpg|h   # Public domain (Bain News Service 1923, Library of Congress) - stacked banknote bundles in a Berlin bank
+pengo_note|File:HUP 100Mmil 1946 obverse.jpg|d   # Public domain (Magyar Nemzeti Bank 1946, 100 million milpengő = 10^14 pengő)
+houses_1980|File:AERIAL OF A NEW HOUSING DEVELOPMENT. SOME 84 PERCENT OF THE RESIDENTS IN THE STATE LIVE WITHIN 30 MILES OF THE COAST... - NARA - 557461.jpg|h   # Public domain (US Gov, EPA DOCUMERICA, Charles O'Rear, June 1975 - NOTE dated 1975 not 1980s)

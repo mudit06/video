@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>talking archive reel</title>
+<style>html,body{margin:0;background:#111}canvas{width:100vw;height:auto;display:block}</style></head>
+<body><canvas id="cv"></canvas>
+<script src="topo/topojson-client.min.js"></script>
+<script src="core.js"></script>
+<script src="ta.js"></script>
+<script src="reel_gold.js"></script>
+<script>
+const STARTS = []; let acc = 0; for (const s of REEL) { STARTS.push(acc); acc += s.d; }
+const SNAP = mk(W, H);
+const DUR = acc, NF = Math.ceil(DUR * FPS);
+function render(f) {
+  if (X.reset) X.reset(); X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over';
+  performanceFrame = f; const t = f / FPS; let i = STARTS.length - 1; while (i > 0 && t < STARTS[i]) i--;
+  const lt = t - STARTS[i]; REEL[i].draw(lt, f);
+  // cross-dissolve the last 0.35 s into the next scene (no hard cuts)
+  const XF = .35;
+  if (i < REEL.length - 1 && lt > REEL[i].d - XF) {
+    const a = (lt - (REEL[i].d - XF)) / XF;
+    SNAP.getContext('2d').drawImage(cv, 0, 0);
+    X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; REEL[i + 1].draw(0, f);
+    X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1 - a; X.drawImage(SNAP, 0, 0); X.globalAlpha = 1;
+  }
+  finish(i === 5 ? 'black' : 'paper', f);
+}
+function renderThumb() { if (X.reset) X.reset(); thumb(); finish('black', 0); }
+(async () => {
+  const fonts = [['Fraunces', 'Fraunces.ttf', { weight: '100 900' }], ['PlexMono', 'PlexMono.ttf', { weight: '400' }], ['PlexMono', 'PlexMono-Bold.ttf', { weight: '700' }], ['SpecialElite', 'SpecialElite.ttf'], ['Caveat', 'Caveat.ttf', { weight: '400 700' }], ['OldStandard', 'OldStandard-Bold.ttf']];
+  for (const [n, file, d] of fonts) { const ff = new FontFace(n, `url(fonts/${file})`, d || {}); await ff.load(); document.fonts.add(ff); }
+  bakeAll(); TEX.paper = TEX.paper || TEX['paper'];
+  await loadImgs({ cr_bg: 'layers/croesus_bg.jpg', cr_fg: 'layers/croesus_fg.png', cr_head: 'layers/croesus_head.png', cr_jaw: 'layers/croesus_jaw.png',
+    atlas: 'assets/gold/mansa_musa_atlas.jpg', eo: 'assets/gold/eo6102.jpg', newton: 'assets/gold/newton_kneller.jpg', coin: 'layers/double_eagle_1907_fg.png' });
+  PUP.cr = await (await fetch('layers/croesus_puppet.json')).json();
+  PUP.crHeadO = outlined(IMG.cr_head, 7);
+  { const c = mk(PUP.cr.w, PUP.cr.h), g = c.getContext('2d'); g.drawImage(IMG.cr_head, 0, 0); g.drawImage(IMG.cr_jaw, 0, 0); PUP.crThumb = featherEdges(c, ['l', 'b'], 110); }
+  await loadLand();
+  window.NF = NF; window.DUR = DUR; window.STARTS = STARTS; window.READY = true;
+  if (!location.search.includes('render')) { const s = performance.now(); const loop = () => { render(Math.floor((performance.now() - s) / 1000 * FPS) % NF); requestAnimationFrame(loop); }; loop(); }
+})();
+</script></body></html>

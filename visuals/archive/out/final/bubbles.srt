@@ -1,0 +1,2374 @@
+1
+00:00:00,600 --> 00:00:05,200
+You could have lost eighty-nine percent of
+your savings in 1929.
+
+2
+00:00:05,420 --> 00:00:10,467
+Every bubble since 1637 has followed the
+same five stages.
+
+3
+00:00:10,687 --> 00:00:12,647
+So where is AI right now?
+
+4
+00:00:13,307 --> 00:00:19,868
+If you have a pension, a 401(k), or a
+super fund, there's a good chance part of
+
+5
+00:00:19,908 --> 00:00:23,357
+your money is riding on artificial
+intelligence right now.
+
+6
+00:00:23,577 --> 00:00:29,702
+A handful of AI-linked companies make up a
+huge slice of the biggest stock indexes on
+
+7
+00:00:29,742 --> 00:00:30,742
+Earth.
+
+8
+00:00:31,027 --> 00:00:37,161
+On the ninth of December 2026, a company
+building one of the largest AI data
+
+9
+00:00:37,201 --> 00:00:41,627
+centres in America, in West Virginia,
+paused construction.
+
+10
+00:00:41,847 --> 00:00:44,360
+It was still hunting for the money to
+finish.
+
+11
+00:00:44,580 --> 00:00:48,830
+The next day, the S&P 500 fell almost
+three percent.
+
+12
+00:00:49,490 --> 00:00:52,860
+Now. Go back almost four hundred years.
+
+13
+00:00:53,520 --> 00:00:57,640
+Haarlem, in the Netherlands. February
+1637.
+
+14
+00:00:57,860 --> 00:01:03,116
+A room above a tavern, full of men in
+black coats, drinking and waiting for an
+
+15
+00:01:03,156 --> 00:01:06,300
+auction. The thing for sale is a flower
+bulb.
+
+16
+00:01:06,520 --> 00:01:07,570
+A tulip.
+
+17
+00:01:08,230 --> 00:01:12,828
+In the weeks before, the rarest tulip
+bulbs had been changing hands for prices
+
+18
+00:01:12,868 --> 00:01:14,710
+that could buy a house.
+
+19
+00:01:15,370 --> 00:01:17,630
+The auctioneer opens the bidding.
+
+20
+00:01:18,290 --> 00:01:21,800
+And nobody bids. Not one person in the
+room.
+
+21
+00:01:22,460 --> 00:01:27,060
+Here's the strange part. That silent room
+has happened again and again.
+
+22
+00:01:27,280 --> 00:01:31,770
+Over tulips. Over shares in a company
+nobody understood.
+
+23
+00:01:31,990 --> 00:01:34,680
+Over railways, radios, websites.
+
+24
+00:01:34,900 --> 00:01:40,304
+And every time, right before the room went
+quiet, the people inside were sure of one
+
+25
+00:01:40,344 --> 00:01:41,344
+thing.
+
+26
+00:01:41,560 --> 00:01:43,060
+This time is different.
+
+27
+00:01:43,720 --> 00:01:46,010
+So why do humans keep doing this?
+
+28
+00:01:46,230 --> 00:01:50,590
+And how do you tell a bubble from a real
+revolution, before it's too late?
+
+29
+00:01:51,250 --> 00:01:56,917
+An investor named John Templeton once said
+the four most dangerous words in investing
+
+30
+00:01:56,957 --> 00:01:59,220
+are "this time it's different".
+
+31
+00:01:59,440 --> 00:02:04,380
+Remember those words. Because they've been
+said before every crash in history.
+
+32
+00:02:05,040 --> 00:02:09,814
+And to hear them the first time, we go
+back to a country that went mad over a
+
+33
+00:02:09,854 --> 00:02:10,854
+flower.
+
+34
+00:02:15,180 --> 00:02:16,940
+Before we start, one tool.
+
+35
+00:02:17,600 --> 00:02:23,860
+Economists who study manias describe five
+stages, and they repeat almost every time.
+
+36
+00:02:24,520 --> 00:02:27,690
+Stage one: something genuinely new
+appears.
+
+37
+00:02:27,910 --> 00:02:31,190
+A new trade, a new technology, a new idea.
+
+38
+00:02:31,850 --> 00:02:37,170
+Stage two: the boom. Prices rise, and
+borrowed money starts pouring in.
+
+39
+00:02:37,830 --> 00:02:42,992
+Stage three: euphoria. People who know
+nothing about the thing start buying it,
+
+40
+00:02:43,178 --> 00:02:45,160
+because the price is going up.
+
+41
+00:02:45,380 --> 00:02:48,390
+And the experts explain why this time is
+different.
+
+42
+00:02:49,050 --> 00:02:52,660
+Stage four: the smart money quietly starts
+selling.
+
+43
+00:02:53,320 --> 00:02:54,930
+Stage five: panic.
+
+44
+00:02:55,590 --> 00:03:00,470
+Keep your eye on this meter. By the end,
+you'll be able to read it yourself.
+
+45
+00:03:04,270 --> 00:03:10,430
+Look at this map. In the 1600s, the Dutch
+Republic is the richest place in Europe.
+
+46
+00:03:10,650 --> 00:03:13,350
+Its ships trade from Japan to the
+Caribbean.
+
+47
+00:03:13,570 --> 00:03:17,530
+It has the world's first big stock
+exchange, in Amsterdam.
+
+48
+00:03:17,750 --> 00:03:20,180
+And its merchants have money to show off.
+
+49
+00:03:20,840 --> 00:03:24,110
+And the most fashionable way to show off
+is a tulip.
+
+50
+00:03:24,770 --> 00:03:27,150
+Tulips came from the Ottoman Empire.
+
+51
+00:03:27,370 --> 00:03:29,730
+They were exotic, and they were beautiful.
+
+52
+00:03:29,950 --> 00:03:34,970
+And the most beautiful of all were the
+"broken" tulips, with flames and feathers
+
+53
+00:03:35,010 --> 00:03:37,265
+of colour streaking across their petals.
+
+54
+00:03:37,485 --> 00:03:40,165
+White and red. White and purple.
+
+55
+00:03:40,825 --> 00:03:43,485
+Here's the twist nobody knew at the time.
+
+56
+00:03:43,705 --> 00:03:48,125
+Those flames were caused by a virus,
+carried by tiny insects.
+
+57
+00:03:48,345 --> 00:03:51,035
+The most expensive flowers in Europe were
+sick.
+
+58
+00:03:51,695 --> 00:03:56,675
+And because nobody understood the virus,
+nobody could breed the patterns on
+
+59
+00:03:56,715 --> 00:04:00,333
+purpose. Every flamed bulb was a lottery
+ticket.
+
+60
+00:04:00,993 --> 00:04:04,033
+Stage one on the meter. Something new.
+
+61
+00:04:04,693 --> 00:04:08,783
+By the mid-1630s, ordinary people start to
+join in.
+
+62
+00:04:09,003 --> 00:04:14,213
+Weavers. Bakers. Innkeepers. And they
+discover a trick.
+
+63
+00:04:14,433 --> 00:04:16,133
+You don't have to own the bulb.
+
+64
+00:04:16,353 --> 00:04:18,523
+Bulbs sit in the ground all winter.
+
+65
+00:04:18,743 --> 00:04:20,923
+So people trade pieces of paper.
+
+66
+00:04:21,143 --> 00:04:23,863
+Promises to deliver a bulb in the spring.
+
+67
+00:04:24,663 --> 00:04:26,163
+TRADER: I'll buy your bulb.
+
+68
+00:04:26,213 --> 00:04:27,153
+SELLER: Excellent.
+
+69
+00:04:27,193 --> 00:04:28,363
+TRADER: Where is it?
+
+70
+00:04:28,413 --> 00:04:30,653
+SELLER: In the ground. Until April.
+
+71
+00:04:30,703 --> 00:04:32,003
+TRADER: Have you seen it?
+
+72
+00:04:32,053 --> 00:04:34,853
+SELLER: No. But I've sold it four times
+since breakfast.
+
+73
+00:04:35,403 --> 00:04:39,283
+That's real, or close to it. The Dutch
+called it "windhandel".
+
+74
+00:04:39,503 --> 00:04:40,793
+Trading in wind.
+
+75
+00:04:41,453 --> 00:04:47,624
+Stage two. Stage three. Prices for the
+rarest bulbs climb into the thousands of
+
+76
+00:04:47,664 --> 00:04:52,703
+guilders, at a time when a skilled
+craftsman might earn a few hundred a year.
+
+77
+00:04:53,363 --> 00:04:59,643
+And then, in the first week of February
+1637, in Haarlem, the buyers just don't
+
+78
+00:04:59,683 --> 00:05:03,833
+turn up. Within days, the panic spreads
+across the country.
+
+79
+00:05:04,053 --> 00:05:07,923
+Promises to buy bulbs become worthless
+pieces of paper.
+
+80
+00:05:08,583 --> 00:05:09,733
+Stage five.
+
+81
+00:05:10,393 --> 00:05:13,113
+Now, here's where we have to be honest
+with you.
+
+82
+00:05:13,333 --> 00:05:17,253
+You may have heard that tulip mania ruined
+the Dutch economy.
+
+83
+00:05:17,473 --> 00:05:20,053
+That people threw themselves into canals.
+
+84
+00:05:20,273 --> 00:05:24,403
+That a sailor once ate a priceless bulb
+thinking it was an onion.
+
+85
+00:05:25,063 --> 00:05:29,488
+Most of that comes from a book written two
+hundred years later, and from moral
+
+86
+00:05:29,528 --> 00:05:32,423
+pamphlets written to warn people off
+gambling.
+
+87
+00:05:32,643 --> 00:05:37,181
+When the historian Anne Goldgar went
+through the actual Dutch records, she
+
+88
+00:05:37,221 --> 00:05:42,113
+found that few people went bankrupt, and
+the Dutch economy barely noticed.
+
+89
+00:05:42,773 --> 00:05:45,240
+The legend is much bigger than the crash.
+
+90
+00:05:45,900 --> 00:05:48,420
+But the shape of it, the meter, was real.
+
+91
+00:05:48,640 --> 00:05:52,028
+And the next time it happened, it wasn't
+over flowers.
+
+92
+00:05:52,248 --> 00:05:53,968
+It was over money itself.
+
+93
+00:05:57,768 --> 00:06:03,627
+Meet John Law. A Scottish gambler, a
+brilliant mathematician, and a convicted
+
+94
+00:06:03,667 --> 00:06:04,667
+murderer.
+
+95
+00:06:04,938 --> 00:06:10,078
+In 1694, in London, he kills a man in a
+duel over a woman.
+
+96
+00:06:10,298 --> 00:06:15,508
+He's sentenced to death. And he escapes
+from prison, and flees to the continent.
+
+97
+00:06:16,168 --> 00:06:21,386
+Twenty years later, he's in Paris,
+explaining a big idea to the most powerful
+
+98
+00:06:21,426 --> 00:06:22,708
+man in France.
+
+99
+00:06:23,368 --> 00:06:29,272
+France is broke. The old king, Louis the
+Fourteenth, has spent the country into
+
+100
+00:06:29,312 --> 00:06:33,095
+enormous debt with his wars and his palace
+at Versailles.
+
+101
+00:06:33,315 --> 00:06:38,442
+And now he's dead, and the man running
+France on behalf of the boy king is the
+
+102
+00:06:38,482 --> 00:06:40,925
+Regent, the Duke of Orléans.
+
+103
+00:06:41,585 --> 00:06:45,625
+Law's idea is this. Gold and silver are
+too scarce.
+
+104
+00:06:45,845 --> 00:06:48,425
+So let a bank issue paper money instead.
+
+105
+00:06:48,645 --> 00:06:52,895
+More money means more trade. More trade
+means more taxes.
+
+106
+00:06:53,115 --> 00:06:54,435
+Problem solved.
+
+107
+00:06:55,095 --> 00:06:59,035
+Stage one. Something new: paper money in
+France.
+
+108
+00:06:59,695 --> 00:07:04,715
+The Regent says yes. In 1716, Law opens a
+bank.
+
+109
+00:07:04,935 --> 00:07:09,659
+And then he takes over a trading company
+with rights to France's colony in America,
+
+110
+00:07:09,699 --> 00:07:13,035
+Louisiana, along the Mississippi River.
+
+111
+00:07:13,695 --> 00:07:15,425
+And then he combines the two.
+
+112
+00:07:16,225 --> 00:07:20,764
+LAW: Your Highness, we'll pay off France's
+debt with shares in the Mississippi
+
+113
+00:07:20,804 --> 00:07:21,425
+Company.
+
+114
+00:07:21,465 --> 00:07:23,545
+REGENT: And how do people pay for the
+shares?
+
+115
+00:07:23,595 --> 00:07:25,585
+LAW: With banknotes from my bank.
+
+116
+00:07:25,635 --> 00:07:27,485
+REGENT: And where do the banknotes come
+from?
+
+117
+00:07:27,535 --> 00:07:28,755
+LAW: We print them.
+
+118
+00:07:28,805 --> 00:07:29,805
+REGENT: …Brilliant.
+
+119
+00:07:30,285 --> 00:07:33,205
+That's real. The bank printed notes.
+
+120
+00:07:33,425 --> 00:07:35,765
+People used the notes to buy shares.
+
+121
+00:07:35,985 --> 00:07:39,555
+The share price rose, so people wanted
+more notes.
+
+122
+00:07:39,775 --> 00:07:41,365
+And the bank printed more.
+
+123
+00:07:42,025 --> 00:07:47,260
+Hold on to that. When the money buying the
+shares is being printed by the same people
+
+124
+00:07:47,300 --> 00:07:50,065
+selling them, the bubble has no floor.
+
+125
+00:07:50,285 --> 00:07:54,515
+Remember it, because we'll need it again
+at the very end of this video.
+
+126
+00:07:55,175 --> 00:08:01,703
+In 1719, shares in the Mississippi Company
+go from about five hundred livres to
+
+127
+00:08:01,743 --> 00:08:07,810
+around ten thousand. Crowds pack a narrow
+street in Paris, the rue Quincampoix,
+
+128
+00:08:07,901 --> 00:08:09,565
+trading shares day and night.
+
+129
+00:08:09,785 --> 00:08:13,665
+A hunchback reportedly rents out his back
+as a writing desk.
+
+130
+00:08:13,885 --> 00:08:17,765
+And a new word is born for the people
+getting rich: millionaire.
+
+131
+00:08:18,425 --> 00:08:20,855
+Stage three. Euphoria.
+
+132
+00:08:21,515 --> 00:08:28,522
+In January 1720, John Law, the gambler who
+escaped from a London prison, is made
+
+133
+00:08:28,562 --> 00:08:31,697
+Controller-General of the finances of
+France.
+
+134
+00:08:32,357 --> 00:08:34,587
+And then people do the sensible thing.
+
+135
+00:08:34,807 --> 00:08:37,547
+They start turning their paper back into
+gold.
+
+136
+00:08:38,207 --> 00:08:39,357
+Stage four.
+
+137
+00:08:40,017 --> 00:08:44,287
+Law tries everything. He bans people from
+holding much gold.
+
+138
+00:08:44,507 --> 00:08:46,707
+He devalues the shares by decree.
+
+139
+00:08:46,927 --> 00:08:53,159
+Nothing works. By the end of 1720, the
+shares have collapsed, the banknotes are
+
+140
+00:08:53,199 --> 00:08:57,687
+nearly worthless, and John Law has fled
+France in disguise.
+
+141
+00:08:58,347 --> 00:09:01,787
+He dies poor, in Venice, in 1729.
+
+142
+00:09:02,447 --> 00:09:06,587
+And France doesn't trust paper money again
+for a very long time.
+
+143
+00:09:07,247 --> 00:09:13,255
+But that same year, 1720, something even
+stranger was happening just across the
+
+144
+00:09:13,295 --> 00:09:14,295
+Channel.
+
+145
+00:09:17,777 --> 00:09:21,504
+London. Britain has the same problem as
+France.
+
+146
+00:09:21,724 --> 00:09:23,104
+Huge war debts.
+
+147
+00:09:23,764 --> 00:09:25,924
+And it has a company with a solution.
+
+148
+00:09:26,144 --> 00:09:31,754
+The South Sea Company. On paper, it has
+the right to trade with Spain's colonies
+
+149
+00:09:31,794 --> 00:09:35,724
+in South America. In practice, it barely
+trades at all.
+
+150
+00:09:36,384 --> 00:09:39,354
+What it really does is a deal with the
+government.
+
+151
+00:09:39,574 --> 00:09:43,614
+People who own government debt can swap it
+for South Sea shares.
+
+152
+00:09:43,834 --> 00:09:45,664
+The government gets cheaper debt.
+
+153
+00:09:45,884 --> 00:09:48,294
+The company gets a guaranteed income.
+
+154
+00:09:48,514 --> 00:09:51,334
+And the shareholders get to ride the share
+price.
+
+155
+00:09:51,994 --> 00:09:58,004
+In January 1720, a South Sea share costs
+about a hundred and thirty pounds.
+
+156
+00:09:58,224 --> 00:10:00,574
+By the summer, it's around a thousand.
+
+157
+00:10:01,234 --> 00:10:06,754
+Stage three. And when there's euphoria in
+one stock, people want more stocks.
+
+158
+00:10:06,974 --> 00:10:08,064
+Any stocks.
+
+159
+00:10:08,724 --> 00:10:11,114
+So hundreds of new companies appear.
+
+160
+00:10:11,334 --> 00:10:15,154
+Look at a few of the ideas investors were
+offered that year.
+
+161
+00:10:15,374 --> 00:10:17,324
+A wheel for perpetual motion.
+
+162
+00:10:17,544 --> 00:10:19,694
+Importing jackasses from Spain.
+
+163
+00:10:19,914 --> 00:10:21,504
+Trading in human hair.
+
+164
+00:10:22,164 --> 00:10:27,316
+And the most famous of all. "A company for
+carrying out an undertaking of great
+
+165
+00:10:27,356 --> 00:10:30,429
+advantage, but nobody to know what it is."
+
+166
+00:10:31,229 --> 00:10:32,699
+INVESTOR: What does the company do?
+
+167
+00:10:32,749 --> 00:10:34,309
+PROMOTER: That will be revealed.
+
+168
+00:10:34,359 --> 00:10:35,109
+INVESTOR: When?
+
+169
+00:10:35,149 --> 00:10:36,579
+PROMOTER: After you pay.
+
+170
+00:10:36,629 --> 00:10:37,559
+INVESTOR: How much?
+
+171
+00:10:37,599 --> 00:10:40,769
+PROMOTER: Two pounds a share. Today only.
+
+172
+00:10:41,319 --> 00:10:46,188
+According to the story, he collects
+thousands of pounds in a morning, and by
+
+173
+00:10:46,228 --> 00:10:51,379
+the afternoon, he's gone. Historians
+aren't sure it happened exactly like that.
+
+174
+00:10:51,599 --> 00:10:56,219
+But people believed it, because that year,
+it was completely believable.
+
+175
+00:10:56,879 --> 00:11:00,589
+And now the most brilliant man in Britain
+enters the story.
+
+176
+00:11:01,249 --> 00:11:04,599
+Remember Isaac Newton? From our gold
+video?
+
+177
+00:11:04,819 --> 00:11:09,169
+He's now Master of the Royal Mint, and he
+owns South Sea shares.
+
+178
+00:11:09,389 --> 00:11:12,829
+In the spring, he sells. He makes a
+healthy profit.
+
+179
+00:11:13,489 --> 00:11:15,959
+And then he watches the price keep
+climbing.
+
+180
+00:11:16,179 --> 00:11:18,089
+His friends keep getting richer.
+
+181
+00:11:18,309 --> 00:11:22,669
+And Isaac Newton, the man who explained
+gravity, buys back in.
+
+182
+00:11:22,889 --> 00:11:24,039
+Near the top.
+
+183
+00:11:24,699 --> 00:11:30,509
+Stage four. Insiders, including the
+company's own directors, start selling.
+
+184
+00:11:31,169 --> 00:11:34,909
+Stage five. By September, the shares are
+crashing.
+
+185
+00:11:35,129 --> 00:11:38,559
+By the end of the year, they're back near
+where they started.
+
+186
+00:11:39,219 --> 00:11:42,769
+Newton reportedly lost around twenty
+thousand pounds.
+
+187
+00:11:42,989 --> 00:11:44,879
+Millions in today's money.
+
+188
+00:11:45,539 --> 00:11:47,649
+And you may have heard his famous line.
+
+189
+00:11:47,869 --> 00:11:52,877
+"I can calculate the motions of the
+heavenly bodies, but not the madness of
+
+190
+00:11:52,917 --> 00:11:53,917
+people."
+
+191
+00:11:54,179 --> 00:12:00,349
+Nice line. Probably not his. It first
+appears in print decades after his death.
+
+192
+00:12:00,569 --> 00:12:05,329
+But the fact that the smartest man in the
+country got caught tells you something.
+
+193
+00:12:05,549 --> 00:12:08,099
+It isn't stupidity that drives a bubble.
+
+194
+00:12:08,319 --> 00:12:11,899
+It's the fear of watching everyone else
+get rich without you.
+
+195
+00:12:12,559 --> 00:12:16,209
+The artist William Hogarth made a print
+about it the next year.
+
+196
+00:12:16,429 --> 00:12:21,649
+Look at it. A wheel of fortune, with
+people being spun around on it, while the
+
+197
+00:12:21,689 --> 00:12:22,829
+city looks on.
+
+198
+00:12:23,489 --> 00:12:28,846
+And Parliament passed a law, the Bubble
+Act, making it much harder to start a new
+
+199
+00:12:28,886 --> 00:12:29,689
+company.
+
+200
+00:12:29,729 --> 00:12:32,409
+Now look at this map. Amsterdam.
+
+201
+00:12:32,629 --> 00:12:37,493
+Paris. London. Three bubbles in less than
+a hundred years.
+
+202
+00:12:37,713 --> 00:12:41,853
+And each one happened in the richest city
+in the world at that moment.
+
+203
+00:12:42,513 --> 00:12:46,933
+That's not a coincidence. Bubbles don't
+happen where people are poor.
+
+204
+00:12:47,153 --> 00:12:51,920
+They happen where people have money, and
+believe something new is about to make
+
+205
+00:12:51,960 --> 00:12:53,223
+them even richer.
+
+206
+00:12:53,883 --> 00:12:56,393
+So where was the next richest place on
+Earth?
+
+207
+00:13:00,193 --> 00:13:06,057
+Britain, the 1840s. The richest country on
+the planet, and the inventor of something
+
+208
+00:13:06,097 --> 00:13:08,169
+that really is world-changing.
+
+209
+00:13:08,389 --> 00:13:09,789
+The steam railway.
+
+210
+00:13:10,449 --> 00:13:13,519
+Stage one. Something genuinely new.
+
+211
+00:13:14,179 --> 00:13:16,539
+The first lines are a huge success.
+
+212
+00:13:16,759 --> 00:13:21,389
+Trains go faster than anything humans have
+ever travelled on land.
+
+213
+00:13:21,609 --> 00:13:23,689
+Towns connected by rail boom.
+
+214
+00:13:23,909 --> 00:13:27,968
+And investors notice that railway shares
+pay good dividends.
+
+215
+00:13:28,628 --> 00:13:32,378
+So by 1845, everyone wants a railway.
+
+216
+00:13:32,598 --> 00:13:34,858
+And everyone wants railway shares.
+
+217
+00:13:35,518 --> 00:13:38,548
+Hundreds of new railway companies are
+proposed.
+
+218
+00:13:38,768 --> 00:13:40,908
+Lines from everywhere to everywhere.
+
+219
+00:13:41,128 --> 00:13:43,428
+Parliament approves them by the hundred.
+
+220
+00:13:44,088 --> 00:13:47,248
+And the man at the centre of it all is
+George Hudson.
+
+221
+00:13:47,468 --> 00:13:51,408
+A draper's apprentice from York who
+becomes the "Railway King".
+
+222
+00:13:51,628 --> 00:13:54,728
+He controls more than a thousand miles of
+line.
+
+223
+00:13:54,948 --> 00:13:58,878
+He's elected to Parliament. People queue
+to shake his hand.
+
+224
+00:13:59,538 --> 00:14:02,588
+Stage three. And everyone is buying.
+
+225
+00:14:02,808 --> 00:14:05,728
+Even Charles Darwin buys railway shares.
+
+226
+00:14:05,948 --> 00:14:07,828
+So do the Brontë sisters.
+
+227
+00:14:08,628 --> 00:14:11,198
+SHAREHOLDER: Mr Hudson, when does my
+railway open?
+
+228
+00:14:11,248 --> 00:14:12,488
+HUDSON: Very soon.
+
+229
+00:14:12,538 --> 00:14:13,778
+SHAREHOLDER: And where does it go?
+
+230
+00:14:13,828 --> 00:14:14,718
+HUDSON: …Further.
+
+231
+00:14:14,758 --> 00:14:15,938
+SHAREHOLDER: And the dividends?
+
+232
+00:14:15,988 --> 00:14:18,038
+HUDSON: Paid. Generously.
+
+233
+00:14:18,088 --> 00:14:18,948
+SHAREHOLDER: From what?
+
+234
+00:14:18,988 --> 00:14:19,988
+HUDSON: From you.
+
+235
+00:14:20,528 --> 00:14:26,795
+That's real. When investigators went
+through Hudson's companies in 1849, they
+
+236
+00:14:26,835 --> 00:14:31,751
+found he had been paying dividends to old
+shareholders partly out of the money paid
+
+237
+00:14:31,791 --> 00:14:37,111
+in by new ones. He was disgraced and fled
+abroad to escape his debts.
+
+238
+00:14:37,771 --> 00:14:42,551
+Railway shares crash. Thousands of
+investors lose their savings.
+
+239
+00:14:43,211 --> 00:14:45,911
+But here's the twist this whole video
+needs.
+
+240
+00:14:46,131 --> 00:14:48,081
+And it's the most important one.
+
+241
+00:14:48,741 --> 00:14:51,901
+When the bubble burst, the railways didn't
+disappear.
+
+242
+00:14:52,561 --> 00:14:55,801
+The tracks were real. The stations were
+real.
+
+243
+00:14:56,021 --> 00:15:01,960
+Within a few years, Britain had one of the
+densest railway networks on Earth, much of
+
+244
+00:15:02,000 --> 00:15:05,201
+it built with money from investors who
+lost everything.
+
+245
+00:15:05,861 --> 00:15:10,341
+Hold on to that. Some bubbles leave
+nothing behind but paper.
+
+246
+00:15:10,561 --> 00:15:12,581
+And some leave behind a railway.
+
+247
+00:15:13,241 --> 00:15:17,253
+That difference, between a bubble that
+builds something and one that builds
+
+248
+00:15:17,293 --> 00:15:22,661
+nothing, is the question we'll be asking
+about artificial intelligence at the end.
+
+249
+00:15:26,461 --> 00:15:33,533
+America. The 1920s. The First World War is
+over, and America is the new richest
+
+250
+00:15:33,573 --> 00:15:34,871
+country on Earth.
+
+251
+00:15:35,531 --> 00:15:37,841
+And there's a flood of new technology.
+
+252
+00:15:38,061 --> 00:15:41,101
+Cars. Electricity in every home.
+
+253
+00:15:41,321 --> 00:15:45,541
+Refrigerators. And the most exciting of
+all: radio.
+
+254
+00:15:46,201 --> 00:15:47,311
+Stage one.
+
+255
+00:15:47,971 --> 00:15:51,151
+And the first sign of what's coming isn't
+on Wall Street.
+
+256
+00:15:51,371 --> 00:15:52,661
+It's in Florida.
+
+257
+00:15:53,321 --> 00:15:58,601
+In the mid-1920s, Florida land becomes the
+hottest thing in America.
+
+258
+00:15:58,821 --> 00:16:03,922
+Swamp is divided into building plots and
+sold from glossy brochures to people
+
+259
+00:16:03,962 --> 00:16:09,946
+who've never seen it. Plots are bought and
+resold several times before anyone even
+
+260
+00:16:09,986 --> 00:16:15,478
+visits. In Miami, so many people are
+trading land that the city reportedly has
+
+261
+00:16:15,518 --> 00:16:19,931
+to stop property dealing in the street,
+because it blocks traffic.
+
+262
+00:16:20,591 --> 00:16:23,921
+Then in 1926, the buyers dry up.
+
+263
+00:16:24,141 --> 00:16:26,251
+And then a hurricane hits Miami.
+
+264
+00:16:26,471 --> 00:16:28,261
+The Florida boom is over.
+
+265
+00:16:28,921 --> 00:16:33,231
+Stage five. A warning. Almost nobody
+listens.
+
+266
+00:16:33,891 --> 00:16:39,541
+The hottest stock in America is RCA, the
+Radio Corporation of America.
+
+267
+00:16:39,761 --> 00:16:43,811
+Through the late twenties, its share price
+climbs many times over.
+
+268
+00:16:44,471 --> 00:16:48,681
+But the real fuel of the 1920s boom isn't
+radio.
+
+269
+00:16:48,901 --> 00:16:51,251
+It's a trick called buying on margin.
+
+270
+00:16:51,911 --> 00:16:54,292
+You want a thousand dollars of shares?
+
+271
+00:16:54,512 --> 00:16:58,842
+Put down a hundred. Borrow the other nine
+hundred from your broker.
+
+272
+00:16:59,062 --> 00:17:02,692
+If the shares go up ten percent, you've
+doubled your money.
+
+273
+00:17:03,352 --> 00:17:05,412
+And if they go down ten percent?
+
+274
+00:17:06,072 --> 00:17:07,332
+Hold that thought.
+
+275
+00:17:07,992 --> 00:17:15,595
+Stage two. Stage three. By 1929, ordinary
+Americans are buying shares with borrowed
+
+276
+00:17:15,635 --> 00:17:18,992
+money. Taxi drivers. Waiters.
+
+277
+00:17:19,212 --> 00:17:24,637
+Housewives. There's a famous story that
+the banker Joseph Kennedy sold all his
+
+278
+00:17:24,677 --> 00:17:28,282
+shares after a shoeshine boy gave him a
+stock tip.
+
+279
+00:17:28,502 --> 00:17:32,682
+It's probably a legend. But it tells you
+what the mood felt like.
+
+280
+00:17:33,342 --> 00:17:37,782
+The Dow Jones peaks on the third of
+September 1929.
+
+281
+00:17:38,442 --> 00:17:43,533
+And in the middle of October, one of
+America's most famous economists, Irving
+
+282
+00:17:43,573 --> 00:17:49,468
+Fisher of Yale, tells a dinner audience
+that stock prices have reached what looks
+
+283
+00:17:49,508 --> 00:17:51,692
+like "a permanently high plateau".
+
+284
+00:17:52,352 --> 00:17:53,852
+This time is different.
+
+285
+00:17:54,512 --> 00:17:56,582
+Nine days later, it begins.
+
+286
+00:17:57,242 --> 00:17:59,502
+Thursday, the twenty-fourth of October.
+
+287
+00:17:59,722 --> 00:18:05,072
+Black Thursday. Prices fall so fast that
+the ticker machines can't keep up.
+
+288
+00:18:05,292 --> 00:18:08,602
+Crowds gather outside the New York Stock
+Exchange.
+
+289
+00:18:09,262 --> 00:18:11,472
+And then Tuesday, the twenty-ninth.
+
+290
+00:18:11,692 --> 00:18:12,912
+Black Tuesday.
+
+291
+00:18:13,712 --> 00:18:17,022
+BROKER: Mr Thompson. You bought on margin.
+
+292
+00:18:17,072 --> 00:18:17,882
+INVESTOR: I know.
+
+293
+00:18:17,922 --> 00:18:19,312
+BROKER: Your shares fell.
+
+294
+00:18:19,362 --> 00:18:20,172
+INVESTOR: I know.
+
+295
+00:18:20,212 --> 00:18:21,952
+BROKER: Your margin is gone.
+
+296
+00:18:22,002 --> 00:18:23,202
+INVESTOR: What does that mean?
+
+297
+00:18:23,252 --> 00:18:24,992
+BROKER: It means you owe me.
+
+298
+00:18:25,542 --> 00:18:29,142
+Remember: ten percent down, ninety percent
+borrowed.
+
+299
+00:18:29,362 --> 00:18:32,862
+When prices fall, brokers demand their
+money back.
+
+300
+00:18:33,082 --> 00:18:36,712
+Investors can't pay, so the brokers sell
+their shares.
+
+301
+00:18:36,932 --> 00:18:39,172
+Which pushes prices down further.
+
+302
+00:18:39,392 --> 00:18:41,582
+Which triggers more margin calls.
+
+303
+00:18:42,242 --> 00:18:45,832
+Stage five. And it's a machine for making
+panic.
+
+304
+00:18:46,132 --> 00:18:51,114
+This channel tells the history of money,
+from the very first coin to the latest
+
+305
+00:18:51,154 --> 00:18:55,012
+crash. If you want the rest of this one,
+subscribe now.
+
+306
+00:18:55,232 --> 00:18:59,602
+Because the Dow is about to lose almost
+ninety percent of its value.
+
+307
+00:18:59,822 --> 00:19:04,752
+And it won't get back to its 1929 peak for
+a quarter of a century.
+
+308
+00:19:05,052 --> 00:19:09,152
+The crash of October 1929 is just the
+start.
+
+309
+00:19:09,372 --> 00:19:12,082
+The market falls, bounces, falls again.
+
+310
+00:19:12,302 --> 00:19:13,912
+For almost three years.
+
+311
+00:19:14,572 --> 00:19:20,512
+By July 1932, the Dow has lost about
+eighty-nine percent from its peak.
+
+312
+00:19:21,172 --> 00:19:26,766
+Think about what that means. If you put a
+thousand dollars into the market in
+
+313
+00:19:26,806 --> 00:19:32,986
+September 1929, by the summer of 1932
+you'd have about a hundred and ten dollars
+
+314
+00:19:33,026 --> 00:19:34,026
+left.
+
+315
+00:19:34,322 --> 00:19:36,857
+And it doesn't come back for twenty-five
+years.
+
+316
+00:19:37,077 --> 00:19:43,437
+The Dow doesn't return to its 1929 high
+until November 1954.
+
+317
+00:19:44,097 --> 00:19:47,407
+The crash doesn't cause the Great
+Depression on its own.
+
+318
+00:19:47,627 --> 00:19:52,717
+Bank failures, a shrinking money supply
+and trade wars all play their part.
+
+319
+00:19:52,937 --> 00:19:55,597
+But it's the moment the whole world
+remembers.
+
+320
+00:19:56,257 --> 00:19:59,327
+And afterwards, America changes the rules.
+
+321
+00:19:59,547 --> 00:20:04,147
+It creates the Securities and Exchange
+Commission to police the markets.
+
+322
+00:20:04,367 --> 00:20:06,117
+It limits margin lending.
+
+323
+00:20:06,777 --> 00:20:09,607
+Everyone swears it will never happen
+again.
+
+324
+00:20:13,407 --> 00:20:16,387
+Look at this map. Western Australia.
+
+325
+00:20:16,607 --> 00:20:18,257
+1969.
+
+326
+00:20:18,917 --> 00:20:24,327
+The world needs nickel. For steel, for jet
+engines, for the war in Vietnam.
+
+327
+00:20:24,547 --> 00:20:29,744
+And a strike by miners in Canada, the
+world's biggest supplier, sends the nickel
+
+328
+00:20:29,784 --> 00:20:30,784
+price soaring.
+
+329
+00:20:31,377 --> 00:20:32,487
+Stage one.
+
+330
+00:20:33,147 --> 00:20:39,695
+In September 1969, a small mining company
+called Poseidon announces it has found
+
+331
+00:20:39,735 --> 00:20:43,577
+nickel at a place called Windarra, in the
+outback.
+
+332
+00:20:44,237 --> 00:20:48,107
+Before the news, Poseidon shares are worth
+well under a dollar.
+
+333
+00:20:48,767 --> 00:20:52,668
+Over the next few months, they go to more
+than a hundred dollars.
+
+334
+00:20:52,888 --> 00:20:59,090
+Then two hundred. In February 1970, they
+briefly touch about two hundred and eighty
+
+335
+00:20:59,130 --> 00:21:00,348
+dollars a share.
+
+336
+00:21:01,148 --> 00:21:02,918
+DRINKER: Have you bought any nickel
+shares?
+
+337
+00:21:02,968 --> 00:21:04,128
+MATE: Which ones?
+
+338
+00:21:04,178 --> 00:21:06,388
+DRINKER: Doesn't matter. Any of them.
+
+339
+00:21:06,438 --> 00:21:08,048
+MATE: Do they have any nickel?
+
+340
+00:21:08,098 --> 00:21:09,718
+DRINKER: They've got "nickel" in the name.
+
+341
+00:21:10,268 --> 00:21:15,671
+That's close to real. Dozens of tiny
+companies with a few claims in the desert
+
+342
+00:21:15,711 --> 00:21:19,878
+see their shares explode, just for being
+near the word "nickel".
+
+343
+00:21:20,098 --> 00:21:21,268
+Stage three.
+
+344
+00:21:21,928 --> 00:21:23,778
+And then people look at the numbers.
+
+345
+00:21:23,998 --> 00:21:29,135
+The Windarra find is real, but it's
+smaller and harder to mine than the price
+
+346
+00:21:29,175 --> 00:21:31,799
+assumed. And the nickel price falls back.
+
+347
+00:21:32,459 --> 00:21:37,322
+Poseidon's shares collapse. Many of the
+other nickel companies turn out to have
+
+348
+00:21:37,362 --> 00:21:42,799
+nothing at all. By the mid-1970s, Poseidon
+itself is in trouble.
+
+349
+00:21:43,459 --> 00:21:47,905
+Australians still use the phrase "you've
+backed a Poseidon" for a share that goes
+
+350
+00:21:47,945 --> 00:21:53,847
+through the roof. And the government holds
+an inquiry that changes how Australia's
+
+351
+00:21:53,887 --> 00:21:55,869
+stock markets are regulated.
+
+352
+00:21:56,529 --> 00:21:59,729
+Same five stages. A different continent.
+
+353
+00:21:59,949 --> 00:22:02,649
+And this time, it was a metal, not a
+flower.
+
+354
+00:22:06,449 --> 00:22:10,629
+Look at this map. Tokyo. The 1980s.
+
+355
+00:22:11,289 --> 00:22:16,029
+After the war, Japan has rebuilt itself
+into an economic miracle.
+
+356
+00:22:16,249 --> 00:22:20,389
+Japanese cars, Japanese electronics,
+Japanese banks.
+
+357
+00:22:20,609 --> 00:22:25,761
+By the late eighties, it looks to many
+people like Japan is about to overtake
+
+358
+00:22:25,801 --> 00:22:26,801
+America.
+
+359
+00:22:27,079 --> 00:22:32,459
+Stage one: something new. A whole economy
+that seems to have found a better way.
+
+360
+00:22:33,119 --> 00:22:36,419
+And money is cheap. Interest rates are
+low.
+
+361
+00:22:36,639 --> 00:22:39,349
+Banks lend almost anything against land.
+
+362
+00:22:39,569 --> 00:22:42,869
+And land prices rise, so the banks lend
+more.
+
+363
+00:22:43,529 --> 00:22:46,059
+Stage two. Stage three.
+
+364
+00:22:46,719 --> 00:22:51,782
+By the end of the 1980s, a popular
+calculation went around that the land
+
+365
+00:22:51,822 --> 00:22:56,750
+under the Imperial Palace in Tokyo, about
+one and a half square kilometres of
+
+366
+00:22:56,790 --> 00:23:02,200
+gardens and moats in the middle of the
+city, was worth more than all the land in
+
+367
+00:23:02,240 --> 00:23:03,749
+the state of California.
+
+368
+00:23:04,409 --> 00:23:09,605
+Golf club memberships trade like shares,
+for hundreds of thousands of dollars.
+
+369
+00:23:09,825 --> 00:23:13,795
+Japanese companies buy the Rockefeller
+Center in New York.
+
+370
+00:23:14,015 --> 00:23:16,125
+And the stock market keeps climbing.
+
+371
+00:23:16,785 --> 00:23:23,100
+On the twenty-ninth of December 1989, the
+last trading day of the decade, Japan's
+
+372
+00:23:23,140 --> 00:23:27,005
+Nikkei index closes at almost thirty-nine
+thousand.
+
+373
+00:23:27,665 --> 00:23:31,135
+This time is different. That's what
+everyone says.
+
+374
+00:23:31,355 --> 00:23:33,355
+Japan's economy is different.
+
+375
+00:23:34,015 --> 00:23:37,155
+Then the Bank of Japan raises interest
+rates.
+
+376
+00:23:37,815 --> 00:23:41,735
+And here's the scary part. There's no
+single Black Tuesday.
+
+377
+00:23:41,955 --> 00:23:45,125
+The Nikkei just falls. And keeps falling.
+
+378
+00:23:45,345 --> 00:23:49,055
+By 2003, it's lost about eighty percent.
+
+379
+00:23:49,275 --> 00:23:54,278
+Land prices fall for years. The banks are
+stuck with loans that will never be
+
+380
+00:23:54,318 --> 00:23:58,758
+repaid. Japanese call the years that
+follow "the lost decades".
+
+381
+00:23:59,418 --> 00:24:04,008
+How long did it take the Nikkei to get
+back to its 1989 peak?
+
+382
+00:24:04,668 --> 00:24:08,278
+Thirty-four years. February 2024.
+
+383
+00:24:08,938 --> 00:24:14,879
+There are people who bought at the top in
+1989 and didn't get their money back until
+
+384
+00:24:14,919 --> 00:24:16,278
+they had grandchildren.
+
+385
+00:24:20,078 --> 00:24:24,891
+The 1990s. And something genuinely
+world-changing arrives.
+
+386
+00:24:25,111 --> 00:24:26,161
+The internet.
+
+387
+00:24:26,821 --> 00:24:30,791
+Stage one. And this time, it really is a
+revolution.
+
+388
+00:24:31,011 --> 00:24:34,471
+Email. The web. Online shopping.
+
+389
+00:24:34,691 --> 00:24:38,037
+Everything about how we live is about to
+change.
+
+390
+00:24:38,697 --> 00:24:45,326
+In August 1995, a small company called
+Netscape, which makes a web browser, sells
+
+391
+00:24:45,366 --> 00:24:47,907
+shares to the public for the first time.
+
+392
+00:24:48,127 --> 00:24:51,787
+On its first day of trading, the price
+more than doubles.
+
+393
+00:24:52,007 --> 00:24:54,227
+Netscape has barely made a profit.
+
+394
+00:24:54,447 --> 00:24:55,647
+It doesn't matter.
+
+395
+00:24:56,307 --> 00:24:57,447
+Stage two.
+
+396
+00:24:58,107 --> 00:25:05,110
+In December 1996, the chairman of the
+Federal Reserve, Alan Greenspan, asks in a
+
+397
+00:25:05,150 --> 00:25:09,911
+speech how anyone would know when
+"irrational exuberance" has pushed prices
+
+398
+00:25:09,951 --> 00:25:12,937
+too high. Markets wobble for a day.
+
+399
+00:25:13,157 --> 00:25:16,127
+And then they keep climbing for more than
+three years.
+
+400
+00:25:16,787 --> 00:25:20,787
+Stage three. And the new phrase is "the
+new economy".
+
+401
+00:25:21,007 --> 00:25:23,957
+Old rules about profits don't apply
+anymore.
+
+402
+00:25:24,177 --> 00:25:27,137
+What matters is "eyeballs". Users.
+
+403
+00:25:27,357 --> 00:25:28,357
+Growth.
+
+404
+00:25:28,887 --> 00:25:30,387
+This time is different.
+
+405
+00:25:31,187 --> 00:25:32,787
+FOUNDER: We're going to sell pet food.
+
+406
+00:25:33,007 --> 00:25:33,897
+Online.
+
+407
+00:25:33,937 --> 00:25:35,497
+INVESTOR: Do you make a profit?
+
+408
+00:25:35,547 --> 00:25:36,337
+FOUNDER: No.
+
+409
+00:25:36,377 --> 00:25:38,087
+INVESTOR: Will you make a profit?
+
+410
+00:25:38,137 --> 00:25:39,107
+FOUNDER: Not soon.
+
+411
+00:25:39,147 --> 00:25:40,457
+INVESTOR: What's the plan?
+
+412
+00:25:40,507 --> 00:25:43,437
+FOUNDER: A Super Bowl advert. With a sock
+puppet.
+
+413
+00:25:43,487 --> 00:25:45,027
+INVESTOR: …Where do I sign?
+
+414
+00:25:45,577 --> 00:25:52,143
+That's real. Pets.com ran a Super Bowl
+advert in January 2000, starring its
+
+415
+00:25:52,183 --> 00:25:55,767
+sock-puppet mascot. It went public in
+February.
+
+416
+00:25:55,987 --> 00:25:59,397
+And by November of the same year, it was
+shutting down.
+
+417
+00:26:00,057 --> 00:26:05,737
+The Nasdaq, the index packed with tech
+stocks, peaks on the tenth of March 2000.
+
+418
+00:26:05,957 --> 00:26:10,707
+By October 2002, it's fallen about
+seventy-eight percent.
+
+419
+00:26:11,367 --> 00:26:14,177
+Thousands of dot-com companies disappear.
+
+420
+00:26:14,397 --> 00:26:17,310
+Trillions of dollars of paper wealth
+vanish.
+
+421
+00:26:17,970 --> 00:26:19,730
+But remember the railway king.
+
+422
+00:26:20,390 --> 00:26:23,310
+The dot-com bubble left something behind
+too.
+
+423
+00:26:23,530 --> 00:26:28,796
+Telecom companies had buried enormous
+amounts of fibre-optic cable under the
+
+424
+00:26:28,836 --> 00:26:33,716
+ground and the oceans. After the crash,
+most of it sat unused.
+
+425
+00:26:33,936 --> 00:26:40,453
+Dark. And over the next twenty years, that
+cheap, unused cable is part of what made
+
+426
+00:26:40,493 --> 00:26:44,756
+video streaming, social media and cloud
+computing possible.
+
+427
+00:26:44,976 --> 00:26:48,236
+Including the very website you're watching
+this on.
+
+428
+00:26:48,896 --> 00:26:51,494
+And some of the survivors became giants.
+
+429
+00:26:51,714 --> 00:26:55,394
+Amazon's shares fell more than ninety
+percent from their peak.
+
+430
+00:26:55,614 --> 00:27:00,164
+The company survived, and became one of
+the most valuable on Earth.
+
+431
+00:27:00,824 --> 00:27:03,044
+So was the dot-com boom a bubble?
+
+432
+00:27:03,264 --> 00:27:06,194
+Absolutely. Was the internet real?
+
+433
+00:27:06,414 --> 00:27:10,104
+Absolutely. Both things were true at the
+same time.
+
+434
+00:27:10,764 --> 00:27:14,314
+Hold on to that. It's the key to the last
+chapter.
+
+435
+00:27:18,114 --> 00:27:22,644
+We'll go fast through the next two,
+because each deserves a whole video of its
+
+436
+00:27:22,684 --> 00:27:24,634
+own. Watch the meter.
+
+437
+00:27:25,294 --> 00:27:31,738
+2008. Stage one: new financial products
+that bundle up home loans.
+
+438
+00:27:31,958 --> 00:27:37,278
+Stage two: banks lend to almost anyone,
+because house prices only go up.
+
+439
+00:27:37,498 --> 00:27:41,648
+Stage three: "house prices have never
+fallen nationwide".
+
+440
+00:27:41,868 --> 00:27:45,428
+Stage four: some investors quietly bet
+against it.
+
+441
+00:27:45,648 --> 00:27:50,773
+Stage five: Lehman Brothers collapses, and
+the world's banking system nearly goes
+
+442
+00:27:50,813 --> 00:27:51,813
+with it.
+
+443
+00:27:52,368 --> 00:27:58,467
+2021. Stage one: cheap money in the
+pandemic, and apps that let anyone trade
+
+444
+00:27:58,507 --> 00:28:02,168
+from their phone. Stage two, three: meme
+stocks.
+
+445
+00:28:02,388 --> 00:28:05,898
+Digital art selling for tens of millions
+of dollars.
+
+446
+00:28:06,118 --> 00:28:08,578
+A cryptocurrency named after a dog.
+
+447
+00:28:08,798 --> 00:28:14,957
+Stage five: 2022. We tell that one in full
+in our video on the entire history of
+
+448
+00:28:14,997 --> 00:28:15,997
+Bitcoin.
+
+449
+00:28:16,218 --> 00:28:17,628
+Notice anything?
+
+450
+00:28:18,288 --> 00:28:21,428
+Different decades. Different technology.
+
+451
+00:28:21,648 --> 00:28:23,198
+Same five stages.
+
+452
+00:28:23,858 --> 00:28:25,478
+Which brings us to now.
+
+453
+00:28:29,278 --> 00:28:36,538
+November 2022. A company called OpenAI
+releases a chatbot called ChatGPT.
+
+454
+00:28:36,758 --> 00:28:41,708
+Within about two months, it has more users
+than almost any app in history.
+
+455
+00:28:42,368 --> 00:28:45,438
+Stage one. Something genuinely new.
+
+456
+00:28:46,098 --> 00:28:47,778
+And then the money arrives.
+
+457
+00:28:48,438 --> 00:28:53,578
+To build and run AI, you need enormous
+numbers of specialised chips.
+
+458
+00:28:53,798 --> 00:28:57,128
+And the company that makes most of them is
+Nvidia.
+
+459
+00:28:57,348 --> 00:29:03,359
+In a few years, Nvidia goes from a company
+most people associated with video games to
+
+460
+00:29:03,399 --> 00:29:06,678
+one of the most valuable companies on
+Earth.
+
+461
+00:29:06,898 --> 00:29:13,238
+In October 2025, it becomes the first
+company ever worth five trillion dollars.
+
+462
+00:29:13,898 --> 00:29:18,773
+Stage two. The world's biggest tech
+companies spend hundreds of billions of
+
+463
+00:29:18,813 --> 00:29:24,734
+dollars a year on data centres, giant
+warehouses packed with chips, drawing as
+
+464
+00:29:24,774 --> 00:29:27,143
+much electricity as whole cities.
+
+465
+00:29:27,803 --> 00:29:30,503
+And a new kind of company appears to build
+them.
+
+466
+00:29:30,723 --> 00:29:33,153
+Some people call them "neoclouds".
+
+467
+00:29:33,373 --> 00:29:37,913
+Many of them borrow heavily to buy the
+chips and build the buildings.
+
+468
+00:29:38,133 --> 00:29:43,071
+And some of that borrowing is backed, in
+one way or another, by the chip makers
+
+469
+00:29:43,111 --> 00:29:44,111
+themselves.
+
+470
+00:29:44,433 --> 00:29:47,473
+Remember John Law? Hold on to that.
+
+471
+00:29:48,133 --> 00:29:52,273
+In 2026, the Fed starts raising interest
+rates.
+
+472
+00:29:52,493 --> 00:29:54,503
+Borrowing gets more expensive.
+
+473
+00:29:55,163 --> 00:30:00,708
+And on the ninth of December 2026, a
+company called Nscale pauses construction
+
+474
+00:30:00,748 --> 00:30:06,293
+of a giant campus in West Virginia while
+it sorts out its financing.
+
+475
+00:30:06,513 --> 00:30:10,893
+Reports say it was still waiting on a
+credit guarantee from Nvidia.
+
+476
+00:30:11,113 --> 00:30:15,503
+The next day, the S&P 500 falls about
+three percent.
+
+477
+00:30:15,723 --> 00:30:21,113
+By then, Nvidia's shares are reported to
+be down by almost half from their peak.
+
+478
+00:30:21,773 --> 00:30:24,173
+So. Is AI a bubble?
+
+479
+00:30:24,833 --> 00:30:28,623
+Let's hold up the meter. And let's be fair
+to both sides.
+
+480
+00:30:29,283 --> 00:30:31,523
+Here's what looks like the old bubbles.
+
+481
+00:30:31,743 --> 00:30:34,653
+Prices that rose much faster than profits.
+
+482
+00:30:34,873 --> 00:30:36,973
+Huge amounts of borrowed money.
+
+483
+00:30:37,193 --> 00:30:42,800
+Companies lending to their own customers
+so the customers can buy their products, a
+
+484
+00:30:42,840 --> 00:30:47,167
+little like John Law's bank printing the
+notes to buy his own shares.
+
+485
+00:30:47,387 --> 00:30:50,297
+And plenty of people saying this time is
+different.
+
+486
+00:30:50,957 --> 00:30:54,067
+And here's what looks like the railways
+and the internet.
+
+487
+00:30:54,287 --> 00:30:59,667
+The technology is real. Hundreds of
+millions of people use it every week.
+
+488
+00:30:59,887 --> 00:31:05,071
+The chips, the buildings and the power
+lines are physical things, and they don't
+
+489
+00:31:05,111 --> 00:31:06,987
+disappear if share prices fall.
+
+490
+00:31:07,207 --> 00:31:12,691
+Even if many of today's AI companies fail,
+what they built could carry the next
+
+491
+00:31:12,731 --> 00:31:16,177
+twenty years, the way dark fibre carried
+the internet.
+
+492
+00:31:16,837 --> 00:31:18,087
+So which is it?
+
+493
+00:31:18,747 --> 00:31:23,647
+Honestly? Nobody knows yet. Not the
+analysts on TV.
+
+494
+00:31:23,867 --> 00:31:28,307
+Not us. And anyone who tells you they know
+for sure is guessing.
+
+495
+00:31:28,967 --> 00:31:31,287
+What history does tell us is this.
+
+496
+00:31:31,507 --> 00:31:35,747
+A technology can be real and the prices
+can still be a bubble.
+
+497
+00:31:35,967 --> 00:31:38,207
+Both can be true at the same time.
+
+498
+00:31:38,427 --> 00:31:41,827
+They were with the railways. They were
+with the internet.
+
+499
+00:31:42,487 --> 00:31:46,177
+You've got the meter now. You decide where
+the needle is.
+
+500
+00:31:46,837 --> 00:31:50,637
+Go back to Haarlem. February 1637.
+
+501
+00:31:50,857 --> 00:31:56,122
+The room above the tavern. The auctioneer
+holding up a bulb that, a week ago, could
+
+502
+00:31:56,162 --> 00:31:57,367
+have bought a house.
+
+503
+00:31:58,027 --> 00:32:03,192
+Every bubble we've seen, tulips,
+Mississippi, South Sea, railways, Florida,
+
+504
+00:32:03,232 --> 00:32:08,597
+1929, Poseidon, Tokyo, the dot-coms, ends
+in that same room.
+
+505
+00:32:08,817 --> 00:32:12,637
+Not always with a bang. Sometimes just
+with silence.
+
+506
+00:32:12,857 --> 00:32:17,257
+A room full of people where, for the first
+time, nobody wants to buy.
+
+507
+00:32:17,917 --> 00:32:20,737
+And every one of them started with
+something real.
+
+508
+00:32:20,957 --> 00:32:24,017
+A beautiful flower. A new kind of money.
+
+509
+00:32:24,237 --> 00:32:27,747
+A railway. A radio. The internet.
+
+510
+00:32:28,407 --> 00:32:30,847
+It's not the new thing that makes a
+bubble.
+
+511
+00:32:31,067 --> 00:32:33,087
+It's what we tell ourselves about it.
+
+512
+00:32:33,747 --> 00:32:35,247
+This time is different.
+
+513
+00:32:35,907 --> 00:32:38,487
+Maybe. It's been said before.
+
+514
+00:32:38,787 --> 00:32:42,577
+When bubbles burst, people always run to
+the same place.
+
+515
+00:32:42,797 --> 00:32:46,947
+For five thousand years, it's been the
+same soft yellow metal.
+
+516
+00:32:47,167 --> 00:32:52,902
+Click here for the ENTIRE history of gold,
+and why kings, empires and central banks
+
+517
+00:32:52,942 --> 00:32:55,437
+have done almost anything to get it.
+
+518
+00:32:56,097 --> 00:32:59,967
+And in the comments: AI. Bubble, or
+revolution?
+
+519
+00:33:00,187 --> 00:33:01,187
+One word.
+

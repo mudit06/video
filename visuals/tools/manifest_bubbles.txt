@@ -1,0 +1,86 @@
+# ---- cold open / Haarlem
+haarlem|Ruisdael View of Haarlem with Bleaching Grounds|p|Category:Paintings by Jacob van Ruisdael
+tavern|Adriaen van Ostade interior of an inn|p|Category:Paintings by Adriaen van Ostade
+tavern2|Jan Steen tavern interior|p|Category:Paintings by Jan Steen
+tulip_semper|Semper Augustus tulip|o|Category:Semper Augustus tulip;Category:Tulips in art of the Netherlands
+tulip_marrel|Jacob Marrel tulip book|o|Category:Jacob Marrel;Category:Tulips in art of the Netherlands
+tulip_leyster|Judith Leyster tulip|o|Category:Judith Leyster;Category:Tulips in art of the Netherlands
+tulip_cos|Tulip book P. Cos 1637|o|Category:Tulip mania;Category:Tulips in art of the Netherlands
+# ---- chapter 1 tulips
+brueghel_satire|Jan Brueghel the Younger Satire on Tulip Mania|p|Category:Tulip mania
+floras_wagon|Hendrik Pot Floras Wagon of Fools|p|Category:Tulip mania;Category:Hendrik Gerritsz. Pot
+exchange_ams|Emanuel de Witte Courtyard of the Exchange Amsterdam|p|Category:Beurs van Hendrick de Keyser
+syndics|File:Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project.jpg|p|Category:Paintings by Rembrandt
+dutch_ships|Hendrick Cornelisz Vroom Dutch ships|p|Category:Hendrick Cornelisz. Vroom
+iznik_tulip|Iznik tile tulip|o|Category:Iznik pottery in the Metropolitan Museum of Art;Category:Iznik ceramics
+aphid|aphid illustration|o|Category:Aphididae;Category:Aphids in art
+weaver|Weaver workshop Cornelis Decker|p|Category:Weavers in art;Category:Cornelis Gerritsz. Decker
+baker|Jan Steen The Baker Arent Oostwaard|p|Category:Paintings by Jan Steen
+merry_drinker|Frans Hals The Merry Drinker|f|Category:The Merry Drinker;Category:Paintings by Frans Hals
+hals_man|Frans Hals portrait of a man laughing|f|Category:Portrait paintings by Frans Hals;Category:Paintings by Frans Hals
+mackay|Extraordinary Popular Delusions and the Madness of Crowds 1841|d|Category:Extraordinary Popular Delusions and the Madness of Crowds
+pamphlet|tulip mania pamphlet 1637|d|Category:Tulip mania
+# ---- chapter 2 John Law
+john_law|John Law Casimir Balthazar|f|Category:John Law
+louis14|Louis XIV Hyacinthe Rigaud|p|Category:Louis XIV by Rigaud
+regent|Philippe II Duke of Orléans Jean-Baptiste Santerre|f|Category:Philippe II, Duke of Orléans
+versailles|Palace of Versailles Pierre Patel 1668|p|Category:Palace of Versailles in art;Category:Pierre Patel
+louisiana|Carte de la Louisiane Delisle 1718|d|Category:Maps of Louisiana (New France);Category:Guillaume Delisle
+banknote_1720|Banque Royale billet 1720|o|Category:Banque Royale;Category:Banknotes of France
+quincampoix|Rue Quincampoix 1720|d|Category:Het groote tafereel der dwaasheid (1720);Category:John Law's Company
+tafereel|Het groote tafereel der dwaasheid|d|Category:Het groote tafereel der dwaasheid (1720)
+venice_law|Canaletto Venice San Marco|p|Category:Paintings by Canaletto
+# ---- chapter 3 South Sea
+south_sea_house|South Sea House engraving|d|Category:South Sea House
+exchange_alley|Exchange Alley 1720 bubble|d|Category:South Sea Bubble
+hogarth_south_sea|Hogarth The South Sea Scheme|d|Category:South Sea Bubble;Category:Prints by William Hogarth
+bubble_cards|South Sea bubble playing cards 1720|o|Category:South Sea Bubble
+promoter|Godfrey Kneller portrait of a gentleman|f|Category:Paintings by Godfrey Kneller
+investor_1720|Portrait of a merchant 1720 painting|f|Category:Paintings by Godfrey Kneller in the Government Art Collection;Category:Paintings by Godfrey Kneller
+london_1720|London Thames 18th century painting Canaletto|p|Category:Paintings by Canaletto in the National Gallery, London;Category:Paintings by Canaletto
+# ---- chapter 4 railways
+rocket|Stephenson Rocket locomotive|o|Category:Stephenson's Rocket
+lmr|Liverpool and Manchester Railway Ackermann print|p|Category:Liverpool and Manchester Railway
+juggernaut|Railway Juggernaut of 1845 Punch|d|Category:Punch (magazine)
+hudson|George Hudson Railway King portrait|f|Category:George Hudson
+shareholder|Victorian man portrait painting 1840s|f|Category:Portrait paintings by Frans Hals;Category:Paintings by Frans Hals
+darwin|Charles Darwin George Richmond 1840|p|Category:Portraits of Charles Darwin
+bronte|Bronte sisters Branwell Bronte portrait|p|Category:Brontë family
+rail_map|railway map England 1850s|d|Category:Railway maps of the United Kingdom;Category:Railway maps of England
+viaduct|railway viaduct 1840s lithograph|p|Category:John Cooke Bourne
+# ---- chapter 5 1929
+model_t|Ford Model T 1920s|h|Category:Ford Model T
+radio_family|family listening radio 1920s|h|Category:Radio receivers in art;Category:Radio in the United States
+florida_boom|Florida land boom 1925|h|Category:Miami in the 1920s;Category:Florida in the 1920s
+miami_hurricane|1926 Miami hurricane damage|h|Category:1926 Miami hurricane;Category:Miami in the 1920s
+rca_ad|Radiola RCA advertisement 1920s|d|Category:Radiola;Category:RCA
+ticker|stock ticker machine|o|Category:Stock tickers
+shoeshine|shoeshine boy 1920s|h|Category:Shoeshiners
+jkennedy|Joseph P. Kennedy Sr. 1920s|h|Category:Joseph P. Kennedy Sr.
+fisher|Irving Fisher|h|Category:Irving Fisher
+wall_street_1929|Wall Street crowd 1929 crash|h|Category:Wall Street Crash of 1929
+nyse_1929|New York Stock Exchange 1929|h|Category:Wall Street Crash of 1929;Category:New York Stock Exchange
+broker_face|businessman portrait 1920s Bain collection|f|Category:Portrait paintings by Rembrandt;Category:Paintings by Rembrandt
+investor_face|man portrait 1920s photograph|f|Category:Portrait paintings by Frans Hals;Category:Paintings by Frans Hals
+breadline|breadline Great Depression 1930s|h|Category:Bread lines in the United States
+sec_signing|Roosevelt signing Securities Exchange Act 1934|h|Category:Great Depression in the United States
+# ---- chapter 6 nickel
+nickel_ore|pentlandite nickel ore|o|Category:Pentlandite
+goldfields|Kalgoorlie 1900 goldfields|h|Category:Kalgoorlie, Western Australia;Category:Goldfields-Esperance
+outback|Western Australia outback red dirt|h|Category:Landscapes of Western Australia
+aussie1|Australian bushman portrait 1900|f|Category:Paintings by Adriaen van Ostade
+aussie2|Australian man portrait photograph early 1900s|f|Category:Paintings by Adriaen Brouwer
+# ---- chapter 7 Japan
+palace|Tokyo Imperial Palace Nijubashi|h|Category:Nijūbashi
+tokyo|Tokyo skyline night|h|Category:Night in Tokyo
+rockefeller|Rockefeller Center Manhattan|h|Category:Rockefeller Center
+boj|Bank of Japan head office building|h|Category:Bank of Japan Head Office
+# ---- chapter 8 dot-com
+fibre|fiber optic cable bundle|h|Category:Optical fibers
+founder_face|portrait of a young man 1900s photograph|f|Category:Portrait paintings by Frans Hals;Category:Paintings by Frans Hals
+vc_face|portrait of a banker 1900s photograph|f|Category:Portrait paintings by Rembrandt;Category:Paintings by Rembrandt
+crt_computer|1990s personal computer CRT|o|Category:CRT monitors
+# ---- chapter 10 AI
+datacenter|data center server racks|h|Category:Data centers
+gpu|graphics processing unit chip|o|Category:Graphics processing units
+power_lines|electricity transmission towers|h|Category:Electricity pylons

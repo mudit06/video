@@ -1,0 +1,81 @@
+# ---- cold open
+circuit|File:Amiga 4000T motherboard, revision 4, front side.jpg|h|Category:Printed circuit boards
+gold_nugget|gold nugget|o|Category:Gold nuggets
+gold_bars|gold bars stacked bullion|h|Category:Gold ingots
+# ---- prologue egypt
+ra_painting|Ra-Horakhty tomb of Nefertari|p|Category:Ra-Horakhty;Category:Tomb of Nefertari
+tut_coffin|File:Detail of Tutankhamun's middle coffin.jpg|h|Category:Coffins of Tutankhamun;Category:Tutankhamun's tomb (KV62)
+carter|File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg|h|Category:Howard Carter;Category:Photographs by Harry Burton
+# ---- lydia
+sardis|Sardis temple of Artemis|h|Category:Sardis
+pactolus|Pactolus stream river Sardis|h|Category:Sardis
+croesus_pyre|Croesus pyre amphora Louvre G197|p|Category:Croesus;Category:Myson
+daric|Daric gold coin Achaemenid|o
+persepolis|Persepolis Apadana staircase relief|h|Category:Apadana (Persepolis)
+# ---- rome
+augustus|Augustus of Prima Porta|p|Category:Augustus of Prima Porta
+aureus|Aureus of Augustus|o|Category:Aurei of Augustus;Category:Aurei
+emperor_bust|Bust of Gallienus|f|Category:Busts of Gallienus;Category:Gallienus
+fayum1|File:Egitto romano, ritratto funerario di uomo, 160 dc ca. 01.jpg|f|Category:Fayum mummy portraits
+fayum2|File:Egitto romano, ritratto funerario di uomo con barba, 175 dc ca.jpg|f|Category:Fayum mummy portraits
+roman_hoard|Roman coin hoard|h|Category:Coin hoards
+colossus|Colossus of Constantine head Capitoline|h|Category:Colossus of Constantine
+justinian|Justinian mosaic San Vitale|p|Category:Justinian I
+constantinople|Constantinople view painting|p|Category:Paintings of Constantinople;Category:Constantinople in art
+florin|Fiorino d'oro florin gold coin Florence|o|Category:Fiorino
+ducat|Venetian ducat gold coin doge|o|Category:Ducat
+venice|Canaletto Grand Canal Rialto|p|Category:Rialto Bridge;Category:Canaletto
+# ---- mali
+timbuktu|Djinguereber Mosque Timbuktu|h|Category:Djinguereber Mosque
+caravan|camel caravan Sahara|h|Category:Camel caravans in art
+cairo|David Roberts Cairo lithograph|p|Category:Paintings of Cairo by David Roberts;Category:Paintings of Cairo
+catalan_full|Catalan Atlas sheet 6|d|Category:Catalan Atlas
+# ---- inca / spain
+pizarro|Francisco Pizarro portrait Coutan|f|Category:Francisco Pizarro
+pizarro_face|File:Portrait of Francisco Pizarro.jpg|f|Category:Francisco Pizarro
+capture|Captura de Atahualpa Lepiani|p|Category:Juan Lepiani;Category:Atahualpa
+inca_gold|Inca gold figurine|o|Category:Museo Larco
+tumi|Tumi gold Sican|o|Category:Tumi
+potosi|Cerro Rico Potosi mountain|d|Category:Cerro Rico in art;Category:Cerro Rico
+galleon|Spanish galleon painting|p|Category:Galleons in art;Category:Spanish galleons
+philip2|Philip II of Spain portrait Sofonisba Anguissola|p|Category:Portraits of Philip II of Spain
+seville|View of Seville Alonso Sánchez Coello|p|Category:Seville in the 16th century;Category:Alonso Sánchez Coello
+# ---- newton
+mint_tower|Tower of London 18th century engraving|d|Category:Tower of London in art;Category:Royal Mint
+hogarth_midnight|A Midnight Modern Conversation Hogarth|p|Category:A Midnight Modern Conversation
+innkeeper|Portrait of an innkeeper painting|f|Category:Innkeepers in art
+guinea|Guinea coin George I|o|Category:Guinea (British coin)
+clipped|clipped hammered silver coin|o|Category:Clipped coins
+bank_england|Bank of England 18th century engraving Threadneedle|d|Category:Bank of England in art;Category:Bank of England
+# ---- gold fever
+sutters_mill|File:Sutters Mill.jpg|h
+sf_harbor|San Francisco harbor 1850 daguerreotype|h|Category:San Francisco in the 1850s;Category:San Francisco Bay in the 1850s
+miners_photo|File:Panning for gold during the Californian Gold Rush of 1849.jpg|h|Category:California Gold Rush
+levi|Levi Strauss portrait|h|Category:Levi Strauss
+ballarat|Eugene von Guerard Ballarat|p|Category:Eugene von Guerard
+eureka|File:Eureka stockade battle.jpg|p
+chilkoot|Chilkoot Pass 1898 Hegg|h|Category:Chilkoot Pass
+johannesburg|Johannesburg 1890|h|Category:Johannesburg in the 1890s;Category:History of Johannesburg
+wits_mine|Witwatersrand gold mine 1890s|h|Category:Witwatersrand Gold Rush;Category:Witwatersrand
+# ---- 1933
+breadline|breadline 1932 New York|h|Category:Bread lines in the United States
+bank_run|bank run crowd depression 1933|h|Category:Bank runs in the United States;Category:Bank runs
+fdr|Franklin D. Roosevelt portrait 1933|f|Category:Official portraits of Franklin Delano Roosevelt
+morgenthau|Henry Morgenthau Jr|f|Category:Henry Morgenthau, Jr. in 1934;Category:Henry Morgenthau, Jr. in 1935
+gold_cert|gold certificate 1922 ten dollars|o|Category:Gold Reserve Act
+fdr_signing|Roosevelt signing Gold Reserve Act|h|Category:Gold Reserve Act
+# ---- bretton woods / nixon
+mt_washington|Mount Washington Hotel Bretton Woods|h|Category:Mount Washington Hotel
+bretton_conf|Bretton Woods conference delegates 1944|h|Category:Bretton Woods Conference;Category:Bretton Woods Conference delegates
+fort_knox|United States Bullion Depository Fort Knox|h|Category:United States Bullion Depository
+degaulle|Charles de Gaulle 1963|h|Category:Charles de Gaulle in 1963;Category:Charles de Gaulle
+nixon|Nixon address nation August 1971|h|Category:Richard Nixon in 1971
+nixon_portrait|Richard Nixon official portrait|f|Category:Official portraits of Richard Nixon
+camp_david|Camp David Aspen lodge|h|Category:Camp David
+# ---- 1970s-2000s
+gas_line|gas line station queue 1973|h|Category:1973 oil crisis
+volcker|Paul Volcker|h|Category:Paul Volcker
+banker_portrait|Portrait of a banker 19th century painting|f|Category:Portrait paintings by Frans Hals;Category:Paintings by Frans Hals
+gentleman_portrait|Portrait of a gentleman Victorian painting|f|Category:Portrait paintings by Rembrandt;Category:Paintings by Rembrandt
+ny_fed_vault|gold bars ingots stack|h|Category:Gold ingots
+bundesbank|Deutsche Bundesbank Frankfurt|h|Category:Deutsche Bundesbank

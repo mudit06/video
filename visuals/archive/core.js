@@ -1,0 +1,1 @@
+../../gold-video/engine/core.js

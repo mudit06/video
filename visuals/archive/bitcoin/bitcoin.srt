@@ -1,0 +1,2323 @@
+1
+00:00:00,600 --> 00:00:04,012
+Living people (Hanyecz, Ulbricht,
+Bankman-Fried and others) appear only
+
+2
+00:00:04,052 --> 00:00:10,331
+through public records, court outcomes and
+their own published words.
+
+3
+00:00:10,551 --> 00:00:13,701
+No sketch puts words in a real person's
+mouth.
+
+4
+00:00:13,921 --> 00:00:17,201
+Satoshi Nakamoto is presented as unknown.
+
+5
+00:00:17,861 --> 00:00:22,361
+Fourteen months ago, bitcoin hit the
+highest price in its history.
+
+6
+00:00:22,581 --> 00:00:25,441
+Since then, it has lost more than sixty
+percent.
+
+7
+00:00:25,661 --> 00:00:27,811
+And this isn't even its worst crash.
+
+8
+00:00:28,031 --> 00:00:29,371
+Not even close.
+
+9
+00:00:30,031 --> 00:00:34,341
+There's a decent chance some of your
+retirement money is caught up in it.
+
+10
+00:00:34,561 --> 00:00:40,927
+Since January 2024, Wall Street has sold
+bitcoin funds you can buy like any other
+
+11
+00:00:40,967 --> 00:00:44,061
+share, and some pension funds have bought
+them.
+
+12
+00:00:44,721 --> 00:00:48,721
+Now. Go back to the twenty-second of May,
+2010.
+
+13
+00:00:49,381 --> 00:00:55,115
+Jacksonville, Florida. A programmer opens
+his front door to a delivery driver
+
+14
+00:00:55,155 --> 00:01:00,724
+holding two large pizzas. And he's paying
+for them, in a roundabout way, with
+
+15
+00:01:00,764 --> 00:01:03,559
+something almost nobody on Earth has heard
+of.
+
+16
+00:01:04,219 --> 00:01:08,683
+Ten thousand bitcoin. Worth, that evening,
+about forty dollars.
+
+17
+00:01:09,343 --> 00:01:14,114
+Fifteen years later, those same ten
+thousand coins were worth more than a
+
+18
+00:01:14,154 --> 00:01:15,160
+billion dollars.
+
+19
+00:01:15,820 --> 00:01:19,960
+And this month, they lost almost half
+their value in a single year.
+
+20
+00:01:20,620 --> 00:01:23,430
+So what is this thing? A currency?
+
+21
+00:01:23,650 --> 00:01:27,520
+A bubble? A revolution? Who invented it?
+
+22
+00:01:27,740 --> 00:01:30,910
+And why did they vanish without spending a
+single coin?
+
+23
+00:01:31,570 --> 00:01:36,740
+Remember the pizza. Because every chapter
+of this story comes with a price tag.
+
+24
+00:01:37,400 --> 00:01:41,933
+And to understand it, we start in the
+worst year the banks had had in eighty
+
+25
+00:01:41,973 --> 00:01:42,973
+years.
+
+26
+00:01:50,795 --> 00:01:57,245
+September 2008. Lehman Brothers, one of
+the biggest banks in America, collapses.
+
+27
+00:01:57,465 --> 00:02:02,469
+Within weeks, governments on both sides of
+the Atlantic are pouring hundreds of
+
+28
+00:02:02,509 --> 00:02:06,655
+billions into their banks to stop the
+whole system falling over.
+
+29
+00:02:07,315 --> 00:02:10,695
+Ordinary people lose their jobs and their
+homes.
+
+30
+00:02:10,915 --> 00:02:13,335
+The banks that caused the mess get
+rescued.
+
+31
+00:02:13,555 --> 00:02:16,805
+And a lot of people start asking a
+dangerous question.
+
+32
+00:02:17,465 --> 00:02:20,305
+Why do we trust these people with our
+money at all?
+
+33
+00:02:20,965 --> 00:02:27,372
+On the thirty-first of October 2008, a
+short paper appears on an obscure email
+
+34
+00:02:27,412 --> 00:02:30,380
+list for cryptographers. Nine pages.
+
+35
+00:02:30,600 --> 00:02:34,800
+The title: "Bitcoin: A Peer-to-Peer
+Electronic Cash System."
+
+36
+00:02:35,460 --> 00:02:38,470
+The author calls themselves Satoshi
+Nakamoto.
+
+37
+00:02:38,690 --> 00:02:41,100
+Nobody on the list has heard of them.
+
+38
+00:02:41,320 --> 00:02:44,740
+Nobody knows if it's a man, a woman, or a
+group.
+
+39
+00:02:44,960 --> 00:02:48,070
+And to this day, nobody has proved who it
+was.
+
+40
+00:02:48,730 --> 00:02:53,788
+The paper solves a problem computer
+scientists had been stuck on for years.
+
+41
+00:02:54,008 --> 00:02:56,068
+Digital things can be copied.
+
+42
+00:02:56,288 --> 00:03:01,300
+A song, a photo, a file. So how do you
+make digital money that can't be copied
+
+43
+00:03:01,340 --> 00:03:02,450
+and spent twice?
+
+44
+00:03:03,110 --> 00:03:07,280
+The usual answer is: a bank. The bank
+keeps the ledger.
+
+45
+00:03:07,500 --> 00:03:09,250
+The bank says who owns what.
+
+46
+00:03:09,910 --> 00:03:11,860
+But there's a much older answer.
+
+47
+00:03:12,080 --> 00:03:16,980
+On the Pacific island of Yap, people used
+giant stone discs as money.
+
+48
+00:03:17,200 --> 00:03:21,150
+Some were taller than a man, far too heavy
+to carry around.
+
+49
+00:03:21,370 --> 00:03:25,380
+So when a stone changed hands, it often
+didn't move at all.
+
+50
+00:03:25,600 --> 00:03:29,420
+Everyone on the island simply remembered
+who owned it now.
+
+51
+00:03:30,080 --> 00:03:34,933
+There's a famous story that one of these
+stones sank to the bottom of the sea on
+
+52
+00:03:34,973 --> 00:03:39,520
+the way to Yap. And people went on
+treating it as money anyway.
+
+53
+00:03:39,740 --> 00:03:43,090
+Nobody could see it. Everyone agreed who
+owned it.
+
+54
+00:03:43,750 --> 00:03:47,090
+That's the idea. Money as a shared memory.
+
+55
+00:03:47,750 --> 00:03:50,650
+Satoshi's answer is: no bank at all.
+
+56
+00:03:51,310 --> 00:03:54,910
+Satoshi's version of Yap is a computer
+network.
+
+57
+00:03:55,130 --> 00:03:59,966
+The ledger is public. Thousands of
+computers around the world each keep a
+
+58
+00:04:00,006 --> 00:04:05,755
+copy. Every few minutes, new transactions
+are bundled into a block, and the
+
+59
+00:04:05,795 --> 00:04:10,690
+computers race to solve a mathematical
+puzzle to add that block to the chain.
+
+60
+00:04:10,910 --> 00:04:13,430
+The winner gets paid in brand-new coins.
+
+61
+00:04:13,650 --> 00:04:18,040
+That's what "mining" means. And that chain
+of blocks is the blockchain.
+
+62
+00:04:18,700 --> 00:04:21,860
+Then comes the part that matters most for
+our story.
+
+63
+00:04:22,080 --> 00:04:25,100
+There will only ever be twenty-one million
+bitcoin.
+
+64
+00:04:25,320 --> 00:04:30,976
+Roughly every four years, the reward for
+mining is cut in half, until the new coins
+
+65
+00:04:31,016 --> 00:04:32,016
+run out.
+
+66
+00:04:32,470 --> 00:04:34,820
+Money that no government could print.
+
+67
+00:04:35,040 --> 00:04:40,468
+And if you've seen our video on inflation,
+you know exactly why that idea was so
+
+68
+00:04:40,508 --> 00:04:41,508
+attractive.
+
+69
+00:04:41,830 --> 00:04:48,013
+On the third of January 2009, Satoshi
+switches the network on and creates the
+
+70
+00:04:48,053 --> 00:04:51,140
+very first block. The genesis block.
+
+71
+00:04:51,800 --> 00:04:54,930
+And hidden inside it, in the code, is a
+message.
+
+72
+00:04:55,150 --> 00:04:58,930
+A newspaper headline, from that morning's
+Times of London.
+
+73
+00:04:59,590 --> 00:05:02,920
+"Chancellor on brink of second bailout for
+banks."
+
+74
+00:05:03,580 --> 00:05:07,740
+Hold on to that headline. It's the reason
+Bitcoin exists.
+
+75
+00:05:07,960 --> 00:05:10,370
+And it's coming back at the end of this
+story.
+
+76
+00:05:11,030 --> 00:05:16,350
+Nine days later, Satoshi sends ten bitcoin
+to a programmer named Hal Finney.
+
+77
+00:05:16,570 --> 00:05:19,760
+The first bitcoin transaction between two
+people.
+
+78
+00:05:20,420 --> 00:05:24,270
+Two days before that, Finney had posted
+two words online.
+
+79
+00:05:24,490 --> 00:05:30,945
+"Running bitcoin." Later that year, he was
+diagnosed with ALS, the disease that
+
+80
+00:05:30,985 --> 00:05:33,470
+slowly takes away the ability to move.
+
+81
+00:05:33,690 --> 00:05:36,300
+He kept writing code for as long as he
+could.
+
+82
+00:05:36,520 --> 00:05:38,430
+He died in 2014.
+
+83
+00:05:39,090 --> 00:05:44,806
+For the next two years, Satoshi writes the
+code, answers questions on a forum, and
+
+84
+00:05:44,846 --> 00:05:50,820
+mines a huge number of coins in the early
+days, when almost nobody else is mining.
+
+85
+00:05:51,480 --> 00:05:56,903
+And then, in the spring of 2011, Satoshi
+sends a message to another developer
+
+86
+00:05:56,943 --> 00:05:59,910
+saying they've "moved on to other things".
+
+87
+00:06:00,570 --> 00:06:01,690
+And they're gone.
+
+88
+00:06:05,490 --> 00:06:08,250
+In the beginning, bitcoin isn't worth
+anything.
+
+89
+00:06:08,470 --> 00:06:13,230
+Literally. There's no price, because
+nobody is buying or selling it.
+
+90
+00:06:13,890 --> 00:06:17,990
+The first attempt at a price comes in
+October 2009.
+
+91
+00:06:18,210 --> 00:06:23,398
+A user called New Liberty Standard works
+out how much electricity it costs to mine
+
+92
+00:06:23,438 --> 00:06:26,630
+a coin, and offers to sell them at that
+rate.
+
+93
+00:06:26,850 --> 00:06:31,230
+One dollar buys you one thousand, three
+hundred and nine bitcoin.
+
+94
+00:06:31,890 --> 00:06:34,030
+For a year, bitcoin is a hobby.
+
+95
+00:06:34,250 --> 00:06:39,637
+A few hundred people on a forum, mining
+coins on their home computers, sending
+
+96
+00:06:39,677 --> 00:06:41,450
+them to each other for fun.
+
+97
+00:06:42,110 --> 00:06:46,370
+One of them is Laszlo Hanyecz, a
+programmer in Jacksonville.
+
+98
+00:06:46,590 --> 00:06:51,332
+He's one of the first people to work out
+how to mine bitcoin with a graphics card,
+
+99
+00:06:51,419 --> 00:06:54,510
+which is much faster than a normal
+processor.
+
+100
+00:06:54,730 --> 00:06:56,610
+So he has a lot of coins.
+
+101
+00:06:57,270 --> 00:07:01,320
+And on the eighteenth of May 2010, he
+posts this on the forum.
+
+102
+00:07:01,980 --> 00:07:05,540
+"I'll pay 10,000 bitcoins for a couple of
+pizzas.
+
+103
+00:07:05,760 --> 00:07:10,160
+Like maybe two large ones so I have some
+left over for the next day."
+
+104
+00:07:10,820 --> 00:07:13,850
+Nobody takes him up on it. For days.
+
+105
+00:07:14,510 --> 00:07:19,170
+Now, you might picture him phoning the
+pizza shop and trying to pay in bitcoin.
+
+106
+00:07:19,390 --> 00:07:20,780
+Something like this.
+
+107
+00:07:21,580 --> 00:07:23,160
+CUSTOMER: Two large, please.
+
+108
+00:07:23,210 --> 00:07:25,370
+PIZZA CLERK: Sure. How are you paying?
+
+109
+00:07:25,420 --> 00:07:27,400
+CUSTOMER: Ten thousand bitcoin.
+
+110
+00:07:27,450 --> 00:07:28,770
+PIZZA CLERK: ...Is that a coupon?
+
+111
+00:07:28,820 --> 00:07:30,880
+CUSTOMER: It's the future of money.
+
+112
+00:07:30,930 --> 00:07:34,650
+PIZZA CLERK: We take cash. Or cards. Or
+coupons.
+
+113
+00:07:35,200 --> 00:07:40,750
+That's not how it happened. In real life,
+he never spoke to the pizza shop at all.
+
+114
+00:07:41,410 --> 00:07:46,270
+On the twenty-second of May, another
+member of the forum agrees to the deal.
+
+115
+00:07:46,490 --> 00:07:52,353
+He orders two pizzas from Papa John's,
+pays with his own card, and has them
+
+116
+00:07:52,393 --> 00:07:54,830
+delivered to Laszlo's house in Florida.
+
+117
+00:07:55,050 --> 00:07:58,620
+In return, Laszlo sends him ten thousand
+bitcoin.
+
+118
+00:07:59,280 --> 00:08:01,490
+That night, Laszlo posts again.
+
+119
+00:08:01,710 --> 00:08:06,910
+"I just want to report that I successfully
+traded 10,000 bitcoins for pizza."
+
+120
+00:08:07,130 --> 00:08:08,290
+With photos.
+
+121
+00:08:08,950 --> 00:08:12,500
+Ten thousand bitcoin. About forty-one
+dollars.
+
+122
+00:08:13,160 --> 00:08:17,580
+It's the first time anyone is known to
+have bought a real thing with bitcoin.
+
+123
+00:08:17,800 --> 00:08:23,220
+The twenty-second of May is now celebrated
+every year as Bitcoin Pizza Day.
+
+124
+00:08:23,880 --> 00:08:25,850
+And here's the part people forget.
+
+125
+00:08:26,070 --> 00:08:31,690
+He didn't stop. He's said he spent around
+a hundred thousand bitcoin on pizza in the
+
+126
+00:08:31,730 --> 00:08:33,010
+months that followed.
+
+127
+00:08:33,670 --> 00:08:37,430
+Does he regret it? He's said, many times,
+that he doesn't.
+
+128
+00:08:37,650 --> 00:08:42,605
+Someone had to start it. And if bitcoin
+was ever going to be money, somebody had
+
+129
+00:08:42,645 --> 00:08:43,645
+to spend it.
+
+130
+00:08:44,290 --> 00:08:50,043
+Seven weeks after the pizza, a popular
+technology news site writes about bitcoin,
+
+131
+00:08:50,083 --> 00:08:52,630
+and thousands of new people download it.
+
+132
+00:08:52,850 --> 00:08:58,020
+Within about five days, the price jumps
+from under one cent to about eight cents.
+
+133
+00:08:58,680 --> 00:09:00,720
+Ten times, in less than a week.
+
+134
+00:09:00,940 --> 00:09:05,690
+It's the first taste of something that
+will happen again and again in this story.
+
+135
+00:09:06,350 --> 00:09:11,846
+Remember the pizza. Because the next time
+bitcoin got used for something real, it
+
+136
+00:09:11,886 --> 00:09:12,886
+wasn't pizza.
+
+137
+00:09:16,610 --> 00:09:20,170
+February 2011. A new website goes live.
+
+138
+00:09:20,390 --> 00:09:25,015
+You can't find it on Google. You need
+special software just to reach it,
+
+139
+00:09:25,134 --> 00:09:28,270
+software that hides who you are and where
+you are.
+
+140
+00:09:28,930 --> 00:09:32,220
+It's called Silk Road. And it sells drugs.
+
+141
+00:09:32,880 --> 00:09:35,310
+It looks a bit like an online shop.
+
+142
+00:09:35,530 --> 00:09:37,773
+Sellers, reviews, star ratings.
+
+143
+00:09:37,993 --> 00:09:40,633
+But no bank will touch a business like
+this.
+
+144
+00:09:40,853 --> 00:09:43,793
+No card company will process its payments.
+
+145
+00:09:44,453 --> 00:09:48,113
+So it uses the one kind of money that
+doesn't need a bank.
+
+146
+00:09:48,773 --> 00:09:51,843
+This is where bitcoin gets its first real
+job.
+
+147
+00:09:52,063 --> 00:09:58,343
+Not pizza. Not coffee. Paying for things
+that people didn't want anyone to see.
+
+148
+00:09:59,003 --> 00:10:04,613
+In June 2011, a news website publishes an
+article about Silk Road.
+
+149
+00:10:04,833 --> 00:10:09,643
+Within days, a United States senator is
+calling for it to be shut down.
+
+150
+00:10:10,303 --> 00:10:12,413
+And bitcoin's price goes wild.
+
+151
+00:10:12,633 --> 00:10:16,863
+In early June 2011, it hits about thirty
+dollars.
+
+152
+00:10:17,083 --> 00:10:19,423
+By November, it's worth about two.
+
+153
+00:10:19,643 --> 00:10:21,913
+A fall of more than ninety percent.
+
+154
+00:10:22,573 --> 00:10:25,883
+Bitcoin's first crash. Far from its last.
+
+155
+00:10:26,543 --> 00:10:31,982
+And it isn't only Silk Road. That same
+June, the biggest bitcoin exchange in the
+
+156
+00:10:32,022 --> 00:10:37,463
+world is hacked. For a few minutes, on its
+screens, the price of a bitcoin falls to
+
+157
+00:10:37,503 --> 00:10:40,163
+one cent. Remember that exchange.
+
+158
+00:10:40,383 --> 00:10:41,593
+It's coming back.
+
+159
+00:10:42,253 --> 00:10:45,173
+Here's the thing people get wrong about
+Silk Road.
+
+160
+00:10:45,393 --> 00:10:47,743
+Bitcoin isn't actually anonymous.
+
+161
+00:10:47,963 --> 00:10:51,913
+Every single transaction sits on that
+public ledger forever.
+
+162
+00:10:52,133 --> 00:10:56,968
+If anyone ever connects a name to a
+wallet, they can follow the money all the
+
+163
+00:10:57,008 --> 00:10:58,008
+way back.
+
+164
+00:10:58,473 --> 00:11:01,493
+And that, slowly, is what investigators
+do.
+
+165
+00:11:02,153 --> 00:11:06,703
+The person running Silk Road calls himself
+the Dread Pirate Roberts.
+
+166
+00:11:06,923 --> 00:11:12,099
+A name borrowed from the film The Princess
+Bride, where the pirate's name gets passed
+
+167
+00:11:12,139 --> 00:11:17,383
+from one person to the next, so nobody
+knows who's really behind the mask.
+
+168
+00:11:18,043 --> 00:11:20,813
+The trail that leads to him isn't
+high-tech.
+
+169
+00:11:21,033 --> 00:11:26,283
+A tax investigator working on the case
+goes back through old internet forum posts
+
+170
+00:11:26,323 --> 00:11:29,183
+from the time Silk Road was launched.
+
+171
+00:11:29,403 --> 00:11:34,363
+He finds a user called "altoid" promoting
+the site in early 2011.
+
+172
+00:11:34,583 --> 00:11:39,603
+And months later, the same user posting a
+job advert on a bitcoin forum.
+
+173
+00:11:39,823 --> 00:11:41,943
+With a personal email address.
+
+174
+00:11:42,603 --> 00:11:45,423
+The email address has a real name in it.
+
+175
+00:11:46,083 --> 00:11:52,365
+On the first of October 2013, in a public
+library in San Francisco, federal agents
+
+176
+00:11:52,405 --> 00:11:56,873
+arrest a twenty-nine-year-old man named
+Ross Ulbricht.
+
+177
+00:11:57,093 --> 00:12:00,703
+They take his laptop while it's still open
+and logged in.
+
+178
+00:12:01,363 --> 00:12:07,430
+He's convicted of running Silk Road, and
+in 2015, he's sentenced to life in prison
+
+179
+00:12:07,470 --> 00:12:08,473
+without parole.
+
+180
+00:12:09,133 --> 00:12:14,254
+The government seizes about a hundred and
+seventy-four thousand bitcoin in the case,
+
+181
+00:12:14,390 --> 00:12:18,523
+and in 2014 and 2015, it auctions them
+off.
+
+182
+00:12:18,743 --> 00:12:20,773
+A few hundred dollars per coin.
+
+183
+00:12:21,433 --> 00:12:26,583
+Remember the pizza. On the day of the
+arrest, Laszlo's ten thousand coins are
+
+184
+00:12:26,623 --> 00:12:29,541
+already worth more than a million dollars.
+
+185
+00:12:30,201 --> 00:12:37,057
+And in January 2025, nearly twelve years
+after the arrest, Ross Ulbricht is given a
+
+186
+00:12:37,097 --> 00:12:38,611
+full presidential pardon.
+
+187
+00:12:39,271 --> 00:12:43,199
+But by 2013, bitcoin is moving out of the
+shadows.
+
+188
+00:12:43,419 --> 00:12:45,359
+Ordinary people want to buy it.
+
+189
+00:12:45,579 --> 00:12:48,711
+And most of them are buying it in the same
+place.
+
+190
+00:12:52,511 --> 00:12:54,641
+The place is called Mt. Gox.
+
+191
+00:12:55,301 --> 00:12:57,161
+The name sounds like a mountain.
+
+192
+00:12:57,381 --> 00:13:02,431
+It isn't. It stands for "Magic: The
+Gathering Online eXchange".
+
+193
+00:13:02,651 --> 00:13:07,031
+The website was first set up for trading
+cards from a fantasy card game.
+
+194
+00:13:07,691 --> 00:13:12,371
+In 2010, its founder turns it into a
+bitcoin exchange instead.
+
+195
+00:13:12,591 --> 00:13:16,861
+A year later, he sells it to a French
+programmer living in Tokyo.
+
+196
+00:13:17,081 --> 00:13:22,887
+And by 2013, this former card-trading site
+is handling something like seventy percent
+
+197
+00:13:22,927 --> 00:13:26,051
+of all the bitcoin trading in the world.
+
+198
+00:13:26,851 --> 00:13:29,551
+CUSTOMER: So, what did this company do
+before?
+
+199
+00:13:29,601 --> 00:13:31,241
+CLERK: We traded Magic cards.
+
+200
+00:13:31,291 --> 00:13:32,291
+CUSTOMER: And now?
+
+201
+00:13:32,331 --> 00:13:34,471
+CLERK: We hold most of the world's
+bitcoin.
+
+202
+00:13:34,521 --> 00:13:35,551
+CUSTOMER: Securely?
+
+203
+00:13:35,601 --> 00:13:37,011
+CLERK: ...Define securely.
+
+204
+00:13:37,561 --> 00:13:39,771
+That conversation never happened.
+
+205
+00:13:39,991 --> 00:13:43,911
+But by the end of this chapter, you'll see
+why it might as well have.
+
+206
+00:13:44,571 --> 00:13:47,491
+2013 is bitcoin's first big boom.
+
+207
+00:13:47,711 --> 00:13:53,417
+In March, the island of Cyprus is hit by a
+banking crisis, and savers with large
+
+208
+00:13:53,457 --> 00:13:58,531
+deposits in two of its biggest banks lose
+part of their money to rescue them.
+
+209
+00:13:58,751 --> 00:14:01,601
+Remember the headline in the genesis
+block.
+
+210
+00:14:01,821 --> 00:14:06,231
+For a lot of people, Cyprus looks like
+proof that Satoshi had a point.
+
+211
+00:14:06,891 --> 00:14:11,241
+In November, a bitcoin briefly costs more
+than an ounce of gold.
+
+212
+00:14:11,461 --> 00:14:13,241
+Over a thousand dollars.
+
+213
+00:14:13,901 --> 00:14:15,361
+Remember the pizza.
+
+214
+00:14:16,021 --> 00:14:19,041
+Two pizzas. Eleven million dollars.
+
+215
+00:14:19,701 --> 00:14:23,271
+But inside Mt. Gox, things are going badly
+wrong.
+
+216
+00:14:23,491 --> 00:14:26,501
+Customers are waiting weeks to withdraw
+their money.
+
+217
+00:14:26,721 --> 00:14:32,901
+Then months. In February 2014, the
+exchange stops withdrawals altogether.
+
+218
+00:14:33,561 --> 00:14:37,101
+On the twenty-fifth of February, the
+website goes blank.
+
+219
+00:14:37,761 --> 00:14:42,101
+Three days later, Mt. Gox files for
+bankruptcy in Tokyo.
+
+220
+00:14:42,321 --> 00:14:45,941
+About eight hundred and fifty thousand
+bitcoin are missing.
+
+221
+00:14:46,161 --> 00:14:48,581
+Most of them belong to customers.
+
+222
+00:14:48,801 --> 00:14:52,401
+At the time, that's worth roughly half a
+billion dollars.
+
+223
+00:14:53,061 --> 00:14:57,962
+It turns out hackers had been draining the
+exchange for years, and nobody had
+
+224
+00:14:58,002 --> 00:15:03,756
+noticed. Later, about two hundred thousand
+coins turn up in an old wallet the company
+
+225
+00:15:03,796 --> 00:15:05,111
+had forgotten about.
+
+226
+00:15:05,771 --> 00:15:11,467
+The man who ran it is later convicted in
+Japan of falsifying data, but cleared of
+
+227
+00:15:11,507 --> 00:15:13,681
+embezzlement. And the customers?
+
+228
+00:15:13,901 --> 00:15:17,051
+Their first repayments arrive in 2024.
+
+229
+00:15:17,271 --> 00:15:19,181
+Ten years after the collapse.
+
+230
+00:15:19,841 --> 00:15:22,981
+After Mt. Gox, the price slides for a
+year.
+
+231
+00:15:23,201 --> 00:15:28,526
+By January 2015, a bitcoin is worth less
+than two hundred dollars.
+
+232
+00:15:29,186 --> 00:15:31,916
+Newspapers write bitcoin's obituary.
+
+233
+00:15:32,136 --> 00:15:34,316
+Then again. And again.
+
+234
+00:15:34,976 --> 00:15:40,464
+And the lesson of Mt. Gox gets turned into
+a saying that crypto people still repeat
+
+235
+00:15:40,504 --> 00:15:43,386
+today. "Not your keys, not your coins."
+
+236
+00:15:43,606 --> 00:15:47,346
+If someone else holds your bitcoin for
+you, you're trusting them.
+
+237
+00:15:47,566 --> 00:15:50,856
+Which is exactly what bitcoin was invented
+to avoid.
+
+238
+00:15:51,156 --> 00:15:56,138
+This channel tells the history of money,
+from the very first coin to the latest
+
+239
+00:15:56,178 --> 00:16:00,036
+crash. If you want the rest of this one,
+subscribe now.
+
+240
+00:16:00,256 --> 00:16:06,320
+Because in 2017, barbers, taxi drivers and
+grandparents are about to discover
+
+241
+00:16:06,360 --> 00:16:08,766
+bitcoin. All at the same time.
+
+242
+00:16:12,566 --> 00:16:16,606
+In 2015, a new network called Ethereum
+launches.
+
+243
+00:16:16,826 --> 00:16:18,516
+And it changes the game.
+
+244
+00:16:19,176 --> 00:16:23,776
+On Ethereum, anyone can create their own
+coin in an afternoon.
+
+245
+00:16:23,996 --> 00:16:27,986
+A "token". And if you can create a coin,
+you can sell it.
+
+246
+00:16:28,206 --> 00:16:32,806
+All you need is a website and a white
+paper, just like Satoshi's.
+
+247
+00:16:33,466 --> 00:16:37,016
+This is the ICO. The initial coin
+offering.
+
+248
+00:16:37,236 --> 00:16:42,726
+In 2017, projects raise somewhere around
+five billion dollars this way.
+
+249
+00:16:42,946 --> 00:16:47,726
+Some are serious. Many have a website, a
+logo, and not much else.
+
+250
+00:16:48,386 --> 00:16:52,246
+If you've seen our video on bubbles, this
+will sound familiar.
+
+251
+00:16:52,466 --> 00:16:59,161
+In 1720, a London company famously asked
+for money for "an undertaking of great
+
+252
+00:16:59,201 --> 00:17:02,376
+advantage, but nobody to know what it is".
+
+253
+00:17:02,596 --> 00:17:07,526
+Three hundred years later, the same idea
+comes back with a token attached.
+
+254
+00:17:08,186 --> 00:17:14,618
+In December 2017, a game where you collect
+and breed cartoon cats on the blockchain
+
+255
+00:17:14,658 --> 00:17:19,166
+becomes so popular that it slows down the
+whole Ethereum network.
+
+256
+00:17:19,386 --> 00:17:22,916
+Some of the cats sell for more than a
+hundred thousand dollars.
+
+257
+00:17:23,576 --> 00:17:26,246
+And then it's not just crypto companies.
+
+258
+00:17:26,906 --> 00:17:32,799
+On the twenty-first of December 2017, a
+small American drinks company called Long
+
+259
+00:17:32,839 --> 00:17:36,946
+Island Iced Tea announces that it's
+changing its name.
+
+260
+00:17:37,166 --> 00:17:38,576
+To Long Blockchain.
+
+261
+00:17:39,236 --> 00:17:44,170
+It still sells iced tea. Its shares close
+the day up a hundred and eighty-three
+
+262
+00:17:44,210 --> 00:17:45,210
+percent.
+
+263
+00:17:45,426 --> 00:17:49,796
+Look at the bubble meter. Stage one,
+something new: the blockchain.
+
+264
+00:17:50,016 --> 00:17:53,616
+Stage two, the boom. And stage three,
+euphoria.
+
+265
+00:17:53,836 --> 00:17:58,149
+When people who know nothing about the
+thing start buying it, because the price
+
+266
+00:17:58,189 --> 00:17:59,296
+is going up.
+
+267
+00:17:59,956 --> 00:18:04,987
+At the start of 2017, a bitcoin costs
+about a thousand dollars.
+
+268
+00:18:05,207 --> 00:18:08,517
+By the middle of December, it's almost
+twenty thousand.
+
+269
+00:18:09,177 --> 00:18:11,567
+Suddenly, everyone has an opinion.
+
+270
+00:18:11,787 --> 00:18:18,054
+Taxi drivers. Hairdressers. And at family
+dinners all over the world, something like
+
+271
+00:18:18,094 --> 00:18:19,101
+this happens.
+
+272
+00:18:19,901 --> 00:18:22,771
+GRANDSON: Grandpa. You bought bitcoin?
+
+273
+00:18:22,821 --> 00:18:24,361
+GRANDPA: Everyone's bought bitcoin.
+
+274
+00:18:24,411 --> 00:18:26,041
+GRANDSON: Do you know what it is?
+
+275
+00:18:26,091 --> 00:18:28,531
+GRANDPA: It's going up. That's what it is.
+
+276
+00:18:28,581 --> 00:18:30,141
+GRANDSON: But what does it do?
+
+277
+00:18:30,191 --> 00:18:31,196
+GRANDPA: It goes up.
+
+278
+00:18:31,746 --> 00:18:33,206
+Remember the pizza.
+
+279
+00:18:33,866 --> 00:18:37,036
+Two pizzas. Two hundred million dollars.
+
+280
+00:18:37,696 --> 00:18:42,508
+And that same month, the big Chicago
+futures exchanges start letting traders
+
+281
+00:18:42,548 --> 00:18:48,111
+bet on bitcoin's price. For the first
+time, Wall Street has an easy way to bet
+
+282
+00:18:48,151 --> 00:18:50,303
+against it, as well as on it.
+
+283
+00:18:50,523 --> 00:18:55,543
+The biggest of them opens for business on
+the very weekend bitcoin peaks.
+
+284
+00:18:56,203 --> 00:18:58,723
+Stage four. Stage five.
+
+285
+00:18:59,383 --> 00:19:03,783
+Over the next twelve months, bitcoin falls
+about eighty-four percent.
+
+286
+00:19:04,003 --> 00:19:09,211
+By December 2018, it's worth around three
+thousand, two hundred dollars.
+
+287
+00:19:09,871 --> 00:19:12,819
+Most of the ICO coins become worthless.
+
+288
+00:19:13,039 --> 00:19:18,430
+And the drinks company? A few years later,
+regulators remove its shares from the
+
+289
+00:19:18,470 --> 00:19:19,559
+stock exchange.
+
+290
+00:19:20,219 --> 00:19:23,499
+Every stage of the bubble meter, in a
+single year.
+
+291
+00:19:24,159 --> 00:19:26,649
+And Grandpa? He'll be back.
+
+292
+00:19:30,449 --> 00:19:34,619
+March 2020. The pandemic hits, and markets
+crash.
+
+293
+00:19:34,839 --> 00:19:38,949
+Bitcoin falls to under five thousand
+dollars in a couple of days.
+
+294
+00:19:39,609 --> 00:19:44,317
+And then governments and central banks do
+something on a scale the world has never
+
+295
+00:19:44,357 --> 00:19:48,209
+seen. They pump trillions of dollars into
+the economy.
+
+296
+00:19:48,429 --> 00:19:50,729
+Interest rates go to almost zero.
+
+297
+00:19:51,389 --> 00:19:55,719
+Remember Satoshi's pitch. Money that no
+government can print.
+
+298
+00:19:55,939 --> 00:19:59,149
+Right now, governments are printing like
+never before.
+
+299
+00:19:59,369 --> 00:20:02,659
+And for the first time, big companies
+start listening.
+
+300
+00:20:03,319 --> 00:20:08,926
+In August 2020, an American software
+company starts swapping its spare cash for
+
+301
+00:20:08,966 --> 00:20:12,019
+bitcoin. Then it borrows money to buy
+more.
+
+302
+00:20:12,239 --> 00:20:17,911
+In February 2021, Tesla announces it has
+bought one and a half billion dollars'
+
+303
+00:20:17,951 --> 00:20:18,951
+worth.
+
+304
+00:20:19,189 --> 00:20:23,609
+But that same year, the world starts
+paying attention to something else.
+
+305
+00:20:23,829 --> 00:20:28,485
+Remember mining? All those computers
+racing to solve puzzles.
+
+306
+00:20:28,705 --> 00:20:33,358
+By now, there are whole warehouses of
+specialised machines doing nothing else,
+
+307
+00:20:33,512 --> 00:20:34,575
+day and night.
+
+308
+00:20:35,235 --> 00:20:41,880
+Researchers at the University of Cambridge
+estimate that bitcoin mining now uses more
+
+309
+00:20:41,920 --> 00:20:44,835
+electricity than many entire countries.
+
+310
+00:20:45,055 --> 00:20:49,921
+Supporters say much of it uses cheap,
+clean power that would otherwise go to
+
+311
+00:20:49,961 --> 00:20:55,255
+waste. Critics say it's an enormous amount
+of energy for a payment system.
+
+312
+00:20:55,475 --> 00:20:57,955
+That argument still hasn't been settled.
+
+313
+00:20:58,615 --> 00:21:04,782
+In May 2021, Tesla stops accepting bitcoin
+for its cars, saying it's worried about
+
+314
+00:21:04,822 --> 00:21:06,805
+the energy used to mine it.
+
+315
+00:21:07,465 --> 00:21:10,525
+And everywhere else, crypto turns into a
+game.
+
+316
+00:21:10,745 --> 00:21:12,165
+Remember Grandpa?
+
+317
+00:21:12,965 --> 00:21:16,055
+GRANDSON: Grandpa. You're still in crypto?
+
+318
+00:21:16,105 --> 00:21:17,435
+GRANDPA: I've diversified.
+
+319
+00:21:17,485 --> 00:21:18,615
+GRANDSON: Into what?
+
+320
+00:21:18,665 --> 00:21:19,545
+GRANDPA: A coin.
+
+321
+00:21:19,585 --> 00:21:20,765
+GRANDSON: Which coin?
+
+322
+00:21:20,815 --> 00:21:21,875
+GRANDPA: ...A dog one.
+
+323
+00:21:22,425 --> 00:21:24,615
+The dog coin, at least, is real.
+
+324
+00:21:24,835 --> 00:21:30,285
+Dogecoin was created in 2013 as a joke,
+with a dog's face on it.
+
+325
+00:21:30,505 --> 00:21:34,540
+In 2021, it's worth tens of billions of
+dollars.
+
+326
+00:21:34,840 --> 00:21:37,390
+And then, whole countries get involved.
+
+327
+00:21:37,610 --> 00:21:38,860
+Look at this map.
+
+328
+00:21:39,520 --> 00:21:45,098
+On the seventh of September 2021, El
+Salvador becomes the first country in the
+
+329
+00:21:45,138 --> 00:21:49,960
+world to make bitcoin legal tender,
+alongside the US dollar.
+
+330
+00:21:50,180 --> 00:21:52,110
+Shops are supposed to accept it.
+
+331
+00:21:52,330 --> 00:21:57,182
+The government launches its own app, and
+gives thirty dollars of bitcoin to every
+
+332
+00:21:57,222 --> 00:21:58,780
+citizen who signs up.
+
+333
+00:21:59,440 --> 00:22:01,460
+On launch day, the app struggles.
+
+334
+00:22:01,680 --> 00:22:03,970
+And bitcoin's price falls sharply.
+
+335
+00:22:04,630 --> 00:22:08,240
+At the other end of the map, China goes
+the opposite way.
+
+336
+00:22:08,460 --> 00:22:15,350
+In 2021, it bans bitcoin mining, then
+declares all crypto transactions illegal.
+
+337
+00:22:16,010 --> 00:22:22,292
+In 2022, the Central African Republic
+follows El Salvador, and makes bitcoin
+
+338
+00:22:22,332 --> 00:22:26,830
+legal tender too. A year later, it quietly
+reverses course.
+
+339
+00:22:27,490 --> 00:22:34,223
+And in El Salvador itself? A university
+survey later finds that, in 2023, almost
+
+340
+00:22:34,263 --> 00:22:39,480
+nine out of ten Salvadorans didn't use
+bitcoin to buy anything at all.
+
+341
+00:22:40,140 --> 00:22:46,747
+In early 2025, as part of a loan deal with
+the International Monetary Fund, El
+
+342
+00:22:46,787 --> 00:22:50,000
+Salvador makes accepting bitcoin
+voluntary.
+
+343
+00:22:50,220 --> 00:22:52,790
+It's no longer something shops have to
+take.
+
+344
+00:22:53,450 --> 00:22:57,840
+But back in November 2021, nobody's
+thinking about that.
+
+345
+00:22:58,060 --> 00:23:01,200
+Bitcoin hits about sixty-nine thousand
+dollars.
+
+346
+00:23:01,860 --> 00:23:03,320
+Remember the pizza.
+
+347
+00:23:03,980 --> 00:23:08,190
+Two pizzas. Six hundred and ninety million
+dollars.
+
+348
+00:23:11,990 --> 00:23:15,320
+In March 2022, the cheap money stops.
+
+349
+00:23:15,540 --> 00:23:21,240
+To fight rising prices, the US Federal
+Reserve starts raising interest rates,
+
+350
+00:23:21,366 --> 00:23:23,650
+faster than it has in decades.
+
+351
+00:23:24,310 --> 00:23:28,230
+And when the cheap money stops, you find
+out what was built on it.
+
+352
+00:23:28,890 --> 00:23:32,090
+First, Terra. Terra was a "stablecoin".
+
+353
+00:23:32,310 --> 00:23:36,840
+A crypto coin designed to always be worth
+exactly one dollar.
+
+354
+00:23:37,060 --> 00:23:39,360
+It wasn't backed by dollars in a bank.
+
+355
+00:23:39,580 --> 00:23:44,730
+It was held at one dollar by an algorithm,
+and by a sister coin called Luna.
+
+356
+00:23:45,390 --> 00:23:50,060
+People were being offered around twenty
+percent interest a year for holding it.
+
+357
+00:23:50,280 --> 00:23:52,990
+In a world where banks paid almost
+nothing.
+
+358
+00:23:53,650 --> 00:23:57,900
+In May 2022, the dollar coin slips below
+one dollar.
+
+359
+00:23:58,120 --> 00:24:03,118
+Then it keeps slipping. Holders rush for
+the exit, the algorithm prints more and
+
+360
+00:24:03,158 --> 00:24:09,105
+more Luna to try to hold the price, and
+within days, both coins are almost
+
+361
+00:24:09,145 --> 00:24:10,145
+worthless.
+
+362
+00:24:10,555 --> 00:24:14,085
+Tens of billions of dollars, gone in about
+a week.
+
+363
+00:24:14,745 --> 00:24:17,175
+And bitcoin gets dragged in directly.
+
+364
+00:24:17,395 --> 00:24:22,689
+To protect the dollar coin, the people
+behind Terra had built up a reserve of
+
+365
+00:24:22,729 --> 00:24:24,515
+about eighty thousand bitcoin.
+
+366
+00:24:24,735 --> 00:24:29,655
+As the coin collapsed, almost all of that
+reserve was spent trying to save it.
+
+367
+00:24:30,315 --> 00:24:35,015
+Like dominoes, the lenders and funds that
+had bet on it start to fall.
+
+368
+00:24:35,235 --> 00:24:40,451
+In June, a major crypto lender called
+Celsius freezes its customers'
+
+369
+00:24:40,491 --> 00:24:43,985
+withdrawals. A big crypto hedge fund
+collapses.
+
+370
+00:24:44,205 --> 00:24:45,525
+Then another lender.
+
+371
+00:24:46,185 --> 00:24:48,245
+And then, the biggest one of all.
+
+372
+00:24:48,905 --> 00:24:53,145
+FTX was one of the largest crypto
+exchanges in the world.
+
+373
+00:24:53,365 --> 00:24:56,715
+It had a Super Bowl advert starring a
+famous comedian.
+
+374
+00:24:56,935 --> 00:25:00,275
+Its name was on a basketball arena in
+Miami.
+
+375
+00:25:00,495 --> 00:25:03,455
+Its young founder was on magazine covers.
+
+376
+00:25:04,115 --> 00:25:08,915
+If you've seen our bubbles video: Pets.com
+had a Super Bowl ad too.
+
+377
+00:25:09,575 --> 00:25:15,615
+In November 2022, a crypto news site
+publishes a leaked balance sheet from
+
+378
+00:25:15,655 --> 00:25:21,780
+FTX's sister trading firm. It shows that a
+lot of its money is tied up in a token
+
+379
+00:25:21,820 --> 00:25:23,305
+that FTX created itself.
+
+380
+00:25:23,965 --> 00:25:29,254
+Customers panic. In three days, they try
+to take out billions of dollars.
+
+381
+00:25:29,474 --> 00:25:30,814
+And it isn't there.
+
+382
+00:25:31,474 --> 00:25:36,564
+On the eleventh of November 2022, FTX
+files for bankruptcy.
+
+383
+00:25:36,784 --> 00:25:40,724
+Roughly eight billion dollars of
+customers' money is missing.
+
+384
+00:25:41,384 --> 00:25:44,334
+Remember Mt. Gox. Same lesson.
+
+385
+00:25:44,554 --> 00:25:48,214
+Eight years later. Not your keys, not your
+coins.
+
+386
+00:25:48,874 --> 00:25:55,965
+In November 2023, FTX's founder, Sam
+Bankman-Fried, is found guilty of fraud
+
+387
+00:25:56,005 --> 00:25:58,924
+and conspiracy by a jury in New York.
+
+388
+00:25:59,144 --> 00:26:03,864
+In March 2024, he's sentenced to
+twenty-five years in prison.
+
+389
+00:26:04,524 --> 00:26:08,224
+Bitcoin falls to around fifteen and a half
+thousand dollars.
+
+390
+00:26:08,884 --> 00:26:10,904
+And here's the strange postscript.
+
+391
+00:26:11,124 --> 00:26:16,199
+The people cleaning up FTX recover so much
+that most customers are eventually
+
+392
+00:26:16,239 --> 00:26:20,564
+promised back more than they lost,
+measured in dollars.
+
+393
+00:26:20,784 --> 00:26:24,224
+But measured at November 2022 prices.
+
+394
+00:26:24,444 --> 00:26:30,844
+If you'd had one bitcoin on FTX, you were
+paid back in dollars, based on what one
+
+395
+00:26:30,884 --> 00:26:33,454
+bitcoin was worth in November 2022.
+
+396
+00:26:33,674 --> 00:26:35,344
+Close to the very bottom.
+
+397
+00:26:36,004 --> 00:26:39,164
+That year, a lot of people said crypto was
+finished.
+
+398
+00:26:39,824 --> 00:26:43,324
+They were wrong. But not in the way anyone
+expected.
+
+399
+00:26:47,124 --> 00:26:52,358
+For ten years, the crypto industry had
+been asking America's financial regulator
+
+400
+00:26:52,398 --> 00:26:55,704
+for one thing. A bitcoin ETF.
+
+401
+00:26:55,924 --> 00:27:01,594
+An exchange-traded fund. A way for anyone
+to own bitcoin through a normal brokerage
+
+402
+00:27:01,634 --> 00:27:04,174
+account, like a share in a company.
+
+403
+00:27:04,834 --> 00:27:06,974
+For ten years, the answer was no.
+
+404
+00:27:07,634 --> 00:27:13,663
+Then, in 2023, a court rules that the
+regulator's reasoning doesn't hold up.
+
+405
+00:27:13,883 --> 00:27:19,213
+And on the tenth of January 2024, the
+answer finally becomes yes.
+
+406
+00:27:19,433 --> 00:27:22,663
+Eleven bitcoin funds are approved on the
+same day.
+
+407
+00:27:23,323 --> 00:27:28,303
+The biggest is run by BlackRock, the
+largest asset manager on Earth.
+
+408
+00:27:28,523 --> 00:27:32,093
+And it grows faster than any fund of its
+kind in history.
+
+409
+00:27:32,313 --> 00:27:35,853
+It reaches seventy billion dollars in less
+than a year.
+
+410
+00:27:36,513 --> 00:27:40,163
+If you've seen our video on gold, here's
+the comparison.
+
+411
+00:27:40,383 --> 00:27:44,939
+The biggest gold fund took nearly five
+years to reach the same size.
+
+412
+00:27:45,599 --> 00:27:52,384
+In April 2024, the halving arrives again,
+and the reward for mining a block falls to
+
+413
+00:27:52,424 --> 00:27:53,969
+just over three bitcoin.
+
+414
+00:27:54,629 --> 00:27:58,816
+More than nineteen million of the
+twenty-one million have already been
+
+415
+00:27:58,856 --> 00:28:04,157
+mined. And because the reward keeps
+halving, the very last bitcoin isn't
+
+416
+00:28:04,197 --> 00:28:07,199
+expected until around the year 2140.
+
+417
+00:28:07,859 --> 00:28:14,033
+In December 2024, for the first time, a
+single bitcoin is worth more than a
+
+418
+00:28:14,073 --> 00:28:15,523
+hundred thousand dollars.
+
+419
+00:28:16,183 --> 00:28:23,206
+And then, in March 2025, the President of
+the United States signs an executive order
+
+420
+00:28:23,246 --> 00:28:25,723
+creating a Strategic Bitcoin Reserve.
+
+421
+00:28:25,943 --> 00:28:30,800
+It's filled not with bitcoin the
+government buys, but with coins it has
+
+422
+00:28:30,840 --> 00:28:33,085
+already seized in criminal cases.
+
+423
+00:28:33,305 --> 00:28:35,995
+And the order says it is not to sell them.
+
+424
+00:28:36,655 --> 00:28:41,606
+Think about that. The same government that
+once auctioned off the dark market's
+
+425
+00:28:41,646 --> 00:28:46,565
+bitcoin for a few hundred dollars a coin
+now has a reserve of it.
+
+426
+00:28:47,225 --> 00:28:52,505
+On the sixth of October 2025, bitcoin hits
+its highest price ever.
+
+427
+00:28:52,725 --> 00:28:55,605
+About a hundred and twenty-six thousand
+dollars.
+
+428
+00:28:56,265 --> 00:28:57,725
+Remember the pizza.
+
+429
+00:28:58,385 --> 00:29:02,245
+Two pizzas. One point two six billion
+dollars.
+
+430
+00:29:02,905 --> 00:29:08,066
+Four days later, on the tenth of October,
+crypto markets have the biggest day of
+
+431
+00:29:08,106 --> 00:29:10,075
+forced selling in their history.
+
+432
+00:29:10,295 --> 00:29:15,605
+Traders who had borrowed to bet on rising
+prices see around nineteen billion dollars
+
+433
+00:29:15,645 --> 00:29:18,805
+of positions wiped out in about a day.
+
+434
+00:29:19,465 --> 00:29:22,915
+Look at the bubble meter. The price hasn't
+collapsed.
+
+435
+00:29:23,135 --> 00:29:26,795
+Not yet. But the borrowed money has
+started to run.
+
+436
+00:29:30,595 --> 00:29:35,440
+Bitcoin starts 2026 at about eighty-seven
+thousand dollars.
+
+437
+00:29:35,660 --> 00:29:37,560
+Already well below its peak.
+
+438
+00:29:38,220 --> 00:29:42,400
+And then it keeps sliding. Here are the
+reasons that have been reported.
+
+439
+00:29:43,060 --> 00:29:48,250
+One. The money that rushed into those Wall
+Street funds starts rushing out.
+
+440
+00:29:48,470 --> 00:29:53,750
+By early December, the bitcoin funds have
+seen six weeks in a row of withdrawals.
+
+441
+00:29:53,970 --> 00:29:55,990
+Nearly eight billion dollars.
+
+442
+00:29:56,650 --> 00:30:00,420
+Those funds were supposed to bring in
+steady, long-term money.
+
+443
+00:30:00,640 --> 00:30:02,890
+And many people did buy and hold.
+
+444
+00:30:03,110 --> 00:30:07,760
+But a door that makes it easy to get in
+also makes it easy to get out.
+
+445
+00:30:07,980 --> 00:30:13,080
+In 2024 and 2025, that door mostly swung
+one way.
+
+446
+00:30:13,300 --> 00:30:16,360
+In late 2026, it swings the other.
+
+447
+00:30:17,020 --> 00:30:23,389
+Two. Interest rates. The Federal Reserve
+raises rates in September, and again in
+
+448
+00:30:23,429 --> 00:30:28,360
+December. When safe savings pay more,
+riskier things look less attractive.
+
+449
+00:30:29,020 --> 00:30:35,505
+Three. A newer fear. Some people worry
+that powerful future computers, quantum
+
+450
+00:30:35,545 --> 00:30:40,690
+computers, might one day be able to break
+the cryptography that protects bitcoin.
+
+451
+00:30:40,910 --> 00:30:43,570
+Many experts say that worry is premature.
+
+452
+00:30:43,790 --> 00:30:47,408
+But in a falling market, fear doesn't wait
+for experts.
+
+453
+00:30:48,068 --> 00:30:53,098
+On the fifth of December, bitcoin touches
+close to forty-one thousand dollars.
+
+454
+00:30:53,318 --> 00:30:55,628
+Its lowest point in almost two years.
+
+455
+00:30:56,288 --> 00:31:01,008
+On the twelfth of December, it's around
+forty-seven thousand, seven hundred.
+
+456
+00:31:01,228 --> 00:31:03,108
+Down by nearly half in a year.
+
+457
+00:31:03,768 --> 00:31:05,228
+Remember the pizza.
+
+458
+00:31:05,888 --> 00:31:10,618
+Two pizzas. Four hundred and seventy-seven
+million dollars.
+
+459
+00:31:10,838 --> 00:31:13,218
+Still a lot of money for two pizzas.
+
+460
+00:31:13,438 --> 00:31:17,598
+But almost eight hundred million dollars
+less than fourteen months ago.
+
+461
+00:31:18,258 --> 00:31:23,508
+Now look at this chart. Every time bitcoin
+has fallen by more than three-quarters.
+
+462
+00:31:24,168 --> 00:31:27,498
+2011. Down more than ninety percent.
+
+463
+00:31:28,158 --> 00:31:31,968
+2013 to 2015. Down more than eighty.
+
+464
+00:31:32,628 --> 00:31:36,508
+2017 to 2018. Down eighty-four.
+
+465
+00:31:37,168 --> 00:31:41,438
+2021 to 2022. Down seventy-seven.
+
+466
+00:31:42,098 --> 00:31:46,088
+This fall, at its worst point, was about
+sixty-eight percent.
+
+467
+00:31:46,748 --> 00:31:50,858
+Every one of those times, people wrote
+bitcoin's obituary.
+
+468
+00:31:51,078 --> 00:31:54,478
+And every one of those times, so far, it
+came back.
+
+469
+00:31:55,138 --> 00:31:58,228
+Is this time different? Nobody knows.
+
+470
+00:31:58,448 --> 00:32:01,268
+Not the experts. Not the funds.
+
+471
+00:32:01,488 --> 00:32:05,868
+And not us. This is a history channel, not
+a crystal ball.
+
+472
+00:32:06,088 --> 00:32:09,358
+And nothing in this video is financial
+advice.
+
+473
+00:32:10,018 --> 00:32:14,018
+But there's one part of this story that
+hasn't changed since 2010.
+
+474
+00:32:14,678 --> 00:32:19,472
+Somewhere on that public ledger, there are
+about a million bitcoin that have never
+
+475
+00:32:19,512 --> 00:32:20,512
+moved.
+
+476
+00:32:20,738 --> 00:32:24,428
+Researchers who studied the very first
+blocks found a pattern.
+
+477
+00:32:24,648 --> 00:32:30,299
+One miner, working almost alone in those
+early months, collected around a million
+
+478
+00:32:30,339 --> 00:32:33,568
+coins. Most people believe it was Satoshi.
+
+479
+00:32:33,788 --> 00:32:35,328
+Nobody can prove it.
+
+480
+00:32:35,988 --> 00:32:38,698
+Not one of those coins has ever been
+spent.
+
+481
+00:32:38,918 --> 00:32:42,758
+Not at a thousand dollars. Not at twenty
+thousand.
+
+482
+00:32:42,978 --> 00:32:45,628
+Not at a hundred and twenty-six thousand.
+
+483
+00:32:46,288 --> 00:32:50,208
+Whoever controls them could be one of the
+richest people on Earth.
+
+484
+00:32:50,428 --> 00:32:53,868
+If they're still alive. If they still have
+the keys.
+
+485
+00:32:54,528 --> 00:32:56,148
+They've never said a word.
+
+486
+00:32:56,808 --> 00:32:58,568
+Now go back to the beginning.
+
+487
+00:32:58,788 --> 00:33:02,568
+January 2009. The genesis block.
+
+488
+00:33:02,788 --> 00:33:05,278
+The headline Satoshi hid inside it.
+
+489
+00:33:05,938 --> 00:33:09,268
+"Chancellor on brink of second bailout for
+banks."
+
+490
+00:33:09,928 --> 00:33:13,486
+A coin invented because nobody trusted the
+banks.
+
+491
+00:33:13,706 --> 00:33:17,346
+Now sold by Wall Street. Held in pension
+funds.
+
+492
+00:33:17,566 --> 00:33:19,696
+And kept in a government reserve.
+
+493
+00:33:20,356 --> 00:33:23,676
+Currency. Bubble. Revolution.
+
+494
+00:33:23,896 --> 00:33:25,626
+It's been called all three.
+
+495
+00:33:26,286 --> 00:33:31,703
+And in a house in Florida, a man who once
+paid ten thousand bitcoin for two pizzas
+
+496
+00:33:31,743 --> 00:33:33,946
+still says he doesn't regret it.
+
+497
+00:33:34,606 --> 00:33:36,066
+Remember the pizza.
+
+498
+00:33:36,366 --> 00:33:42,131
+Was bitcoin a bubble? Every bubble in
+history follows the same five stages.
+
+499
+00:33:42,351 --> 00:33:48,587
+Click here for the ENTIRE history of stock
+market bubbles, from tulips to AI, and see
+
+500
+00:33:48,627 --> 00:33:51,411
+if you can spot which stage bitcoin is in.
+
+501
+00:33:52,071 --> 00:33:55,791
+And in the comments: currency, bubble, or
+digital gold?
+
+502
+00:33:56,011 --> 00:33:57,011
+One word.
+

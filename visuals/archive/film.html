@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>talking archive film</title>
+<style>html,body{margin:0;background:#111}canvas{width:100vw;height:auto;display:block}</style></head>
+<body><canvas id="cv"></canvas>
+<script src="topo/topojson-client.min.js"></script>
+<script src="world.js"></script>
+<script src="core.js"></script>
+<script src="ta.js"></script>
+<script src="shotlib.js"></script>
+<script>
+const Q = new URLSearchParams(location.search), VID = Q.get('v') || 'gold', CAP = Q.has('cap');
+document.write(`<script src="${VID}/shots.js"><\/script>`);
+</script>
+<script>
+// ---------- resolve phrase anchors to times
+let A, TL = [], SNAP;
+const norm = s => s.toLowerCase().replace(/[’]/g, "'").replace(/[—–…-]/g, ' ').split(/\s+/).map(w => w.replace(/[^a-z0-9']/g, '')).filter(Boolean);
+function findWord(phrase, from) {
+  const ph = norm(phrase), Wd = A.words;
+  for (let i = from; i <= Wd.length - ph.length; i++) { let ok = true; for (let k = 0; k < ph.length; k++) if (Wd[i + k].w !== ph[k]) { ok = false; break; } if (ok) return i; }
+  return -1;
+}
+function findUnit(text, fromTime) { const U = A.units; for (let i = 0; i < U.length; i++) if (U[i].s >= fromTime - .01 && ['card', 'sting', 'mark'].includes(U[i].kind) && U[i].text.toUpperCase().includes(text.toUpperCase())) return i; return -1; }
+function buildTL() {
+  let wc = 0, tc = 0; const errs = [];
+  for (const sh of SHOTS) {
+    let s, wi;
+    if (sh.at.startsWith('[')) { const ui = findUnit(sh.at.slice(1), tc); if (ui < 0) { errs.push('unit ' + sh.at); continue; } const u = A.units[ui]; s = u.s; wi = u.w0; }
+    else { wi = findWord(sh.at, wc); if (wi < 0) { errs.push('phrase ' + sh.at); continue; } s = A.words[wi].s - (sh.lead ?? .2); }
+    if (sh.delay) s += sh.delay;
+    TL.push({ sh, s: Math.max(0, s), wi }); wc = wi; tc = s;
+  }
+  TL.forEach((e, i) => { e.e = i < TL.length - 1 ? TL[i + 1].s : A.duration; e.d = e.e - e.s; e.cues = {};
+    const C = e.sh.cues || {}; for (const k in C) { const j = findWord(C[k], e.wi); e.cues[k] = j < 0 ? undefined : A.words[j].s - e.s; if (j < 0) errs.push(`cue ${k}:${C[k]}`); }
+    e.lines = A.units.filter(u => u.kind === 'line' && u.s >= e.s - .01 && u.s < e.e).map(u => ({ who: u.who, text: u.text, s: u.s - e.s, e: u.e - e.s })); });
+  for (const L of (window.LOOPS || [])) { const a = findWord(L.from, 0), b = findWord(L.to, Math.max(0, a)); L.s = a < 0 ? 1e9 : A.words[a].s; L.e = b < 0 ? 1e9 : A.words[b].s; if (a < 0 || b < 0) errs.push('loop ' + L.text); }
+  window.ERRS = errs; if (errs.length) console.error('ANCHOR ERRORS', errs.join(' | '));
+}
+// ---------- sound-effect cues (format of the cinematic-film skill's build_sfx.py); gains stay low: felt, not noticed
+window.sfxCues = () => {
+  const C = [], at = (ph, from, s0) => { if (typeof ph === 'number') return s0 + ph; if (typeof ph !== 'string') return null; const j = findWord(ph, from); return j < 0 ? null : A.words[j].s; };
+  const add = (type, t, gain, dur) => { if (t != null && t >= 0) C.push(dur ? { type, t: +t.toFixed(3), gain, dur } : { type, t: +t.toFixed(3), gain }); };
+  TL.forEach((e, i) => { const sh = e.sh, s = e.s, ty = sh.type;
+    if (ty === 'card') { add('riser', s - 1.25, .3, 1.2); add('impact', s + .1, .45); }
+    else if (ty === 'title') add('boom', s + .15, .5);
+    else if (ty === 'big' || ty === 'question') add('impact', s + .25, .28);
+    else if (ty === 'number') add('ticks', s + .15, .28);
+    else if (ty === 'doc') add('slide', s + .05, .22);
+    else if (ty === 'object') add('pop', s + .2, .22);
+    else if (ty === 'map') add('whoosh', s + .05, .22);
+    else if (ty === 'chart') add('pencil', s + .5, .16, 1.6);
+    else if (ty === 'ticker') add('click', s + .1, .22);
+    else if (ty === 'endscreen') add('riser', s - 1.25, .25, 1.2);
+    if (ty === 'montage') Object.values(e.cues).forEach(c => c != null && add('click', s + c, .22));
+    if (sh.stamp) add('stamp', sh.stampAt != null ? at(sh.stampAt, e.wi, s) : s + 1, .45);
+    (sh.circles || []).forEach(c => add('pencil', c.at != null ? at(c.at, e.wi, s) : s + 1, .18, 1.1));
+    (e.lines || []).forEach(l => add('pop', s + l.s, .1));
+  });
+  for (const L of (window.LOOPS || [])) if (L.s < 1e8) add('click', L.s, .18);
+  C.sort((a, b) => a.t - b.t);
+  return { duration: A.duration, cues: C, room_tone: [[0, A.duration]] };
+};
+// ---------- render
+function shotAt(t) { let lo = 0, hi = TL.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (TL[m].s <= t) lo = m; else hi = m - 1; } return lo; }
+function drawShot(i, t, f) {
+  const e = TL[i], lt = t - e.s, sh = e.sh;
+  X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over'; X.filter = 'none';
+  X.save(); const fn = SHOT[sh.type]; if (!fn) { look('black', f); placeholder('shot type ' + sh.type); } else fn(lt, e.d, sh, { f, seed: i + 1, lines: e.lines, cue: k => e.cues[k] }); X.restore();
+  if (sh.badge) meterBadge(sh.badge, lt);
+}
+const XF = .4;
+function render(f) {
+  if (X.reset) X.reset(); performanceFrame = f;
+  const t = f / FPS, i = shotAt(t), e = TL[i];
+  if (i > 0 && t - e.s < XF && !e.sh.cut) { // dissolve from the previous shot
+    drawShot(i - 1, t, f); SNAP.getContext('2d').drawImage(cv, 0, 0);
+    drawShot(i, t, f); X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1 - (t - e.s) / XF; X.drawImage(SNAP, 0, 0); X.globalAlpha = 1;
+  } else drawShot(i, t, f);
+  X.setTransform(1, 0, 0, 1, 0, 0);
+  for (const L of (window.LOOPS || [])) if (t >= L.s && t < L.e && !['card', 'title', 'sketch', 'endscreen'].includes(e.sh.type)) loopBadge(L, t - L.s);
+  if (window.OPTS && OPTS.footer && !['card', 'title'].includes(e.sh.type)) txt(OPTS.footer, W - 40, H - 22, F.mono(20), 'rgba(120,110,100,.75)', 'right');
+  finish(['card', 'title', 'endscreen', 'ticker'].includes(e.sh.type) ? 'black' : 'paper', f);
+  if (CAP) { const u = A.units.find(u => (u.kind === 'narr' || u.kind === 'line') && t >= u.s && t <= u.e + .4); X.fillStyle = 'rgba(0,0,0,.62)'; X.fillRect(0, H - 92, W, 92);
+    txt(`${fmtT(t)}  #${i} ${e.sh.type}`, 20, H - 56, F.mono(20, 1), '#9f9', 'left'); if (u) { const s = (u.who ? u.name + ': ' : '') + u.text; const w = wrap(s, F.mono(22), 1500); w.slice(0, 2).forEach((l, k) => txt(l, 360, H - 58 + k * 28, F.mono(22), '#fff', 'left')); } }
+}
+const fmtT = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+// ---------- preload only what the shot list uses
+function refs(o, out) { if (typeof o === 'string') { if (o.startsWith('@')) out.add(o); } else if (o && typeof o === 'object') for (const k in o) refs(o[k], out); return out; }
+(async () => {
+  const fonts = [['Fraunces', 'Fraunces.ttf', { weight: '100 900' }], ['PlexMono', 'PlexMono.ttf', { weight: '400' }], ['PlexMono', 'PlexMono-Bold.ttf', { weight: '700' }], ['SpecialElite', 'SpecialElite.ttf'], ['Caveat', 'Caveat.ttf', { weight: '400 700' }], ['OldStandard', 'OldStandard-Bold.ttf']];
+  for (const [n, file, d] of fonts) { const ff = new FontFace(n, `url(fonts/${file})`, d || {}); await ff.load(); document.fonts.add(ff); }
+  bakeAll(); SNAP = mk(W, H);
+  Object.assign(IDX, await (await fetch('index.json')).json());
+  A = await (await fetch(`${VID}/${Q.get('align') || 'align'}.json`)).json();
+  const need = refs([SHOTS, window.LOOPS || []], new Set()), list = {};
+  for (const r of need) { const k = r.slice(1); if (IDX.files[k]) list[r] = IDX.files[k]; const lk = lkey(r); if (IDX.layers[lk]) { list['@L/' + lk + '_fg'] = `layers/${lk}_fg.png`; list['@L/' + lk + '_bg'] = `layers/${lk}_bg.jpg`; } }
+  for (const sh of SHOTS) for (const side of ['left', 'right']) { const pp = sh[side] && sh[side].puppet; if (pp && IDX.puppets[pp]) { list['@P/' + pp + '_head'] = `puppets/${pp}_head.png`; list['@P/' + pp + '_jaw'] = `puppets/${pp}_jaw.png`; } }
+  const missing = [...need].filter(r => !IDX.files[r.slice(1)]); window.MISSING = missing; if (missing.length) console.error('MISSING ASSETS', missing.join(' '));
+  await Promise.all(Object.entries(list).map(([k, src]) => new Promise(ok => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => { console.error('img fail ' + src); ok(); }; i.src = src; })));
+  for (const k in IMG) if (k.startsWith('@P/') && k.endsWith('_head')) IMG[k + 'O'] = outlined(IMG[k], 7);
+  await loadLand(); buildTL();
+  window.NF = Math.ceil(A.duration * FPS); window.TLX = TL.map(e => ({ s: e.s, d: e.d, type: e.sh.type, at: e.sh.at })); window.READY = true;
+  if (!Q.has('render')) { const s0 = performance.now(), off = +(Q.get('t') || 0); const loop = () => { render(Math.floor(((performance.now() - s0) / 1000 + off) * FPS) % NF); requestAnimationFrame(loop); }; loop(); }
+})();
+</script></body></html>

@@ -1,0 +1,38 @@
+# Bitcoin (video 5): slug | File:Title | kind
+lehman_day|File:Lehman Brothers-20080915.jpg|h
+lehman_ts|File:Lehman Brothers Times Square by David Shankbone.jpg|h
+whitepaper|File:Bitcoin white paper.png|d
+genesis|File:Bitcoin-Genesis-block.jpg|d
+satoshi_statue|File:Satoshi Nakamoto Statue in Lugano 001.jpg|h
+yap_stone|File:Rai stone from Yap currency.jpg|h
+yap_1903|File:Stone Money of Uap, 1903, Jayne, String Figures, p.160.jpg|d
+yap_village|File:Malal of Yorlap Kanifay Yap islands.jpg|p
+yap_1883|File:HH1883 pg125 Hafen von Jap.jpg|d
+yap_1932|File:Stone Money of Yap in 1932.png|h
+finney_tweet|File:First tweet about bitcoin.png|d
+finney|File:Hal Finney doing math.jpg|h
+pizza_day|File:Bitcoin Pizza Day Papa John’s Atlantic Ave Jacksonville FL.jpg|h
+usb_miner|File:Bitcoin USB miners.jpg|o
+mining_rig|File:AustrianBitCoinMiningRig.jpg|h
+mining_farm|File:Bitcoin mining farm.jpg|h
+hut8_aerial|File:Hut 8 Medicine Hat aerial 1.jpg|h
+antminer|File:Antminer ASIC Miner.jpeg|o
+silk_seized|File:Silk Road Seized.jpg|d
+ulbricht_laptop|File:November 2020 Ross William Ulbricht's Laptop (50586804768).jpg|h
+glen_park_lib|File:Glen Park Branch Library (27459485380).jpg|h
+gox_chart|File:Mt Gox exchange, Bitcoin vs USD for 2010-10-01 to 2011-06-06.png|d
+shibuya|File:Shibuya Crossing, Tokyo (13001951595).jpg|h
+laiki_notice|File:Laiki Bank closure notice, Finchley, London, 2013..JPG|h
+laiki_nicosia|File:Laiki bank skysciper in Nicosia Republic of Cyprus.jpg|h
+cbot|File:20120929 Chicago Board of Trade Building.JPG|h
+covid_nyc|File:Social Distancing New York City Subway.jpg|h
+eccles|File:Eagle statue - Eccles Building.jpg|h
+tesla3|File:2019 Tesla Model 3 Long Range AWD.jpg|o
+shiba|File:A Shiba Inu head.jpg|o
+shiba2|File:2020-09-22 a Shiba Inu barking.jpg|h
+zonte_atm|File:Personas Cajero Bitcoin El Zonte, El Salvador.jpg|h
+btc_atm|File:Bitcoin ATM in South Africa.jpg|h
+courthouses|File:Courthouses on Foley Square.jpg|h
+quantum|File:IBM Quantum Computer Demo at ITUWTSA 2024, Delhi.jpg|h
+btc_pos|File:Bitcoin Point Of Sale.jpg|h
+paper_wallet|File:A paper printable Bitcoin wallet consisting of one bitcoin address for receiving and the corresponding private key for spending.png|d

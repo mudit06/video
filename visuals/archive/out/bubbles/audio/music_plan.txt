@@ -1,0 +1,14 @@
+0:00  dramatic      dramatic 1.mp3
+2:10  calm          calm 1.mp3
+3:00  bright        bright 1.mp3 + bright 3.mp3
+5:54  dark          dark 2.mp3
+9:14  calm          calm 2.mp3
+12:56  inspirational inspirational 1.mp3
+15:22  dramatic      dramatic 2.mp3
+20:09  bright        bright 1.mp3
+22:02  calm          calm 1.mp3
+24:16  bright        bright 3.mp3
+27:14  dark          dark 2.mp3
+28:25  dramatic      dramatic 1.mp3
+31:46  inspirational inspirational 3.mp3
+32:38  calm          calm 2.mp3

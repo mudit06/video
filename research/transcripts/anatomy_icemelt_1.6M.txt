@@ -1,0 +1,224 @@
+https://youtu.be/ByCXMrnK18o  [en]
+[00:00] If all the ice on Earth melted, how high would the sea
+[00:03] rise?
+[00:04] You've probably heard a number.
+[00:06] Seventy metres.
+[00:07] Eighty.
+[00:07] Two hundred and sixteen feet.
+[00:10] And on every map you've seen, the water simply goes up by
+[00:13] that much, everywhere, like a bathtub.
+[00:17] I wanted to check that.
+[00:18] So I took the real thickness of every ice sheet, measured from
+[00:21] radar and satellites, the real shape of the land and the sea
+[00:25] floor, and computed what happens when all of it turns into water.
+[00:29] The answer isn't seventy metres.
+[00:32] It isn't eighty.
+[00:33] And it isn't the same everywhere.
+[00:35] Some coasts would get about fifty metres.
+[00:38] Others almost seventy-five.
+[00:40] And the places that get the most are the ones farthest from
+[00:42] the ice.
+[00:44] Almost all of the world's land ice sits in two places.
+[00:47] Antarctica holds about twenty-seven million cubic kilometres of it, in places almost
+[00:52] five kilometres thick.
+[00:54] Greenland holds about three million.
+[00:56] How do we know what's under it?
+[00:58] For decades, aircraft have flown back and forth over the ice with
+[01:02] radar that sees through it to the rock below.
+[01:05] Between the flight lines, the gaps are filled in with physics: ice
+[01:09] flows like a very slow river, and from how fast it moves
+[01:12] at the surface, measured by satellites, you can work out how thick
+[01:15] it has to be.
+[01:17] That's how the maps I'm using were made.
+[01:19] But not all of that ice would raise the sea.
+[01:22] Almost half of Antarctica's ice sheet rests on rock that is already
+[01:25] below sea level.
+[01:27] That ice is partly holding up the ocean already.
+[01:30] When it melts, seawater simply flows in to take its place.
+[01:34] So what counts is only the ice above that level.
+[01:37] I measured it on the newest maps of the bed, from NASA's
+[01:40] BedMachine project.
+[01:42] Antarctica: fifty-six and a half metres of sea level.
+[01:45] Greenland: seven.
+[01:47] All the mountain glaciers of the world together: about a third of
+[01:50] a metre.
+[01:51] That's about sixty-four metres.
+[01:54] The UN climate panel's best estimate is sixty-five and a half, with
+[01:58] an uncertainty of almost two.
+[02:00] My number is a little lower because I used a newer version
+[02:03] of the Antarctic map and subtracted Greenland's ice below sea level too.
+[02:07] And the famous eighty metres?
+[02:09] It comes from an old table that added up all of Antarctica's
+[02:12] ice, including the ice that sits below sea level and can't raise
+[02:16] anything.
+[02:17] But sixty-five metres is still not the answer, because of how that
+[02:21] number is defined.
+[02:22] It assumes the ocean keeps its present size.
+[02:26] It doesn't.
+[02:26] As the water rises, it spreads onto land: the coastal plains, the
+[02:31] river valleys, the deltas.
+[02:33] And the deep hollows in the rock of Antarctica that the ice
+[02:36] used to fill become sea as well.
+[02:39] The ocean gets about six percent wider, and the same water spread
+[02:43] over a wider ocean stands lower.
+[02:45] On the real relief, the average rise comes out at about sixty-one
+[02:49] metres.
+[02:50] Not seventy.
+[02:51] Not eighty.
+[02:53] There's another effect that pulls the number down.
+[02:55] Sixty metres of water is a lot of weight.
+[02:58] Spread over the whole ocean, it presses on the sea floor, and
+[03:01] the rock underneath is not perfectly rigid.
+[03:04] Over thousands of years the floor slowly sinks, and the sea surface
+[03:08] sinks with it.
+[03:09] How much is still an open question.
+[03:12] One study, using the simplest model of the rock, got a rise
+[03:15] of only forty-four metres, and its authors warn that this simple model
+[03:19] isn't the whole story.
+[03:21] So the real average is somewhere below sixty-one metres.
+[03:24] I didn't compute this part myself, so I'll keep it as what
+[03:27] it is: a range.
+[03:29] And now the part that the bathtub maps miss completely.
+[03:33] An ice sheet is so heavy that its gravity pulls the ocean
+[03:36] towards it.
+[03:37] Today the sea around Antarctica and Greenland is piled up a little
+[03:41] higher than it would be without them.
+[03:43] Melt the ice, and that pull disappears.
+[03:46] The water near the ice falls back, and flows away to the
+[03:49] other side of the planet.
+[03:51] I solved this on a sphere: removed the ice, let the new
+[03:54] water redistribute itself under its own gravity, and kept the total amount
+[03:58] of water exactly the same.
+[04:01] Here's the result.
+[04:02] Close to Antarctica the sea would actually fall.
+[04:05] Near Greenland, in Nuuk, it rises only about fifty-one metres.
+[04:10] In Ushuaia, at the tip of South America, about fifty.
+[04:14] But far from the ice, the water piles up.
+[04:17] London gets about sixty-six metres.
+[04:20] New York about sixty-eight.
+[04:22] Miami seventy-one.
+[04:23] Tokyo seventy-one.
+[04:25] Honolulu, in the middle of the Pacific, about seventy-four.
+[04:29] So the coasts that would suffer most from melting polar ice are
+[04:32] the ones farthest from the poles.
+[04:34] One honest limit: this calculation treats the Earth as rigid.
+[04:39] The real Earth bends, and it also changes how it spins.
+[04:43] Those effects matter most close to the ice.
+[04:46] Far away, where most people live, the pattern stays.
+[04:49] Now let's flood the real map with those local numbers.
+[04:53] And only where the sea can actually reach, more on that in
+[04:56] a moment.
+[04:57] About thirteen million square kilometres of land go under.
+[05:01] That's a tenth of all the land outside Antarctica and Greenland, more
+[05:04] than all of Europe.
+[05:06] And it's more than you'd get with an even rise, because the
+[05:09] water rises highest exactly where the big lowlands are, in East Asia
+[05:13] and North America.
+[05:14] The Netherlands: ninety-eight percent of its land.
+[05:18] Bangladesh: ninety-two.
+[05:20] Denmark: ninety.
+[05:22] Florida: ninety-eight.
+[05:24] Even Britain loses almost a third of its land.
+[05:27] For cities, I looked at each one up close, on a surface
+[05:30] map with a ninety-metre grid, and measured how much of its built-up
+[05:34] area ends up below the new sea.
+[05:37] Shanghai, Bangkok, Amsterdam, Buenos Aires: all of it.
+[05:41] New York: ninety-four percent.
+[05:44] Beijing: ninety-three.
+[05:45] London: eighty-six.
+[05:47] Tokyo: eighty-five.
+[05:49] Hong Kong: seventy-eight.
+[05:51] Paris: about half, because the sea comes up the valley of the
+[05:54] Seine.
+[05:55] Istanbul, on its hills, about a third.
+[05:58] Of the world's capital cities, almost half end up mostly under water.
+[06:03] And people.
+[06:04] On the land that floods, today, live about two point eight billion
+[06:08] people.
+[06:09] More than one in three people on Earth.
+[06:12] China alone: six hundred and fifty million.
+[06:15] India: four hundred million.
+[06:17] Bangladesh: almost everyone.
+[06:19] The new coastline doesn't just move inland a little.
+[06:22] In some places the sea goes a very long way.
+[06:26] Manaus, in the middle of the Amazon rainforest, is a thousand kilometres
+[06:30] from the nearest sea today.
+[06:32] It would become a port on an inland sea that fills the
+[06:35] whole lower Amazon basin.
+[06:37] The sea would follow the Yangtze six hundred kilometres inland to Wuhan,
+[06:41] and the Ganges almost five hundred to Patna.
+[06:45] Berlin, Hamburg and most of the North German plain would be under
+[06:48] the sea.
+[06:49] The Persian Gulf would reach Baghdad.
+[06:52] And in Siberia, the sea would spread across one of the flattest
+[06:55] places on Earth, the West Siberian plain, as far as Tobolsk, nine
+[07:00] hundred kilometres from today's coast.
+[07:02] Some cities you might expect to lose stay dry.
+[07:05] Moscow, Warsaw, Budapest and Kyiv all sit high enough.
+[07:10] Memphis, on the Mississippi, ends up right on the new shore.
+[07:14] Most maps of this scenario get something else wrong.
+[07:17] They flood every place that's lower than the new sea.
+[07:20] But water has to get there.
+[07:22] Death Valley is eighty-six metres below sea level today.
+[07:26] The new sea would stand about a hundred and fifty metres above
+[07:29] its floor, and it would stay perfectly dry: there are mountains all
+[07:33] around it.
+[07:34] The Caspian is the opposite.
+[07:36] Its surface is already below sea level, and it's cut off from
+[07:39] the ocean by a low gap between the Black Sea and the
+[07:42] Caspian, the Kuma–Manych depression.
+[07:45] Its lowest point is only twenty-seven metres high.
+[07:48] The sea would pour through it, the Caspian would join the world
+[07:51] ocean, and Baku, whose seafront already lies below sea level, would be
+[07:56] under it.
+[07:57] Then there are the places right on the edge.
+[07:59] The Dead Sea connects to the Mediterranean through a valley whose lowest
+[08:03] point is about sixty-one metres high.
+[08:06] The sea there would rise about sixty-five.
+[08:08] It would spill over by less than five metres.
+[08:11] Egypt's Qattara depression has a rim at about sixty-eight metres; the sea
+[08:16] would stop less than three metres short of it.
+[08:19] Differences that small are within the uncertainty of the whole calculation.
+[08:23] That's exactly the kind of answer a bathtub map can't give you.
+[08:27] What about Antarctica itself?
+[08:29] Take the ice away and look at the rock underneath, and it
+[08:32] isn't one continent.
+[08:34] West Antarctica is a scatter of islands.
+[08:37] Some of the bed lies more than three kilometres below sea level.
+[08:40] But that's not how it would stay.
+[08:42] The ice has been pressing the rock down for millions of years.
+[08:46] Without that weight, the land slowly rises again, by up to almost
+[08:50] a kilometre, over many thousands of years.
+[08:53] In the end, most of East Antarctica would stand above the sea,
+[08:57] and much of West Antarctica would remain a sea of islands.
+[09:01] So how close are we to this?
+[09:03] The sea has risen about twenty centimetres since 1900.
+[09:07] Right now it's rising by almost five millimetres a year, and that
+[09:11] rate has roughly doubled since the 1990s.
+[09:15] Greenland and Antarctica together are losing a few hundred billion tonnes of
+[09:19] ice every year.
+[09:20] At that pace, sixty metres would take more than ten thousand years.
+[09:25] The ice won't all melt in our lifetimes, or in anyone's for
+[09:28] a very long time.
+[09:30] But the ice sheets respond to how warm the world gets, and
+[09:33] they keep responding long after the warming stops.
+[09:36] The UN climate panel estimates that two degrees of warming commits us
+[09:40] to a few metres of rise over the next two thousand years,
+[09:43] and more over ten thousand.
+[09:46] Losing all the ice would take a world seven to thirteen degrees
+[09:49] warmer than before industry.
+[09:51] The last time Earth had almost no ice was about fifty million
+[09:55] years ago, and the sea stood about seventy metres higher than today.
+[10:00] Part of that was warm water expanding, not melted ice.
+[10:03] So, if all the ice melted: not eighty metres, not seventy.
+[10:08] About sixty-one on average, from about fifty next to the ice to
+[10:12] almost seventy-five on the far side of the planet.
+[10:15] A tenth of the world's land, half its capital cities, and more
+[10:19] than a third of its people.
+[10:21] Everything here was computed from real data: the measured ice, the real
+[10:25] relief of the land and the sea floor, and the physics of
+[10:28] water and gravity.
+[10:30] Where my calculation is simpler than reality, I've told you how.
+[10:33] If there's another what-if you'd like to see computed this way, tell
+[10:37] me in the comments.
+[10:38] And if you want to see the next one, subscribe.
