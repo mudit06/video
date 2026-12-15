@@ -1,0 +1,244 @@
+{
+"id": "N06",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 9,
+"s": 0.33,
+"e": 3.3,
+"para": 0,
+"text": "A few years later, France has its own revolution."
+},
+{
+"n": 5,
+"s": 3.77,
+"e": 5.51,
+"para": 0,
+"text": "And its own empty treasury."
+},
+{
+"n": 6,
+"s": 6.42,
+"e": 8.72,
+"para": 1,
+"text": "But the revolutionaries have an idea."
+},
+{
+"n": 10,
+"s": 9.19,
+"e": 12.611,
+"para": 1,
+"text": "The Catholic Church owns huge amounts of land in France."
+},
+{
+"n": 6,
+"s": 13.081,
+"e": 14.621,
+"para": 1,
+"text": "So the new government takes it."
+},
+{
+"n": 10,
+"s": 15.091,
+"e": 17.801,
+"para": 1,
+"text": "And then it issues paper notes backed by that land."
+},
+{
+"n": 3,
+"s": 18.271,
+"e": 19.821,
+"para": 1,
+"text": "They're called assignats."
+},
+{
+"n": 4,
+"s": 20.731,
+"e": 22.151,
+"para": 2,
+"text": "In theory, it's brilliant."
+},
+{
+"n": 8,
+"s": 22.621,
+"e": 24.931,
+"para": 2,
+"text": "Every note is a claim on real land."
+},
+{
+"n": 4,
+"s": 25.401,
+"e": 26.761,
+"para": 2,
+"text": "It can't lose value."
+},
+{
+"n": 2,
+"s": 27.231,
+"e": 27.871,
+"para": 2,
+"text": "Can it?"
+},
+{
+"n": 9,
+"s": 28.781,
+"e": 31.48,
+"para": 3,
+"text": "But printing is so much easier than selling land."
+},
+{
+"n": 8,
+"s": 31.95,
+"e": 33.87,
+"para": 3,
+"text": "And soon there's a war to pay for."
+},
+{
+"n": 5,
+"s": 34.34,
+"e": 35.81,
+"para": 3,
+"text": "So the presses keep running."
+},
+{
+"n": 19,
+"s": 36.72,
+"e": 43.62,
+"para": 4,
+"text": "Our video on bubbles told the story of John Law, who wrecked"
+},
+{
+"n": 5,
+"s": 44.09,
+"e": 45.59,
+"para": 4,
+"text": "France had been here before."
+},
+{
+"n": 4,
+"s": 46.06,
+"e": 47.15,
+"para": 4,
+"text": "It did it anyway."
+},
+{
+"n": 18,
+"s": 48.06,
+"e": 54.5,
+"para": 5,
+"text": "By the spring of 1795, an assignat is worth less than a tent"
+},
+{
+"n": 7,
+"s": 54.97,
+"e": 58.38,
+"para": 5,
+"text": "By early 1796, less than one percent."
+},
+{
+"n": 8,
+"s": 59.29,
+"e": 61.57,
+"para": 6,
+"text": "And the people of Paris can't afford bread."
+},
+{
+"n": 10,
+"s": 62.04,
+"e": 66.92,
+"para": 6,
+"text": "In the spring of 1795, crowds invade the National Convention"
+},
+{
+"n": 7,
+"s": 67.39,
+"e": 69.48,
+"para": 6,
+"text": "Their demand is written on their hats."
+},
+{
+"n": 1,
+"s": 69.95,
+"e": 70.55,
+"para": 6,
+"text": "\"Bread.\""
+},
+{
+"n": 6,
+"s": 71.46,
+"e": 74.989,
+"para": 7,
+"text": "The assignat is abandoned in 1796."
+},
+{
+"n": 11,
+"s": 75.459,
+"e": 79.759,
+"para": 7,
+"text": "A replacement paper money, launched to fix it, collapses eve"
+},
+{
+"n": 10,
+"s": 80.669,
+"e": 83.859,
+"para": 8,
+"text": "A few years later, a general takes power in France."
+},
+{
+"n": 2,
+"s": 84.329,
+"e": 85.729,
+"para": 8,
+"text": "Napoleon Bonaparte."
+},
+{
+"n": 23,
+"s": 86.199,
+"e": 96.149,
+"para": 8,
+"text": "According to a famous account by the historian Andrew Dickso"
+},
+{
+"n": 5,
+"s": 96.619,
+"e": 98.029,
+"para": 8,
+"text": "France goes back to metal."
+},
+{
+"n": 3,
+"s": 98.939,
+"e": 100.059,
+"para": 9,
+"text": "Remember the loaf."
+},
+{
+"n": 3,
+"s": 100.529,
+"e": 101.839,
+"para": 9,
+"text": "Three different centuries."
+},
+{
+"n": 5,
+"s": 102.309,
+"e": 104.029,
+"para": 9,
+"text": "Three different kinds of government."
+},
+{
+"n": 3,
+"s": 104.499,
+"e": 105.569,
+"para": 9,
+"text": "The same ending."
+},
+{
+"n": 8,
+"s": 106.479,
+"e": 108.309,
+"para": 10,
+"text": "Now for the most famous one of all."
+}
+]
+}

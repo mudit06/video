@@ -1,0 +1,125 @@
+{
+"id": "N14",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 2.09,
+"para": 0,
+"text": "August 1979."
+},
+{
+"n": 11,
+"s": 2.56,
+"e": 6.85,
+"para": 0,
+"text": "A new chairman takes over America's central bank, the Federa"
+},
+{
+"n": 2,
+"s": 7.32,
+"e": 8.3,
+"para": 0,
+"text": "Paul Volcker."
+},
+{
+"n": 3,
+"s": 9.21,
+"e": 10.3,
+"para": 1,
+"text": "Six foot seven."
+},
+{
+"n": 2,
+"s": 10.77,
+"e": 11.77,
+"para": 1,
+"text": "Cheap cigars."
+},
+{
+"n": 3,
+"s": 12.24,
+"e": 13.3,
+"para": 1,
+"text": "And one idea."
+},
+{
+"n": 8,
+"s": 14.21,
+"e": 16.9,
+"para": 2,
+"text": "Inflation is a problem of too much money."
+},
+{
+"n": 4,
+"s": 17.37,
+"e": 18.64,
+"para": 2,
+"text": "So make money scarce."
+},
+{
+"n": 4,
+"s": 19.11,
+"e": 20.26,
+"para": 2,
+"text": "Even if it hurts."
+},
+{
+"n": 10,
+"s": 21.17,
+"e": 25.74,
+"para": 3,
+"text": "In October 1979, the Fed changes the way it works."
+},
+{
+"n": 22,
+"s": 26.21,
+"e": 34.84,
+"para": 3,
+"text": "Instead of guiding interest rates gently, it limits the supp"
+},
+{
+"n": 5,
+"s": 35.75,
+"e": 37.18,
+"para": 4,
+"text": "It takes them very high."
+},
+{
+"n": 10,
+"s": 38.09,
+"e": 43.02,
+"para": 5,
+"text": "In March 1980, American inflation hits fourteen point eight "
+},
+{
+"n": 6,
+"s": 43.49,
+"e": 45.4,
+"para": 5,
+"text": "The highest in thirty-three years."
+},
+{
+"n": 4,
+"s": 46.31,
+"e": 47.99,
+"para": 6,
+"text": "So Volcker keeps squeezing."
+},
+{
+"n": 10,
+"s": 48.46,
+"e": 52.9,
+"para": 6,
+"text": "By 1981, the Fed's key interest rate reaches twenty percent."
+},
+{
+"n": 16,
+"s": 53.37,
+"e": 58.42,
+"para": 6,
+"text": "The rate banks charge their best customers goes even higher,"
+}
+]
+}

@@ -1,0 +1,153 @@
+{
+"id": "N15",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.11,
+"para": 0,
+"text": "It's brutal."
+},
+{
+"n": 4,
+"s": 1.58,
+"e": 3.49,
+"para": 0,
+"text": "America falls into recession."
+},
+{
+"n": 8,
+"s": 3.96,
+"e": 6.92,
+"para": 0,
+"text": "Then, after a short recovery, into another one."
+},
+{
+"n": 10,
+"s": 7.39,
+"e": 12.23,
+"para": 0,
+"text": "Unemployment reaches almost eleven percent at the end of 198"
+},
+{
+"n": 4,
+"s": 13.14,
+"e": 14.61,
+"para": 1,
+"text": "And people are furious."
+},
+{
+"n": 16,
+"s": 15.08,
+"e": 20.827,
+"para": 1,
+"text": "Builders mail pieces of wood to the Federal Reserve, to show"
+},
+{
+"n": 15,
+"s": 21.297,
+"e": 26.115,
+"para": 1,
+"text": "Car dealers send the keys of cars they can't sell, some of t"
+},
+{
+"n": 11,
+"s": 26.585,
+"e": 30.475,
+"para": 1,
+"text": "Farmers, crushed by their loans, drive their tractors to the"
+},
+{
+"n": 3,
+"s": 31.385,
+"e": 32.765,
+"para": 2,
+"text": "Volcker doesn't move."
+},
+{
+"n": 3,
+"s": 33.675,
+"e": 34.525,
+"para": 3,
+"text": "And it works."
+},
+{
+"n": 9,
+"s": 34.995,
+"e": 39.085,
+"para": 3,
+"text": "By 1983, inflation is down to around three percent."
+},
+{
+"n": 8,
+"s": 39.995,
+"e": 42.745,
+"para": 4,
+"text": "It cost two recessions and millions of jobs."
+},
+{
+"n": 15,
+"s": 43.215,
+"e": 49.475,
+"para": 4,
+"text": "But for the next forty years, inflation in America, Britain "
+},
+{
+"n": 5,
+"s": 49.945,
+"e": 51.615,
+"para": 4,
+"text": "Central banks learn the lesson."
+},
+{
+"n": 2,
+"s": 52.085,
+"e": 53.205,
+"para": 4,
+"text": "Be independent."
+},
+{
+"n": 2,
+"s": 53.675,
+"e": 54.495,
+"para": 4,
+"text": "Act early."
+},
+{
+"n": 7,
+"s": 54.965,
+"e": 56.795,
+"para": 4,
+"text": "And tell people what you're aiming for."
+},
+{
+"n": 11,
+"s": 57.705,
+"e": 60.585,
+"para": 5,
+"text": "That's where the two percent target in your wallet comes fro"
+},
+{
+"n": 3,
+"s": 61.495,
+"e": 62.615,
+"para": 6,
+"text": "Remember the loaf."
+},
+{
+"n": 9,
+"s": 63.085,
+"e": 66.294,
+"para": 6,
+"text": "For a generation, its price barely makes the news."
+},
+{
+"n": 3,
+"s": 67.204,
+"e": 68.294,
+"para": 7,
+"text": "But not everywhere."
+}
+]
+}

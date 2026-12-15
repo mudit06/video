@@ -1,0 +1,279 @@
+{
+"id": "N18",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 1.7,
+"para": 0,
+"text": "Which brings us to now."
+},
+{
+"n": 15,
+"s": 2.61,
+"e": 9.52,
+"para": 1,
+"text": "In 2026, inflation in America is still well above the Federa"
+},
+{
+"n": 13,
+"s": 9.99,
+"e": 14.35,
+"para": 1,
+"text": "In November, prices were up three point seven percent on a y"
+},
+{
+"n": 13,
+"s": 15.26,
+"e": 19.21,
+"para": 2,
+"text": "The Fed has a new chairman, Kevin Warsh, who took over in Ma"
+},
+{
+"n": 12,
+"s": 19.68,
+"e": 23.69,
+"para": 2,
+"text": "And this autumn, instead of cutting interest rates, the Fed "
+},
+{
+"n": 2,
+"s": 24.16,
+"e": 25.06,
+"para": 2,
+"text": "In September."
+},
+{
+"n": 4,
+"s": 25.53,
+"e": 26.94,
+"para": 2,
+"text": "And again in December."
+},
+{
+"n": 10,
+"s": 27.41,
+"e": 31.51,
+"para": 2,
+"text": "And its own forecasts point to more rises in 2027."
+},
+{
+"n": 1,
+"s": 32.42,
+"e": 32.92,
+"para": 3,
+"text": "Why?"
+},
+{
+"n": 33,
+"s": 33.39,
+"e": 45.75,
+"para": 3,
+"text": "Supporters of the rises say inflation has been above target "
+},
+{
+"n": 33,
+"s": 46.66,
+"e": 60.41,
+"para": 4,
+"text": "Critics say higher rates make mortgages and loans more expen"
+},
+{
+"n": 10,
+"s": 61.32,
+"e": 65.06,
+"para": 5,
+"text": "Both sides are arguing about the same thing Volcker faced."
+},
+{
+"n": 14,
+"s": 65.53,
+"e": 69.88,
+"para": 5,
+"text": "How much pain is worth paying now, to protect the value of m"
+},
+{
+"n": 6,
+"s": 70.79,
+"e": 72.974,
+"para": 6,
+"text": "Nobody knows how this chapter ends."
+},
+{
+"n": 8,
+"s": 73.444,
+"e": 75.954,
+"para": 6,
+"text": "This is a history channel, not a forecast."
+},
+{
+"n": 4,
+"s": 76.864,
+"e": 78.024,
+"para": 7,
+"text": "But here's the loaf."
+},
+{
+"n": 14,
+"s": 78.494,
+"e": 83.274,
+"para": 7,
+"text": "Today, in America, a pound of white bread costs about a doll"
+},
+{
+"n": 7,
+"s": 83.744,
+"e": 86.624,
+"para": 7,
+"text": "In 1980, it was about fifty cents."
+},
+{
+"n": 2,
+"s": 87.534,
+"e": 88.364,
+"para": 8,
+"text": "Same bread."
+},
+{
+"n": 2,
+"s": 88.834,
+"e": 89.774,
+"para": 8,
+"text": "Different money."
+},
+{
+"n": 5,
+"s": 90.684,
+"e": 91.984,
+"para": 9,
+"text": "Go back to the basket."
+},
+{
+"n": 2,
+"s": 92.454,
+"e": 94.214,
+"para": 9,
+"text": "Berlin, 1923."
+},
+{
+"n": 18,
+"s": 95.124,
+"e": 101.111,
+"para": 10,
+"text": "Whether or not that story really happened, people have kept "
+},
+{
+"n": 5,
+"s": 101.581,
+"e": 103.151,
+"para": 10,
+"text": "Because it says something true."
+},
+{
+"n": 8,
+"s": 104.061,
+"e": 106.571,
+"para": 11,
+"text": "Money only works while people believe in it."
+},
+{
+"n": 10,
+"s": 107.041,
+"e": 109.816,
+"para": 11,
+"text": "A coin, a note, a number in a bank account."
+},
+{
+"n": 13,
+"s": 110.286,
+"e": 114.556,
+"para": 11,
+"text": "It's a promise that tomorrow, it'll still buy roughly what i"
+},
+{
+"n": 9,
+"s": 115.466,
+"e": 118.726,
+"para": 12,
+"text": "Diocletian tried to keep the promise with a law."
+},
+{
+"n": 5,
+"s": 119.196,
+"e": 120.966,
+"para": 12,
+"text": "Congress printed it into nothing."
+},
+{
+"n": 8,
+"s": 121.436,
+"e": 124.326,
+"para": 12,
+"text": "France backed it with land, then printed anyway."
+},
+{
+"n": 13,
+"s": 124.796,
+"e": 129.516,
+"para": 12,
+"text": "Germany and Hungary learned what happens when the promise br"
+},
+{
+"n": 10,
+"s": 129.986,
+"e": 132.426,
+"para": 12,
+"text": "And Volcker showed what it costs to win it back."
+},
+{
+"n": 7,
+"s": 133.336,
+"e": 135.916,
+"para": 13,
+"text": "Inflation is how a promise slowly breaks."
+},
+{
+"n": 8,
+"s": 136.386,
+"e": 138.286,
+"para": 13,
+"text": "And, once in a while, all at once."
+},
+{
+"n": 11,
+"s": 139.196,
+"e": 142.576,
+"para": 14,
+"text": "The money in your wallet is still designed to lose value."
+},
+{
+"n": 1,
+"s": 143.046,
+"e": 143.716,
+"para": 14,
+"text": "Slowly."
+},
+{
+"n": 2,
+"s": 144.186,
+"e": 145.066,
+"para": 14,
+"text": "On purpose."
+},
+{
+"n": 7,
+"s": 145.976,
+"e": 148.276,
+"para": 15,
+"text": "The question is only ever how fast."
+},
+{
+"n": 3,
+"s": 149.186,
+"e": 150.306,
+"para": 16,
+"text": "Remember the loaf."
+}
+]
+}

@@ -1,0 +1,20 @@
+{
+"id": "L13",
+"voice": "bm_lewis",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.16,
+"para": 0,
+"text": "Give it here."
+},
+{
+"n": 1,
+"s": 1.63,
+"e": 2.15,
+"para": 0,
+"text": "Quick."
+}
+]
+}

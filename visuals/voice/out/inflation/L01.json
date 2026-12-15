@@ -1,0 +1,20 @@
+{
+"id": "L01",
+"voice": "bm_lewis",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.43,
+"para": 0,
+"text": "Wheat, please."
+},
+{
+"n": 6,
+"s": 1.9,
+"e": 4.62,
+"para": 0,
+"text": "The edict says a hundred denarii."
+}
+]
+}

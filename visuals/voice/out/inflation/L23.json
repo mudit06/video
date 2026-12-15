@@ -1,0 +1,20 @@
+{
+"id": "L23",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.04,
+"para": 0,
+"text": "Price gun."
+},
+{
+"n": 6,
+"s": 1.51,
+"e": 2.84,
+"para": 0,
+"text": "I've worn out two this year."
+}
+]
+}

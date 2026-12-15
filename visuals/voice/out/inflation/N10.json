@@ -1,0 +1,27 @@
+{
+"id": "N10",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 16,
+"s": 0.33,
+"e": 5.68,
+"para": 0,
+"text": "This channel tells the history of money, from the very first"
+},
+{
+"n": 10,
+"s": 6.15,
+"e": 8.96,
+"para": 0,
+"text": "If you want the rest of this one, subscribe now."
+},
+{
+"n": 13,
+"s": 9.43,
+"e": 15.63,
+"para": 0,
+"text": "Because twenty-three years later, another country will make "
+}
+]
+}

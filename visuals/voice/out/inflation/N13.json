@@ -1,0 +1,62 @@
+{
+"id": "N13",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 11,
+"s": 0.33,
+"e": 5.58,
+"para": 0,
+"text": "In Britain, inflation peaks at almost twenty-seven percent i"
+},
+{
+"n": 14,
+"s": 6.05,
+"e": 9.8,
+"para": 0,
+"text": "About a fifth of what a pound could buy, gone in a single ye"
+},
+{
+"n": 6,
+"s": 10.71,
+"e": 13.33,
+"para": 1,
+"text": "In Australia, it's about seventeen percent."
+},
+{
+"n": 6,
+"s": 14.24,
+"e": 16.23,
+"para": 2,
+"text": "In America, it comes in waves."
+},
+{
+"n": 6,
+"s": 16.7,
+"e": 18.28,
+"para": 2,
+"text": "Each one higher than the last."
+},
+{
+"n": 11,
+"s": 18.75,
+"e": 24.48,
+"para": 2,
+"text": "Over the decade from 1972 to 1982, prices more than double."
+},
+{
+"n": 15,
+"s": 25.39,
+"e": 30.36,
+"para": 3,
+"text": "By the end of the decade, Americans have almost stopped beli"
+},
+{
+"n": 11,
+"s": 31.27,
+"e": 34.97,
+"para": 4,
+"text": "Which is when someone decides to stop it, whatever it costs."
+}
+]
+}

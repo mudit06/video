@@ -1,0 +1,153 @@
+{
+"id": "N04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 3.05,
+"para": 0,
+"text": "Jump forward almost fifteen hundred years."
+},
+{
+"n": 1,
+"s": 3.52,
+"e": 5.11,
+"para": 0,
+"text": "1775."
+},
+{
+"n": 8,
+"s": 5.58,
+"e": 8.88,
+"para": 0,
+"text": "Thirteen American colonies go to war with Britain."
+},
+{
+"n": 3,
+"s": 9.79,
+"e": 10.99,
+"para": 1,
+"text": "War is expensive."
+},
+{
+"n": 8,
+"s": 11.46,
+"e": 14.15,
+"para": 1,
+"text": "And the new Continental Congress has a problem."
+},
+{
+"n": 4,
+"s": 14.62,
+"e": 15.95,
+"para": 1,
+"text": "It can't tax anyone."
+},
+{
+"n": 4,
+"s": 16.42,
+"e": 17.58,
+"para": 1,
+"text": "It has no gold."
+},
+{
+"n": 5,
+"s": 18.05,
+"e": 19.53,
+"para": 1,
+"text": "It has almost no silver."
+},
+{
+"n": 8,
+"s": 20.44,
+"e": 22.35,
+"para": 2,
+"text": "What it does have is a printing press."
+},
+{
+"n": 4,
+"s": 23.26,
+"e": 24.35,
+"para": 3,
+"text": "So it prints money."
+},
+{
+"n": 4,
+"s": 24.82,
+"e": 27.0,
+"para": 3,
+"text": "Paper dollars, called Continentals."
+},
+{
+"n": 7,
+"s": 27.47,
+"e": 30.84,
+"para": 3,
+"text": "\"Continental Currency\", printed right across the top."
+},
+{
+"n": 4,
+"s": 31.75,
+"e": 32.9,
+"para": 4,
+"text": "At first, it works."
+},
+{
+"n": 3,
+"s": 33.37,
+"e": 34.64,
+"para": 4,
+"text": "Soldiers are paid."
+},
+{
+"n": 3,
+"s": 35.11,
+"e": 36.32,
+"para": 4,
+"text": "Supplies are bought."
+},
+{
+"n": 4,
+"s": 36.79,
+"e": 38.3,
+"para": 4,
+"text": "Then Congress prints more."
+},
+{
+"n": 2,
+"s": 38.77,
+"e": 39.4,
+"para": 4,
+"text": "And more."
+},
+{
+"n": 12,
+"s": 39.87,
+"e": 44.4,
+"para": 4,
+"text": "Over five years, it issues more than two hundred million dol"
+},
+{
+"n": 9,
+"s": 44.87,
+"e": 47.01,
+"para": 4,
+"text": "And the states print their own money on top."
+},
+{
+"n": 11,
+"s": 47.92,
+"e": 51.35,
+"para": 5,
+"text": "And then, of course, the British start printing fake ones to"
+},
+{
+"n": 8,
+"s": 51.82,
+"e": 55.51,
+"para": 5,
+"text": "Counterfeit Continentals, to make the problem even worse."
+}
+]
+}

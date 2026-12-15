@@ -1,0 +1,139 @@
+{
+"id": "N08",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Look at this map."
+},
+{
+"n": 2,
+"s": 1.8,
+"e": 2.45,
+"para": 0,
+"text": "The Ruhr."
+},
+{
+"n": 4,
+"s": 2.92,
+"e": 5.03,
+"para": 0,
+"text": "Coal mines, steelworks, factories."
+},
+{
+"n": 6,
+"s": 5.5,
+"e": 7.69,
+"para": 0,
+"text": "The engine of the German economy."
+},
+{
+"n": 13,
+"s": 8.6,
+"e": 13.2,
+"para": 1,
+"text": "And the German government tells the workers there: don't wor"
+},
+{
+"n": 3,
+"s": 13.67,
+"e": 14.69,
+"para": 1,
+"text": "Go on strike."
+},
+{
+"n": 4,
+"s": 15.16,
+"e": 16.31,
+"para": 1,
+"text": "We'll keep paying you."
+},
+{
+"n": 2,
+"s": 17.22,
+"e": 17.88,
+"para": 2,
+"text": "With what?"
+},
+{
+"n": 4,
+"s": 18.35,
+"e": 19.55,
+"para": 2,
+"text": "With money it prints."
+},
+{
+"n": 11,
+"s": 20.46,
+"e": 24.21,
+"para": 3,
+"text": "That's the moment the German mark stops falling and starts c"
+},
+{
+"n": 26,
+"s": 25.12,
+"e": 35.805,
+"para": 4,
+"text": "By the autumn of 1923, the government's central bank is usin"
+},
+{
+"n": 5,
+"s": 36.275,
+"e": 37.685,
+"para": 4,
+"text": "Paper mills can't keep up."
+},
+{
+"n": 13,
+"s": 38.155,
+"e": 42.055,
+"para": 4,
+"text": "The notes are printed on one side only, to save ink and time"
+},
+{
+"n": 5,
+"s": 42.965,
+"e": 44.855,
+"para": 5,
+"text": "Prices aren't rising every year."
+},
+{
+"n": 4,
+"s": 45.325,
+"e": 46.715,
+"para": 5,
+"text": "They're rising every day."
+},
+{
+"n": 13,
+"s": 47.185,
+"e": 53.011,
+"para": 5,
+"text": "At the peak, in October 1923, prices are doubling roughly ev"
+},
+{
+"n": 6,
+"s": 53.921,
+"e": 55.741,
+"para": 6,
+"text": "Workers are paid once a day."
+},
+{
+"n": 4,
+"s": 56.211,
+"e": 57.371,
+"para": 6,
+"text": "Then twice a day."
+},
+{
+"n": 21,
+"s": 57.841,
+"e": 64.541,
+"para": 6,
+"text": "Their families wait at the factory gates to grab the money a"
+}
+]
+}

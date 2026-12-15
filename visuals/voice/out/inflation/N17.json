@@ -1,0 +1,293 @@
+{
+"id": "N17",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 11,
+"s": 0.33,
+"e": 4.77,
+"para": 0,
+"text": "For decades, people in rich countries thought high inflation"
+},
+{
+"n": 10,
+"s": 5.24,
+"e": 9.643,
+"para": 0,
+"text": "Something that happened in the 1970s, or in other countries."
+},
+{
+"n": 3,
+"s": 10.553,
+"e": 11.963,
+"para": 1,
+"text": "Then came 2020."
+},
+{
+"n": 6,
+"s": 12.873,
+"e": 14.613,
+"para": 2,
+"text": "A pandemic shuts down the world."
+},
+{
+"n": 10,
+"s": 15.083,
+"e": 19.443,
+"para": 2,
+"text": "Governments spend enormous amounts to keep people and busine"
+},
+{
+"n": 15,
+"s": 19.913,
+"e": 25.243,
+"para": 2,
+"text": "Central banks cut interest rates to almost zero and create m"
+},
+{
+"n": 4,
+"s": 26.153,
+"e": 27.563,
+"para": 3,
+"text": "Then the world reopens."
+},
+{
+"n": 7,
+"s": 28.033,
+"e": 30.363,
+"para": 3,
+"text": "Everyone wants to buy things at once."
+},
+{
+"n": 8,
+"s": 30.833,
+"e": 33.713,
+"para": 3,
+"text": "But factories, ports and shipping can't keep up."
+},
+{
+"n": 7,
+"s": 34.623,
+"e": 38.413,
+"para": 4,
+"text": "And in February 2022, Russia invades Ukraine."
+},
+{
+"n": 7,
+"s": 38.883,
+"e": 41.093,
+"para": 4,
+"text": "Gas, oil and food prices shoot up."
+},
+{
+"n": 6,
+"s": 42.003,
+"e": 44.319,
+"para": 5,
+"text": "You probably remember what happened next."
+},
+{
+"n": 8,
+"s": 44.789,
+"e": 47.289,
+"para": 5,
+"text": "Because this is the chapter you lived through."
+},
+{
+"n": 11,
+"s": 48.199,
+"e": 53.229,
+"para": 6,
+"text": "In June 2022, inflation in America hits nine point one perce"
+},
+{
+"n": 5,
+"s": 53.699,
+"e": 55.349,
+"para": 6,
+"text": "The highest in forty years."
+},
+{
+"n": 9,
+"s": 56.259,
+"e": 60.599,
+"para": 7,
+"text": "In October 2022, Britain hits eleven point one percent."
+},
+{
+"n": 11,
+"s": 61.509,
+"e": 65.499,
+"para": 8,
+"text": "In Australia, by the end of 2022, it's seven point eight."
+},
+{
+"n": 6,
+"s": 66.409,
+"e": 68.129,
+"para": 9,
+"text": "The loaf you bought every week."
+},
+{
+"n": 2,
+"s": 68.599,
+"e": 69.379,
+"para": 9,
+"text": "The petrol."
+},
+{
+"n": 3,
+"s": 69.849,
+"e": 71.179,
+"para": 9,
+"text": "The electricity bill."
+},
+{
+"n": 3,
+"s": 71.649,
+"e": 72.519,
+"para": 9,
+"text": "All at once."
+},
+{
+"n": 5,
+"s": 73.429,
+"e": 75.299,
+"para": 10,
+"text": "And remember the emperor's idea?"
+},
+{
+"n": 4,
+"s": 75.769,
+"e": 76.909,
+"para": 10,
+"text": "It came back too."
+},
+{
+"n": 11,
+"s": 77.819,
+"e": 82.709,
+"para": 11,
+"text": "Politicians in several countries debated price caps on food "
+},
+{
+"n": 18,
+"s": 83.179,
+"e": 90.194,
+"para": 11,
+"text": "Britain capped the price households paid for each unit of en"
+},
+{
+"n": 11,
+"s": 90.664,
+"e": 94.794,
+"para": 11,
+"text": "Supporters said it protected families from a shock nobody ha"
+},
+{
+"n": 9,
+"s": 95.264,
+"e": 98.274,
+"para": 11,
+"text": "Critics said it was expensive and kept demand high."
+},
+{
+"n": 9,
+"s": 99.184,
+"e": 102.044,
+"para": 12,
+"text": "But the main weapon was the one Volcker used."
+},
+{
+"n": 2,
+"s": 102.514,
+"e": 103.514,
+"para": 12,
+"text": "Interest rates."
+},
+{
+"n": 22,
+"s": 104.424,
+"e": 114.634,
+"para": 13,
+"text": "Between 2022 and 2023, the central banks of America, Britain"
+},
+{
+"n": 6,
+"s": 115.104,
+"e": 116.734,
+"para": 13,
+"text": "The Fed to above five percent."
+},
+{
+"n": 9,
+"s": 117.204,
+"e": 119.554,
+"para": 13,
+"text": "The Bank of England to five and a quarter."
+},
+{
+"n": 8,
+"s": 120.024,
+"e": 123.074,
+"para": 13,
+"text": "Australia's central bank to four point three five."
+},
+{
+"n": 2,
+"s": 123.984,
+"e": 125.124,
+"para": 14,
+"text": "Mortgages jump."
+},
+{
+"n": 3,
+"s": 125.594,
+"e": 126.894,
+"para": 14,
+"text": "House prices wobble."
+},
+{
+"n": 4,
+"s": 127.364,
+"e": 129.244,
+"para": 14,
+"text": "And slowly, inflation falls."
+},
+{
+"n": 3,
+"s": 130.154,
+"e": 131.134,
+"para": 15,
+"text": "Not to zero."
+},
+{
+"n": 5,
+"s": 131.604,
+"e": 133.234,
+"para": 15,
+"text": "Prices didn't go back down."
+},
+{
+"n": 7,
+"s": 133.704,
+"e": 135.944,
+"para": 15,
+"text": "They just stopped rising quite so fast."
+},
+{
+"n": 3,
+"s": 136.414,
+"e": 137.534,
+"para": 15,
+"text": "Remember the loaf."
+},
+{
+"n": 9,
+"s": 138.004,
+"e": 141.274,
+"para": 15,
+"text": "The money it cost in 2023 never came back."
+}
+]
+}

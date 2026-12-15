@@ -1,0 +1,237 @@
+{
+"id": "N12",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.95,
+"para": 0,
+"text": "Hyperinflation is rare."
+},
+{
+"n": 13,
+"s": 2.42,
+"e": 6.56,
+"para": 0,
+"text": "It needs a war, or a collapse, or a government that's lost c"
+},
+{
+"n": 10,
+"s": 7.47,
+"e": 10.35,
+"para": 1,
+"text": "But inflation doesn't have to be a disaster to hurt."
+},
+{
+"n": 5,
+"s": 10.82,
+"e": 12.45,
+"para": 1,
+"text": "Sometimes it just goes on."
+},
+{
+"n": 3,
+"s": 12.92,
+"e": 13.96,
+"para": 1,
+"text": "Year after year."
+},
+{
+"n": 12,
+"s": 14.43,
+"e": 19.518,
+"para": 1,
+"text": "And that's what happened to America, Britain and Australia i"
+},
+{
+"n": 4,
+"s": 20.428,
+"e": 21.888,
+"para": 2,
+"text": "It starts in Washington."
+},
+{
+"n": 21,
+"s": 22.358,
+"e": 32.068,
+"para": 2,
+"text": "On the fifteenth of August 1971, President Nixon goes on tel"
+},
+{
+"n": 15,
+"s": 32.978,
+"e": 37.948,
+"para": 3,
+"text": "Our video on gold covered half of that speech: the dollar's "
+},
+{
+"n": 5,
+"s": 38.418,
+"e": 39.788,
+"para": 3,
+"text": "The other half was this."
+},
+{
+"n": 2,
+"s": 40.258,
+"e": 41.068,
+"para": 3,
+"text": "A freeze."
+},
+{
+"n": 4,
+"s": 41.538,
+"e": 43.218,
+"para": 3,
+"text": "On wages and prices."
+},
+{
+"n": 4,
+"s": 43.688,
+"e": 45.098,
+"para": 3,
+"text": "Across the whole country."
+},
+{
+"n": 3,
+"s": 45.568,
+"e": 46.688,
+"para": 3,
+"text": "For ninety days."
+},
+{
+"n": 2,
+"s": 47.598,
+"e": 49.088,
+"para": 4,
+"text": "Remember Diocletian?"
+},
+{
+"n": 6,
+"s": 49.998,
+"e": 51.988,
+"para": 5,
+"text": "At first, the freeze is popular."
+},
+{
+"n": 2,
+"s": 52.458,
+"e": 53.758,
+"para": 5,
+"text": "Inflation slows."
+},
+{
+"n": 14,
+"s": 54.228,
+"e": 60.728,
+"para": 5,
+"text": "Then the controls are loosened, then tightened again, and in"
+},
+{
+"n": 28,
+"s": 61.198,
+"e": 70.878,
+"para": 5,
+"text": "Farmers who can't sell at the frozen price destroy baby chic"
+},
+{
+"n": 4,
+"s": 71.348,
+"e": 72.928,
+"para": 5,
+"text": "Meat counters run empty."
+},
+{
+"n": 5,
+"s": 73.838,
+"e": 75.248,
+"para": 6,
+"text": "And then the world changes."
+},
+{
+"n": 22,
+"s": 75.718,
+"e": 84.568,
+"para": 6,
+"text": "In October 1973, Arab oil producers cut off oil to the Unite"
+},
+{
+"n": 10,
+"s": 85.038,
+"e": 88.298,
+"para": 6,
+"text": "The price of oil roughly quadruples in a few months."
+},
+{
+"n": 2,
+"s": 89.208,
+"e": 90.248,
+"para": 7,
+"text": "Petrol queues."
+},
+{
+"n": 2,
+"s": 90.718,
+"e": 91.728,
+"para": 7,
+"text": "Fuel rationing."
+},
+{
+"n": 14,
+"s": 92.198,
+"e": 97.158,
+"para": 7,
+"text": "And every price that depends on oil, which is almost every p"
+},
+{
+"n": 3,
+"s": 98.068,
+"e": 99.048,
+"para": 8,
+"text": "Here's the trap."
+},
+{
+"n": 2,
+"s": 99.518,
+"e": 100.628,
+"para": 8,
+"text": "Prices rise."
+},
+{
+"n": 9,
+"s": 101.098,
+"e": 104.048,
+"para": 8,
+"text": "So workers ask for higher wages, to keep up."
+},
+{
+"n": 11,
+"s": 104.518,
+"e": 108.458,
+"para": 8,
+"text": "Companies pay them, then raise their prices to cover the cos"
+},
+{
+"n": 5,
+"s": 108.928,
+"e": 110.488,
+"para": 8,
+"text": "So workers ask for more."
+},
+{
+"n": 6,
+"s": 110.958,
+"e": 112.868,
+"para": 8,
+"text": "It's called a wage-price spiral."
+},
+{
+"n": 8,
+"s": 113.338,
+"e": 116.798,
+"para": 8,
+"text": "And once everyone expects inflation, it feeds itself."
+}
+]
+}

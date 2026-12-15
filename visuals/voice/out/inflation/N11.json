@@ -1,0 +1,195 @@
+{
+"id": "N11",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 1.0,
+"para": 0,
+"text": "Hungary."
+},
+{
+"n": 1,
+"s": 1.47,
+"e": 2.84,
+"para": 0,
+"text": "1946."
+},
+{
+"n": 9,
+"s": 3.75,
+"e": 6.989,
+"para": 1,
+"text": "The Second World War has left Budapest in ruins."
+},
+{
+"n": 2,
+"s": 7.459,
+"e": 8.759,
+"para": 1,
+"text": "Bridges destroyed."
+},
+{
+"n": 2,
+"s": 9.229,
+"e": 10.299,
+"para": 1,
+"text": "Factories stripped."
+},
+{
+"n": 12,
+"s": 10.769,
+"e": 14.849,
+"para": 1,
+"text": "And a government that, once again, pays its bills by printin"
+},
+{
+"n": 6,
+"s": 15.759,
+"e": 17.669,
+"para": 2,
+"text": "You've seen what happened in Germany."
+},
+{
+"n": 3,
+"s": 18.139,
+"e": 19.259,
+"para": 2,
+"text": "Now multiply it."
+},
+{
+"n": 12,
+"s": 20.169,
+"e": 26.374,
+"para": 3,
+"text": "In Hungary in July 1946, prices are doubling roughly every f"
+},
+{
+"n": 2,
+"s": 27.284,
+"e": 28.394,
+"para": 4,
+"text": "Fifteen hours."
+},
+{
+"n": 13,
+"s": 28.864,
+"e": 32.714,
+"para": 4,
+"text": "Go to sleep, wake up, and the price of your breakfast has do"
+},
+{
+"n": 6,
+"s": 33.624,
+"e": 36.434,
+"para": 5,
+"text": "It's the fastest inflation ever recorded."
+},
+{
+"n": 1,
+"s": 36.904,
+"e": 37.514,
+"para": 5,
+"text": "Anywhere."
+},
+{
+"n": 7,
+"s": 38.424,
+"e": 40.992,
+"para": 6,
+"text": "The government prints bigger and bigger notes."
+},
+{
+"n": 3,
+"s": 41.462,
+"e": 42.592,
+"para": 6,
+"text": "A million peng\u0151."
+},
+{
+"n": 2,
+"s": 43.062,
+"e": 43.782,
+"para": 6,
+"text": "A billion."
+},
+{
+"n": 13,
+"s": 44.252,
+"e": 49.792,
+"para": 6,
+"text": "And then the largest-denomination banknote ever actually iss"
+},
+{
+"n": 4,
+"s": 50.702,
+"e": 52.652,
+"para": 7,
+"text": "One hundred quintillion peng\u0151."
+},
+{
+"n": 6,
+"s": 53.122,
+"e": 55.122,
+"para": 7,
+"text": "A one followed by twenty zeros."
+},
+{
+"n": 8,
+"s": 56.032,
+"e": 58.372,
+"para": 8,
+"text": "It wasn't even the biggest one they printed."
+},
+{
+"n": 9,
+"s": 58.842,
+"e": 62.672,
+"para": 8,
+"text": "An even larger note, one sextillion peng\u0151, was printed."
+},
+{
+"n": 11,
+"s": 63.142,
+"e": 66.342,
+"para": 8,
+"text": "But by then it was pointless, and it was never issued."
+},
+{
+"n": 5,
+"s": 67.252,
+"e": 68.472,
+"para": 9,
+"text": "The tag on the loaf?"
+},
+{
+"n": 7,
+"s": 68.942,
+"e": 71.092,
+"para": 9,
+"text": "A number nobody could read out loud."
+},
+{
+"n": 18,
+"s": 72.002,
+"e": 78.942,
+"para": 10,
+"text": "On the first of August 1946, Hungary gives up and starts aga"
+},
+{
+"n": 8,
+"s": 79.412,
+"e": 82.752,
+"para": 10,
+"text": "One forint is worth four hundred octillion peng\u0151."
+},
+{
+"n": 17,
+"s": 83.662,
+"e": 89.192,
+"para": 11,
+"text": "Every peng\u0151 in the country, all of it put together, is worth"
+}
+]
+}

@@ -1,0 +1,55 @@
+{
+"id": "N07",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 2.49,
+"para": 0,
+"text": "Germany, after the First World War."
+},
+{
+"n": 5,
+"s": 3.4,
+"e": 4.62,
+"para": 1,
+"text": "It has lost the war."
+},
+{
+"n": 8,
+"s": 5.09,
+"e": 8.578,
+"para": 1,
+"text": "It owes the winners enormous payments, called reparations."
+},
+{
+"n": 15,
+"s": 9.048,
+"e": 13.658,
+"para": 1,
+"text": "And to pay for the war itself, it had already borrowed and p"
+},
+{
+"n": 7,
+"s": 14.128,
+"e": 17.368,
+"para": 1,
+"text": "By 1922, the mark is falling fast."
+},
+{
+"n": 15,
+"s": 18.278,
+"e": 25.058,
+"para": 2,
+"text": "Then, in January 1923, Germany misses a delivery of coal and"
+},
+{
+"n": 18,
+"s": 25.528,
+"e": 33.138,
+"para": 2,
+"text": "So France and Belgium send troops into the Ruhr, Germany's i"
+}
+]
+}

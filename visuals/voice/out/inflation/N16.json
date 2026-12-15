@@ -1,0 +1,195 @@
+{
+"id": "N16",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 1.14,
+"para": 0,
+"text": "Zimbabwe."
+},
+{
+"n": 10,
+"s": 1.61,
+"e": 5.26,
+"para": 0,
+"text": "Once one of the most productive farming economies in Africa."
+},
+{
+"n": 11,
+"s": 6.17,
+"e": 11.265,
+"para": 1,
+"text": "Then, in the 2000s, the government seizes thousands of comme"
+},
+{
+"n": 9,
+"s": 11.735,
+"e": 15.385,
+"para": 1,
+"text": "Food production falls sharply, and drought makes it worse."
+},
+{
+"n": 3,
+"s": 15.855,
+"e": 16.975,
+"para": 1,
+"text": "Exports dry up."
+},
+{
+"n": 15,
+"s": 17.445,
+"e": 22.295,
+"para": 1,
+"text": "And to pay its bills, the government does what governments i"
+},
+{
+"n": 2,
+"s": 23.205,
+"e": 23.985,
+"para": 2,
+"text": "It prints."
+},
+{
+"n": 13,
+"s": 24.895,
+"e": 31.485,
+"para": 3,
+"text": "By 2008, Zimbabwe's inflation is so high the official figure"
+},
+{
+"n": 18,
+"s": 31.955,
+"e": 39.775,
+"para": 3,
+"text": "One estimate puts it, for the month of November 2008 alone, "
+},
+{
+"n": 6,
+"s": 40.685,
+"e": 42.925,
+"para": 4,
+"text": "Prices are doubling roughly every day."
+},
+{
+"n": 13,
+"s": 43.835,
+"e": 49.821,
+"para": 5,
+"text": "In March 2008, a loaf of bread costs about ten million Zimba"
+},
+{
+"n": 7,
+"s": 50.291,
+"e": 52.621,
+"para": 5,
+"text": "And that's before prices really take off."
+},
+{
+"n": 7,
+"s": 53.531,
+"e": 56.271,
+"para": 6,
+"text": "Shops change prices several times a day."
+},
+{
+"n": 3,
+"s": 56.741,
+"e": 58.031,
+"para": 6,
+"text": "Shelves stand empty."
+},
+{
+"n": 12,
+"s": 58.501,
+"e": 61.861,
+"para": 6,
+"text": "People queue for hours at banks that have run out of notes."
+},
+{
+"n": 11,
+"s": 62.771,
+"e": 67.241,
+"para": 7,
+"text": "And in January 2009, the central bank issues a new note."
+},
+{
+"n": 4,
+"s": 68.151,
+"e": 69.931,
+"para": 8,
+"text": "One hundred trillion dollars."
+},
+{
+"n": 11,
+"s": 70.841,
+"e": 75.407,
+"para": 9,
+"text": "It's the biggest number on any banknote since Hungary in 194"
+},
+{
+"n": 10,
+"s": 76.317,
+"e": 80.127,
+"para": 10,
+"text": "Within months, Zimbabwe effectively gives up on its own mone"
+},
+{
+"n": 10,
+"s": 80.597,
+"e": 84.607,
+"para": 10,
+"text": "People switch to US dollars and South African rand instead."
+},
+{
+"n": 14,
+"s": 85.077,
+"e": 89.885,
+"para": 10,
+"text": "Years later, the government formally swaps the last of the o"
+},
+{
+"n": 13,
+"s": 90.795,
+"e": 96.045,
+"para": 11,
+"text": "At a rate of thirty-five quadrillion Zimbabwe dollars for on"
+},
+{
+"n": 3,
+"s": 96.955,
+"e": 98.145,
+"para": 12,
+"text": "Remember the emperor?"
+},
+{
+"n": 15,
+"s": 98.615,
+"e": 105.765,
+"para": 12,
+"text": "Zimbabwe tried price controls too, in 2007, ordering shops t"
+},
+{
+"n": 6,
+"s": 106.235,
+"e": 108.065,
+"para": 12,
+"text": "Within weeks, the shelves were bare."
+},
+{
+"n": 6,
+"s": 108.975,
+"e": 110.465,
+"para": 13,
+"text": "A law instead of the money."
+},
+{
+"n": 1,
+"s": 110.935,
+"e": 111.505,
+"para": 13,
+"text": "Again."
+}
+]
+}
