@@ -53,8 +53,14 @@ J. Q. Adams to Hugh Nelson, 28 April 1823 (Massachusetts Historical Society, Ada
 Havana Syndrome: Office of the Director of National Intelligence assessment (March 2023); NIH studies (2024).
 Full source list with links: see the pinned comment.
 
-Image credits: (paste archive/out/final/cuba_CREDITS.txt)
-Music: (paste archive/out/final/cuba_MUSIC_CREDITS.txt)
+IMAGE CREDITS (via Wikimedia Commons, cropped and toned; links in the comments)
+CC BY 2.0: Boston Public Library; James St. John; Florida Keys Public Libraries; David Boyle; Josh Beasley; Nick (Havana bicycle).
+CC BY 4.0: Bjen78. CC BY-SA 3.0: Detroit Photographic Co./Nationaal Museum van Wereldculturen; Escla; H. Zell and Papa Lima Whiskey; M Turner. CC BY-SA 4.0: Gearink; Olga Arkhipova.
+All other images: public domain or CC0.
+MUSIC
+"Maple Leaf Rag" by Kevin MacLeod (incompetech.com), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+"Erik Satie Gymnopedie No 1" by Kevin MacLeod (incompetech.com), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Vivaldi, Bach, Albinoni and Dvorak: public domain / CC0 recordings.
 ```
 
 **Tags:** america vs cuba, history of cuba, us cuba relations, us strike on cuba, cuba 2026, havana strike, cuban missile crisis, bay of pigs, operation northwoods, operation mongoose, castro assassination plots, uss maine, remember the maine, guantanamo bay history, cuba embargo, havana syndrome, declassified documents, cold war history, entire history of cuba

@@ -21,6 +21,7 @@ if [ "$AUD" = kokoro ]; then
   AUD=../voice/out/$VID
 fi
 python3 -I align.py build "$VID" "$MD" "$AUD"
+if [ "$VID" = cuba ]; then ffmpeg -v error -y -i cuba/voice.wav -af deesser=i=0.4 -c:a pcm_s16le cuba/voice_ds.wav && mv cuba/voice_ds.wav cuba/voice.wav; fi   # gentle de-esser: the "s" peaks were as loud as the voice
 python3 -I chapters.py "$VID"
 if [ -n "$MUS" ] && [ -d "$MUS" ]; then python3 -I music.py "$VID" "$MUS"; MUS=out/$VID/audio/music.wav; fi   # folder: chapter-aware bed
 python3 -I srt.py "$VID"
