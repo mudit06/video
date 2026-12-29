@@ -51,7 +51,7 @@ Bay of Pigs and Mongoose: Foreign Relations of the United States 1961–63, vols
 Embargo: Proclamations 3355 (1960) and 3447 (1962) (American Presidency Project).
 J. Q. Adams to Hugh Nelson, 28 April 1823 (Massachusetts Historical Society, Adams Papers).
 Havana Syndrome: Office of the Director of National Intelligence assessment (March 2023); NIH studies (2024).
-Full source list with links: see the pinned comment.
+Full source list with links: see the comments.
 
 IMAGE CREDITS (via Wikimedia Commons, cropped and toned; links in the comments)
 CC BY 2.0: Boston Public Library; James St. John; Florida Keys Public Libraries; David Boyle; Josh Beasley; Nick (Havana bicycle).
