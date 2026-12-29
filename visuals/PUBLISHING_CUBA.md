@@ -1,7 +1,7 @@
 # Publishing pack: America vs CUBA (video 5)
 
-Script: `07_VOICEOVER_CUBA.md` (v2, fact-checked). Fact check: `CUBA_FACT_CHECK.md`.
-Estimated runtime: about 26 minutes at the series' 146 words a minute (3,812 spoken words, v3). Replace every time below with `archive/out/final/cuba_CHAPTERS.txt` after the render.
+Script: `07_VOICEOVER_CUBA.md` (v4, fact-checked). Fact check: `CUBA_FACT_CHECK.md`.
+Runtime: 29:25. Chapter times below are the real ones, taken from the finished voice.
 
 Altered or synthetic content: **No**, as for the first four films (narration is TTS of our own script; sketches are labelled "dramatised" with invented characters; no real person is shown saying anything they didn't say).
 
@@ -30,16 +30,16 @@ The 2026 chapter shows what is confirmed, what is not, and what each side says. 
 
 CHAPTERS
 0:00 90 Miles
-2:00 The Ripe Apple (1823)
-4:31 Remember the Maine (1898)
-6:29 The Island With Strings (1901–1958)
-9:12 The Revolution (1959–1961)
-11:01 The Bay of Pigs (1961)
-12:08 The Secret War: Mongoose and Northwoods
-15:36 Thirteen Days (1962)
-18:17 The Long Standoff (1963–2025)
-21:10 2026
-24:58 What Never Changed
+2:13 The Ripe Apple (1823)
+5:03 Remember the Maine (1898)
+7:09 The Island With Strings (1901–1958)
+10:15 The Revolution (1953–1961)
+12:18 The Bay of Pigs (1961)
+13:36 The Secret War: Mongoose and Northwoods
+17:35 Thirteen Days (1962)
+20:33 The Long Standoff (1962–2017)
+24:01 2026
+28:22 What Never Changed
 
 SOURCES
 2026: PBS NewsHour, "What we know about the U.S. military strike on Cuba" (28 Dec 2026); CBS News; Al Jazeera; ABC News; Euronews; Security Council Report.
@@ -70,10 +70,10 @@ Second line: paste the source URLs from `CUBA_FACT_CHECK.md` (one per line, the 
 
 | # | Span in the film | First line | On-screen text (first 2 s) | Ends on |
 |---|---|---|---|---|
-| ★ K1 | Northwoods, ~14:20–15:25, trimmed to ~55 s | "In 1962, America's top generals proposed faking attacks on Americans and blaming Cuba. This is the real memo." | DECLASSIFIED 1997 | "And their civilian bosses said no." |
-| K2 | Guantánamo rent, ~7:35–8:20 | "America rents a base in Cuba for about four thousand dollars a year. Cuba won't cash the cheques." | $4,085 / YEAR | "stuffed into a desk drawer" |
-| K3 | B-59, ~17:20–17:45 | "One man on a Soviet submarine stopped a nuclear war. We only found out in 2002." | 1 MAN SAID NO | "The torpedo stayed in its tube." |
-| K4 | The seashell sketch, ~13:05–13:55 | "The CIA's plans to kill Castro got very strange." | EXPLODING SEASHELL? | "the seashell is in the US Senate's report." |
+| ★ K1 | Northwoods, 15:50–17:19, trimmed to ~55 s | "In 1962, America's top generals proposed faking attacks on Americans and blaming Cuba. This is the real memo." | DECLASSIFIED 1997 | "And their civilian bosses said no." |
+| K2 | Guantánamo rent, 8:14–8:58 | "America rents a base in Cuba for about four thousand dollars a year. Cuba won't cash the cheques." | $4,085 / YEAR | "stuffed into a desk drawer" |
+| K3 | B-59, 18:51–19:18 | "One man on a Soviet submarine stopped a nuclear war. We only found out in 2002." | 1 MAN SAID NO | "The torpedo stayed in its tube." |
+| K4 | The seashell sketch, 14:43–15:22 | "The CIA's plans to kill Castro got very strange." | EXPLODING SEASHELL? | "the seashell is in the US Senate's report." |
 
 ## 4. Ad suitability note
 

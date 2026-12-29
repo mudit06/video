@@ -12,8 +12,9 @@ Claude writes each script. Code does everything else: voice, timing, shots, musi
 | 2 | The ENTIRE History of Stock Market BUBBLES | ✅ `series/04_VOICEOVER_BUBBLES.md` | ✅ (fact list in the script) | ✅ | ✅ 33.0 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING.md` |
 | 3 | The ENTIRE History of BITCOIN (and every crypto crash) | ✅ `series/05_VOICEOVER_BITCOIN.md` | ✅ `series/BITCOIN_FACT_CHECK.md` | ✅ | ✅ 34.0 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_BITCOIN.md` |
 | 4 | Every Time Money Died: The ENTIRE History of Inflation | ✅ `series/06_VOICEOVER_INFLATION.md` | ✅ `series/INFLATION_FACT_CHECK.md` | ✅ | ✅ 25.7 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_INFLATION.md` |
+| 5 | The ENTIRE History of America vs CUBA | ✅ `series/07_VOICEOVER_CUBA.md` | ✅ `series/CUBA_FACT_CHECK.md` | ✅ | ✅ 29.4 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_CUBA.md` |
 
-All four are **upload-ready**. The rendered MP4s (about 11 GB together) are **not in this repository**, because they are too large. Re-render any of them with one command (see "Rebuild a film" below), or use the copies on the machine where they were made (`visuals/archive/out/final/*.mp4`).
+Gold, Bubbles and Cuba are **upload-ready**; Bitcoin and Inflation need their first voice line re-made first (see the open items). The rendered MP4s (about 11 GB together) are **not in this repository**, because they are too large. Re-render any of them with one command (see "Rebuild a film" below), or use the copies on the machine where they were made (`visuals/archive/out/final/*.mp4`).
 
 In the repository for each film: captions `visuals/archive/out/final/<film>.srt`, chapters `<film>_CHAPTERS.txt`, image credits `<film>_CREDITS.txt/.csv`, music credits `<film>_MUSIC_CREDITS.txt`, and thumbnails in `visuals/archive/out/thumbs/<film>_A.jpg` and `_B.jpg`.
 
@@ -26,6 +27,8 @@ In the repository for each film: captions `visuals/archive/out/final/<film>.srt`
 - [ ] Bitcoin upload day: remake thumbnail A with that day's price: `BTC_PRICE=<price> python3 -I visuals/archive/thumbs.py bitcoin_a`.
 
 **Optional checks**
+- [ ] **Bitcoin and Inflation: do not upload the current MP4s.** The old parser read a production note aloud at the very start (about the first 17 s of Bitcoin, 28 s of Inflation). `vo.py` is fixed; re-make voice line N01 and render both again.
+- [ ] Cuba: on upload day, recheck the last section of `series/CUBA_FACT_CHECK.md` (UN outcome, new strikes, casualties, war powers vote).
 - [ ] Inflation: UK CPI for November comes out on 16 Dec 2026 at 07:00. The film quotes only US 2026 figures, so nothing in the video depends on it (`series/INFLATION_FACT_CHECK.md`, last section).
 - [ ] Inflation: the Fed's PCE figures quoted at the December press conference are secondary-sourced only. They are **not** used in the film.
 

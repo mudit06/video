@@ -125,4 +125,22 @@ def inflation_b():  # the loaf that never changes, and its 1923 price tag
     text(d, (40, 590), 'ONE LOAF OF BREAD', font('OldStandard-Bold.ttf', 100), (244, 232, 205), 6, (30, 18, 10))
     grain(im.convert('RGB'), 6).save(OUT / 'inflation_B.jpg', quality=92)
 
+def cuba_a():  # the Florida Straits on parchment, Cuba red, a brass ruler over the ninety miles (plate: node thumb_plate.mjs)
+    im = Image.open(OUT / 'cuba_map.png').convert('RGB').resize((W, H), Image.LANCZOS); a = np.asarray(im).astype(float)
+    a = np.clip((a - 128) * 1.2 + 152, 0, 255) * np.array([1.06, 1.0, .9]); im = vignette(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)), .22).convert('RGBA'); d = ImageDraw.Draw(im)
+    text(d, (650, 130), '90', font('OldStandard-Bold.ttf', 270), (40, 28, 18), 9, (246, 236, 212)); text(d, (650, 372), 'MILES', font('OldStandard-Bold.ttf', 150), (193, 39, 45), 8, (246, 236, 212))
+    text(d, (40, 40), '200 YEARS', font('PlexMono-Bold.ttf', 46), (40, 28, 18), 5, (246, 236, 212))
+    grain(im.convert('RGB'), 6).save(OUT / 'cuba_A.jpg', quality=93)
+
+def cuba_b():  # the real page 8 of the 1962 Northwoods memo; the circle is round its real words "blame Cuba"
+    src = Image.open(R.parent / 'assets/cuba/northwoods8.jpg').convert('RGB'); sw, sh_ = src.size
+    pg = src.crop((int(sw * .105), int(sh_ * .393), int(sw * .68), int(sh_ * .575))); k = 1230 / pg.width; pg = pg.resize((1230, int(pg.height * k)), Image.LANCZOS)
+    g = np.asarray(ImageOps.grayscale(pg)).astype(float) / 255; g = np.clip((g - .12) / .8, 0, 1)[..., None]; pg = Image.fromarray((np.array([30, 22, 16]) * (1 - g) + np.array([240, 228, 198]) * g).astype(np.uint8)).convert('RGBA')
+    pd = ImageDraw.Draw(pg); x = (.206 - .105) / .575 * 1230; y = (.4775 - .393) / .182 * pg.height
+    for i, (dx, dy) in enumerate([(0, 0), (5, 4), (-4, 3)]): pd.arc((x - 142 + dx, y - 50 + dy, x + 142 + dx, y + 50 + dy), 8 * i, 352 + 6 * i, fill=(200, 30, 34, 255), width=12)
+    pg = pg.rotate(2.2, expand=True, resample=Image.BICUBIC); im = vignette(Image.new('RGB', (W, H), (52, 34, 22)), .5).convert('RGBA')
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh.paste((0, 0, 0, 190), (40, 250), pg.getchannel('A')); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18))); im.alpha_composite(pg, (22, 230), (0, 0))
+    d = ImageDraw.Draw(im); d.rectangle((0, 0, W, 215), fill=(20, 14, 10, 255)); f = font('OldStandard-Bold.ttf', 160); text(d, (W / 2, 100), 'DECLASSIFIED', f if f.getlength('DECLASSIFIED') < 1200 else font('OldStandard-Bold.ttf', int(160 * 1200 / f.getlength('DECLASSIFIED'))), (244, 232, 205), 0, (0, 0, 0), 'mm')
+    bk = Image.new('RGBA', (640, 150), (240, 228, 198, 255)).rotate(5, expand=True, resample=Image.BICUBIC); im.alpha_composite(bk, (925 - bk.width // 2, 615 - bk.height // 2)); stamp(im, 'TOP SECRET', (925, 615), 92, 5, (193, 39, 45)); grain(im.convert('RGB'), 6).save(OUT / 'cuba_B.jpg', quality=93)
+
 for n in sys.argv[1:]: globals()[n](); print('ok', n)

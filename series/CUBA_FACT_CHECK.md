@@ -69,3 +69,11 @@ Checked against `07_VOICEOVER_CUBA.md` (v1). This covers every row marked "see F
 
 ### Not re-checked here (outside the brief)
 C5, C7, C9, C10, C12, C16, C19, C21, C29, C32, C39, C45–C48, C50, C51 keep their existing status. One exception: C29's details (Giancana and Trafficante, pills given to Juan Orta) also match the Wikipedia article read for C30/C31. The Miami–Havana flight cancellations in C4 were not re-verified.
+
+## Recheck before release (29 December 2026, about 15:20 UTC)
+Searched again after the render was built. **No script change needed.**
+- Strike: 28 Dec, 1:57 a.m. Eastern; four F-35As; four warehouse units at the Havana naval shipyard; one injured, no deaths reported. No confirmed second strike.
+- UN Security Council: the emergency meeting was scheduled for 29 Dec, 10 a.m. ET, requested by Cuba, Russia and China. No outcome was found in the coverage available at the time. The film says only that the meeting was called.
+- US officials reportedly told lawmakers there was no evidence of an *imminent* attack from Cuba, while the administration called the weapons a direct threat. The film gives both positions.
+- Still moving, so check on upload day: UN outcome, further strikes, casualties, a war powers vote.
+Sources: https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/ ; https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/ ; https://www.airandspaceforces.com/us-strikes-cuba-drone-site/ ; https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php ; https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/

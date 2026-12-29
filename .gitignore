@@ -12,3 +12,5 @@ node_modules/
 # secrets never go in this repo
 .env
 .env.*
+visuals/archive/out/*/audio/*.wav
+visuals/archive/out/*/audio/music_tracks/
