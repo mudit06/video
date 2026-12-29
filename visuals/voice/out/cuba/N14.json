@@ -1,0 +1,433 @@
+{
+"id": "N14",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 1.96,
+"para": 0,
+"text": "Which brings us to this year."
+},
+{
+"n": 29,
+"s": 2.87,
+"e": 17.539,
+"para": 1,
+"text": "On the third of January 2026, US forces seized Venezuela's p"
+},
+{
+"n": 17,
+"s": 18.009,
+"e": 25.019,
+"para": 1,
+"text": "Cuba said thirty-two of its own security personnel were kill"
+},
+{
+"n": 8,
+"s": 25.929,
+"e": 29.139,
+"para": 2,
+"text": "Venezuela had been Cuba's main supplier of oil."
+},
+{
+"n": 21,
+"s": 29.609,
+"e": 36.879,
+"para": 2,
+"text": "Within weeks, the United States moved to cut off oil to Cuba"
+},
+{
+"n": 4,
+"s": 37.789,
+"e": 38.789,
+"para": 3,
+"text": "Look at this map."
+},
+{
+"n": 14,
+"s": 39.259,
+"e": 44.309,
+"para": 3,
+"text": "A country that runs its power stations on imported oil, with"
+},
+{
+"n": 15,
+"s": 45.219,
+"e": 51.189,
+"para": 4,
+"text": "In March, Cuba's national power grid collapsed, and the whol"
+},
+{
+"n": 8,
+"s": 51.659,
+"e": 54.639,
+"para": 4,
+"text": "More island-wide blackouts followed through the year."
+},
+{
+"n": 9,
+"s": 55.109,
+"e": 58.699,
+"para": 4,
+"text": "Airlines suspended flights because there was no jet fuel."
+},
+{
+"n": 4,
+"s": 59.609,
+"e": 61.009,
+"para": 5,
+"text": "The pressure kept building."
+},
+{
+"n": 21,
+"s": 61.479,
+"e": 71.653,
+"para": 5,
+"text": "US prosecutors charged Ra\u00fal Castro, now in his nineties, ove"
+},
+{
+"n": 7,
+"s": 72.123,
+"e": 76.053,
+"para": 5,
+"text": "Washington sanctioned Cuba's president, Miguel D\u00edaz-Canel."
+},
+{
+"n": 17,
+"s": 76.523,
+"e": 83.463,
+"para": 5,
+"text": "In December, American warships appeared off Cuba's coast, an"
+},
+{
+"n": 7,
+"s": 84.373,
+"e": 86.333,
+"para": 6,
+"text": "And then, the twenty-eighth of December."
+},
+{
+"n": 3,
+"s": 87.243,
+"e": 88.543,
+"para": 7,
+"text": "Here's what's confirmed."
+},
+{
+"n": 21,
+"s": 89.013,
+"e": 97.263,
+"para": 7,
+"text": "American F-35s, under US Southern Command, struck buildings "
+},
+{
+"n": 8,
+"s": 97.733,
+"e": 100.723,
+"para": 7,
+"text": "US officials say four warehouse units were hit."
+},
+{
+"n": 11,
+"s": 101.193,
+"e": 105.473,
+"para": 7,
+"text": "Cuba's president confirmed the attack and said one person wa"
+},
+{
+"n": 4,
+"s": 105.943,
+"e": 107.443,
+"para": 7,
+"text": "No Americans were hurt."
+},
+{
+"n": 11,
+"s": 107.913,
+"e": 112.913,
+"para": 7,
+"text": "Cuba broke off diplomatic relations and ordered American dip"
+},
+{
+"n": 8,
+"s": 113.383,
+"e": 116.475,
+"para": 7,
+"text": "Satellite photos show at least two damaged buildings."
+},
+{
+"n": 13,
+"s": 116.945,
+"e": 121.925,
+"para": 7,
+"text": "And the UN Security Council called an emergency meeting for "
+},
+{
+"n": 4,
+"s": 122.835,
+"e": 124.315,
+"para": 8,
+"text": "Here's what isn't confirmed."
+},
+{
+"n": 10,
+"s": 124.785,
+"e": 128.725,
+"para": 8,
+"text": "Whether Cuba really had the attack drones the US described."
+},
+{
+"n": 4,
+"s": 129.195,
+"e": 130.645,
+"para": 8,
+"text": "How dangerous they were."
+},
+{
+"n": 9,
+"s": 131.115,
+"e": 134.155,
+"para": 8,
+"text": "And whether everything the US aimed at was destroyed."
+},
+{
+"n": 19,
+"s": 134.625,
+"e": 141.295,
+"para": 8,
+"text": "The President posted photos of drones and equipment, but sai"
+},
+{
+"n": 12,
+"s": 141.765,
+"e": 146.375,
+"para": 8,
+"text": "And what happens next: US officials signalled that the strik"
+},
+{
+"n": 12,
+"s": 146.845,
+"e": 150.155,
+"para": 8,
+"text": "The same day, the President said, \"We may go all the way.\""
+},
+{
+"n": 10,
+"s": 151.065,
+"e": 154.315,
+"para": 9,
+"text": "Now, both sides of the argument, in their own words."
+},
+{
+"n": 18,
+"s": 155.225,
+"e": 161.931,
+"para": 10,
+"text": "The US government's case: the President said the weapons the"
+},
+{
+"n": 16,
+"s": 162.401,
+"e": 169.791,
+"para": 10,
+"text": "The Secretary of State said Cuba had \"sophisticated offensiv"
+},
+{
+"n": 25,
+"s": 170.261,
+"e": 180.821,
+"para": 10,
+"text": "The Defense Secretary said Cuba had been secretly buying, as"
+},
+{
+"n": 9,
+"s": 181.291,
+"e": 185.381,
+"para": 10,
+"text": "Some lawmakers, especially from South Florida, praised the s"
+},
+{
+"n": 27,
+"s": 186.291,
+"e": 197.911,
+"para": 11,
+"text": "The other case: Cuba's president called the US reasoning \"to"
+},
+{
+"n": 17,
+"s": 198.381,
+"e": 206.311,
+"para": 11,
+"text": "The UN Secretary-General at the time, Ant\u00f3nio Guterres, call"
+},
+{
+"n": 24,
+"s": 206.781,
+"e": 215.674,
+"para": 11,
+"text": "In Congress, other lawmakers said no direct or imminent thre"
+},
+{
+"n": 20,
+"s": 216.144,
+"e": 224.484,
+"para": 11,
+"text": "And some weapons experts who studied the released photos sai"
+},
+{
+"n": 3,
+"s": 225.394,
+"e": 226.454,
+"para": 12,
+"text": "Remember the Maine."
+},
+{
+"n": 8,
+"s": 226.924,
+"e": 230.324,
+"para": 12,
+"text": "In 1898, the official story was a mine."
+},
+{
+"n": 13,
+"s": 230.794,
+"e": 235.224,
+"para": 12,
+"text": "Eighty years later, the Navy's own admiral said it was proba"
+},
+{
+"n": 8,
+"s": 236.134,
+"e": 239.274,
+"para": 13,
+"text": "That doesn't tell us who's right about 2026."
+},
+{
+"n": 5,
+"s": 239.744,
+"e": 241.224,
+"para": 13,
+"text": "It tells us something else."
+},
+{
+"n": 9,
+"s": 241.694,
+"e": 244.604,
+"para": 13,
+"text": "The first version of events is rarely the last."
+},
+{
+"n": 20,
+"s": 245.074,
+"e": 252.186,
+"para": 13,
+"text": "The evidence for the drone claim, and the evidence against i"
+},
+{
+"n": 13,
+"s": 253.096,
+"e": 257.196,
+"para": 14,
+"text": "So until it does, we'll show you what's confirmed, and label"
+},
+{
+"n": 19,
+"s": 258.106,
+"e": 265.476,
+"para": 15,
+"text": "In 1823, John Quincy Adams said Cuba was an apple that would"
+},
+{
+"n": 8,
+"s": 266.386,
+"e": 268.716,
+"para": 16,
+"text": "Since then, America has tried to buy it."
+},
+{
+"n": 2,
+"s": 269.186,
+"e": 269.886,
+"para": 16,
+"text": "Taken it."
+},
+{
+"n": 2,
+"s": 270.356,
+"e": 270.966,
+"para": 16,
+"text": "Run it."
+},
+{
+"n": 2,
+"s": 271.436,
+"e": 272.286,
+"para": 16,
+"text": "Invaded it."
+},
+{
+"n": 5,
+"s": 272.756,
+"e": 274.236,
+"para": 16,
+"text": "Plotted to kill its leader."
+},
+{
+"n": 4,
+"s": 274.706,
+"e": 275.946,
+"para": 16,
+"text": "Starved it of trade."
+},
+{
+"n": 4,
+"s": 276.416,
+"e": 277.476,
+"para": 16,
+"text": "Made peace with it."
+},
+{
+"n": 4,
+"s": 277.946,
+"e": 279.066,
+"para": 16,
+"text": "And now, bombed it."
+},
+{
+"n": 6,
+"s": 279.976,
+"e": 281.876,
+"para": 17,
+"text": "And Cuba's government is still there."
+},
+{
+"n": 3,
+"s": 282.786,
+"e": 283.876,
+"para": 18,
+"text": "Two hundred years."
+},
+{
+"n": 7,
+"s": 284.346,
+"e": 287.866,
+"para": 18,
+"text": "Thirteen American presidents since the revolution alone."
+},
+{
+"n": 6,
+"s": 288.336,
+"e": 290.146,
+"para": 18,
+"text": "And one thing has never changed."
+},
+{
+"n": 2,
+"s": 291.956,
+"e": 292.956,
+"para": 19,
+"text": "Ninety miles."
+}
+]
+}

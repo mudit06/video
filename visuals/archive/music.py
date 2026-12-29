@@ -13,8 +13,10 @@ MOODS = {  # one per section: cold open, title, each chapter card..., the lesson
     'bitcoin': ['dramatic', 'calm', 'bright', 'dark', 'dramatic', 'bright', 'inspirational', 'dramatic', 'inspirational', 'dark', 'calm', 'inspirational'],
     # cold open, title + Ch1 Rome, Ch2 Continental, Ch3 assignats, Ch4 1923, Ch5 Hungary, Ch6 1970s, Ch7 Volcker, Ch8 Zimbabwe, Ch9 2021-23, Ch10 2026, close, end screen
     'inflation': ['dramatic', 'calm', 'inspirational', 'dark', 'dramatic', 'dark', 'calm', 'dramatic', 'dark', 'dramatic', 'calm', 'inspirational', 'calm'],
+    # cold open, title + Ch1 apple, Ch2 Maine, Ch3 strings, Ch4 revolution, Ch5 Bay of Pigs, Ch6 secret war, Ch7 thirteen days, Ch8 standoff, Ch9 2026 (calm, neutral), close, end screen
+    'cuba': ['dramatic', 'calm', 'dramatic', 'bright', 'inspirational', 'dramatic', 'dark', 'dramatic', 'inspirational', 'calm', 'inspirational', 'calm'],
 }
-LESSON = {'bitcoin': "But there's one part of this story"}   # where the closing section starts (default: 'Go back to')
+LESSON = {'cuba': 'In 1823, John Quincy Adams said', 'bitcoin': "But there's one part of this story"}   # where the closing section starts (default: 'Go back to')
 XF, LEVEL = 3.0, -18   # crossfade seconds; per-track loudness before the renderer's own music level
 
 

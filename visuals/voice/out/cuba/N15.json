@@ -1,0 +1,62 @@
+{
+"id": "N15",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 2.26,
+"para": 0,
+"text": "Which document surprised you most?"
+},
+{
+"n": 12,
+"s": 2.73,
+"e": 7.64,
+"para": 0,
+"text": "The Northwoods memo, the exploding seashell, or the secret d"
+},
+{
+"n": 5,
+"s": 8.11,
+"e": 9.37,
+"para": 0,
+"text": "Tell us in the comments."
+},
+{
+"n": 3,
+"s": 9.84,
+"e": 10.68,
+"para": 0,
+"text": "We read them."
+},
+{
+"n": 7,
+"s": 11.59,
+"e": 13.23,
+"para": 1,
+"text": "And which story should we tell next?"
+},
+{
+"n": 11,
+"s": 13.7,
+"e": 16.89,
+"para": 1,
+"text": "The most liked answer in the comments is our next film."
+},
+{
+"n": 8,
+"s": 17.8,
+"e": 20.09,
+"para": 2,
+"text": "Until then, this one is ready for you."
+},
+{
+"n": 3,
+"s": 20.56,
+"e": 21.57,
+"para": 2,
+"text": "Watch it next."
+}
+]
+}

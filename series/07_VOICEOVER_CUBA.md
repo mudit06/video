@@ -1,4 +1,4 @@
-# The ENTIRE History of America vs CUBA: full voiceover (v3, fact-checked, with viewer prompts, 29 Dec 2026)
+# The ENTIRE History of America vs CUBA: full voiceover (v4, chapter 9 rechecked against 29 Dec 2026 news)
 
 Recording rules are the same as for Gold, Bubbles, Bitcoin and Inflation: **NARRATOR** is the main voice; **VOICE B / VOICE C** are sketch characters (generic, invented people, never a real person). Lines in `[square brackets]` are edit notes. `{C12}` marks link to the fact list at the end. **Every 2026 line is rechecked on recording day and again just before upload.**
 
@@ -21,7 +21,7 @@ At around two in the morning, Eastern time, on the twenty-eighth of December, 20
 
 The US government says it destroyed attack drones, aerial and underwater, that Cuba was building and testing there. Cuba's president says the claim is false, that one person was injured, and that Cuba has never built weapons to attack the United States. {C3}
 
-Within hours, Cuba had cut diplomatic relations with Washington. Flights from Miami to Havana were cancelled. And news outlets were calling it the most direct American attack on Cuba since the Bay of Pigs, in 1961. {C4}
+Within hours, Cuba had cut diplomatic relations with Washington. American flights to Havana were cancelled. And news outlets were calling it the most direct American attack on Cuba since the Bay of Pigs, in 1961. {C4}
 
 Now here's the twist.
 
@@ -264,7 +264,7 @@ That's a sketch. But the seashell is in the US Senate's report. {C30}
 
 Cuba's former intelligence chief later claimed there were six hundred and thirty-eight attempts on Castro's life. That's Cuba's figure, and nobody has proved it. The US Senate's figure is eight. {C31}
 
-Either way, Fidel Castro outlived every plan. He died of old age in 2016, at ninety. {C31}
+Either way, Fidel Castro outlived every plan. He died in 2016, at ninety. {C31}
 
 But the most shocking document of the secret war wasn't about killing Castro. It was about Americans.
 
@@ -396,17 +396,17 @@ And then, the twenty-eighth of December.
 
 [ON SCREEN: two columns, equal width: CONFIRMED · NOT CONFIRMED]
 
-Here's what's confirmed. American F-35s, under US Southern Command, struck buildings at the Port of Havana in the early hours of the morning. US officials say four warehouse units were hit. Cuba's president confirmed the attack and said one person was injured. No Americans were hurt. Cuba broke off diplomatic relations and ordered American diplomats to leave. And the UN Security Council scheduled an emergency meeting for the twenty-ninth. {C49}
+Here's what's confirmed. American F-35s, under US Southern Command, struck buildings at the Port of Havana in the early hours of the morning. US officials say four warehouse units were hit. Cuba's president confirmed the attack and said one person was injured. No Americans were hurt. Cuba broke off diplomatic relations and ordered American diplomats to leave. Satellite photos show at least two damaged buildings. And the UN Security Council called an emergency meeting for the twenty-ninth. {C49}
 
-Here's what isn't confirmed. Whether Cuba really had the attack drones the US described. How dangerous they were. And how much was destroyed. The President posted photos of drones and equipment, but said he had other pictures that would not be released. And what happens next: US officials first signalled the strikes were limited. A day later, the President said, "We may go all the way." {C50}
+Here's what isn't confirmed. Whether Cuba really had the attack drones the US described. How dangerous they were. And whether everything the US aimed at was destroyed. The President posted photos of drones and equipment, but said he had other pictures that would not be released. And what happens next: US officials signalled that the strikes were limited. The same day, the President said, "We may go all the way." {C50}
 
 [ON SCREEN: split screen, equal space for each side]
 
 Now, both sides of the argument, in their own words.
 
-The US government's case: the President called the site "a direct threat to our homeland". The Secretary of State said Cuba had "sophisticated offensive drone capabilities, ninety miles from our shores". The Defense Secretary said Cuba had been secretly buying, assembling and testing attack drones, and that America would not allow such weapons near its shores. Some lawmakers, especially from South Florida, praised the strike. {C51}
+The US government's case: the President said the weapons there were "a direct threat" to the United States. The Secretary of State said Cuba had "sophisticated offensive drone capabilities, ninety miles from our shores". The Defense Secretary said Cuba had been secretly buying, assembling and testing attack drones, and that America would not allow such weapons near its shores. Some lawmakers, especially from South Florida, praised the strike. {C51}
 
-The other case: Cuba's president called the US reasoning "totally slanderous and false", and said Cuba has neither acquired nor developed weapons to attack the United States. The UN Secretary-General, António Guterres, called the strikes a violation of international law. In Congress, Democratic leaders said no direct or imminent threat had been shown, and pushed for a vote to limit the President's war powers. And some weapons experts who studied the released photos said they showed old, mostly surveillance drones, not an imminent threat. {C52}
+The other case: Cuba's president called the US reasoning "totally slanderous and false", and said Cuba has neither acquired nor developed weapons to attack the United States. The UN Secretary-General at the time, António Guterres, called the strikes a violation of international law. In Congress, other lawmakers said no direct or imminent threat had been shown, and pushed for a vote to limit the President's war powers. And some weapons experts who studied the released photos said they showed old, mostly surveillance drones, not an imminent threat. {C52}
 
 [ON SCREEN: "WHO TELLS THE STORY OF THE FIRST EXPLOSION?"]
 
@@ -437,11 +437,11 @@ Ninety miles. {C1}
 
 [END SCREEN]
 NARRATOR:
-Which document surprised you most? The Northwoods memo, the exploding seashell, or the secret deal over Turkey? Tell us in the comments. We read them, and the most liked answer decides what we dig into next.
+Which document surprised you most? The Northwoods memo, the exploding seashell, or the secret deal over Turkey? Tell us in the comments. We read them.
 
-None of this would have happened the same way without one thing: oil. Cuba's blackouts this year. The tanker war in the Strait of Hormuz. Every crisis comes back to it. So if you want to know how one black liquid ended up running the world, watch this next. That's The ENTIRE History of OIL.
+And which story should we tell next? The most liked answer in the comments is our next film.
 
-[If the Oil film isn't out yet, use: "Which story should we tell next? The most liked answer in the comments is our next film."]
+Until then, this one is ready for you. Watch it next.
 
 ---
 

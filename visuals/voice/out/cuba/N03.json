@@ -1,0 +1,83 @@
+{
+"id": "N03",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.3,
+"para": 0,
+"text": "That's a sketch."
+},
+{
+"n": 5,
+"s": 1.77,
+"e": 3.09,
+"para": 0,
+"text": "But the memo is real."
+},
+{
+"n": 5,
+"s": 3.56,
+"e": 5.56,
+"para": 0,
+"text": "It's called the Ostend Manifesto."
+},
+{
+"n": 19,
+"s": 6.03,
+"e": 12.8,
+"para": 0,
+"text": "It said that if Spain refused to sell, the United States wou"
+},
+{
+"n": 5,
+"s": 13.71,
+"e": 15.08,
+"para": 1,
+"text": "It did not stay secret."
+},
+{
+"n": 8,
+"s": 15.55,
+"e": 18.55,
+"para": 1,
+"text": "Within months, Congress demanded it and published it."
+},
+{
+"n": 15,
+"s": 19.02,
+"e": 25.9,
+"para": 1,
+"text": "The North was furious, because everyone understood what Cuba"
+},
+{
+"n": 4,
+"s": 26.37,
+"e": 27.87,
+"para": 1,
+"text": "Europe was furious too."
+},
+{
+"n": 3,
+"s": 28.34,
+"e": 29.52,
+"para": 1,
+"text": "The plan collapsed."
+},
+{
+"n": 6,
+"s": 30.43,
+"e": 32.22,
+"para": 2,
+"text": "But the idea never went away."
+},
+{
+"n": 10,
+"s": 32.69,
+"e": 35.17,
+"para": 2,
+"text": "It just waited for a storm to shake the tree."
+}
+]
+}

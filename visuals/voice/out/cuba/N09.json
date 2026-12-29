@@ -1,0 +1,125 @@
+{
+"id": "N09",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 11,
+"s": 0.33,
+"e": 6.87,
+"para": 0,
+"text": "In November 1961, Kennedy authorised a covert programme agai"
+},
+{
+"n": 6,
+"s": 7.34,
+"e": 9.82,
+"para": 0,
+"text": "It became known as Operation Mongoose."
+},
+{
+"n": 1,
+"s": 10.29,
+"e": 11.12,
+"para": 0,
+"text": "Sabotage."
+},
+{
+"n": 1,
+"s": 11.59,
+"e": 12.52,
+"para": 0,
+"text": "Propaganda."
+},
+{
+"n": 1,
+"s": 12.99,
+"e": 13.63,
+"para": 0,
+"text": "Raids."
+},
+{
+"n": 7,
+"s": 14.54,
+"e": 16.92,
+"para": 1,
+"text": "And alongside it, there was something darker."
+},
+{
+"n": 14,
+"s": 17.83,
+"e": 25.12,
+"para": 2,
+"text": "In 1975, a US Senate committee led by Senator Frank Church i"
+},
+{
+"n": 12,
+"s": 25.59,
+"e": 28.85,
+"para": 2,
+"text": "How many plots to kill one man do you think it found?"
+},
+{
+"n": 16,
+"s": 32.16,
+"e": 39.36,
+"para": 3,
+"text": "It found evidence of at least eight plots to kill Fidel Cast"
+},
+{
+"n": 7,
+"s": 40.27,
+"e": 42.28,
+"para": 4,
+"text": "Some of those plots used the Mafia."
+},
+{
+"n": 21,
+"s": 42.75,
+"e": 52.742,
+"para": 4,
+"text": "CIA files show that in 1960 the agency, through go-betweens,"
+},
+{
+"n": 23,
+"s": 53.212,
+"e": 61.152,
+"para": 4,
+"text": "The CIA's lab made poison pills, and they were passed to a C"
+},
+{
+"n": 3,
+"s": 61.622,
+"e": 62.562,
+"para": 4,
+"text": "It didn't work."
+},
+{
+"n": 4,
+"s": 63.472,
+"e": 65.042,
+"para": 5,
+"text": "The ideas got stranger."
+},
+{
+"n": 8,
+"s": 65.512,
+"e": 69.182,
+"para": 5,
+"text": "The CIA considered lacing Castro's cigars with poison."
+},
+{
+"n": 36,
+"s": 69.652,
+"e": 84.982,
+"para": 5,
+"text": "And the Senate report describes plans to rig an exotic seash"
+},
+{
+"n": 5,
+"s": 85.452,
+"e": 87.342,
+"para": 5,
+"text": "Neither plan left the laboratory."
+}
+]
+}

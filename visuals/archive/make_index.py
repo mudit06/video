@@ -1,7 +1,7 @@
 """Index every asset, layer set and puppet so the film page can preload by reference."""
 import json, pathlib
 A = pathlib.Path(__file__).parent; idx = {"files": {}, "layers": {}, "puppets": {}}
-for vid in ("gold", "bubbles", "bitcoin", "inflation"):
+for vid in ("gold", "bubbles", "bitcoin", "inflation", "cuba"):
     for f in sorted((A / "assets" / vid).glob("*")):
         if f.suffix in (".jpg", ".png") and not f.name.startswith("_"): idx["files"][f"{vid}/{f.stem}"] = f"assets/{vid}/{f.name}"
 for f in sorted((A / "layers").glob("*_fg.png")): idx["layers"][f.name[:-7]] = True

@@ -8,6 +8,7 @@ import sys, json, pathlib, re, time, csv, io, urllib.request, urllib.parse, html
 UA = {"User-Agent": "DocumentaryAssetFetcher/1.0 (educational video production)"}
 API = "https://commons.wikimedia.org/w/api.php"
 STD = [330, 500, 960, 1280, 1920]
+MINSIDE = int(sys.argv[sys.argv.index("--min") + 1]) if "--min" in sys.argv else 600   # smallest accepted side, px
 OKLIC = lambda l: re.search(r"public domain|^pd|cc0|cc by|cc-by|no restrictions", l or "", re.I) and not re.search(r"\bnc\b|-nc|nd\b|-nd", l or "", re.I)
 last = [0.0]
 def pace(sec):
@@ -22,7 +23,7 @@ def get(url, sec=3.0, binary=False):
             return r if binary else json.loads(r)
         except urllib.error.HTTPError as e:
             if e.code == 429:
-                w_ = (4 if "upload." in url else 30) * (i + 1); print("  429", url.split("/")[2], "waiting", w_, flush=True); time.sleep(w_); continue
+                w_ = max(3, int(e.headers.get("retry-after") or 30)) * (i + 1); print("  429", url.split("/")[2], "waiting", w_, flush=True); time.sleep(w_); continue
             if e.code == 404: raise
             time.sleep(5 * (i + 1))
         except Exception:
@@ -37,7 +38,7 @@ def page(url, sec=1.5):
             return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 404: return ""
-            print("  http", e.code, "waiting", 20 * (i + 1), flush=True); time.sleep(20 * (i + 1))
+            w_ = max(3, int(e.headers.get("retry-after") or 20)) * (i + 1); print("  http", e.code, "waiting", w_, flush=True); time.sleep(w_)
         except Exception:
             time.sleep(5 * (i + 1))
     raise RuntimeError("gave up " + url[:100])
@@ -46,12 +47,12 @@ def thumb_url(title, width):
     name = title[5:].replace(" ", "_"); h = hashlib.md5(name.encode()).hexdigest(); q = urllib.parse.quote(name)
     suf = ".jpg" if name.lower().endswith((".tif", ".tiff")) else ""
     if name.lower().endswith(".png") or name.lower().endswith(".gif"): suf = ""
-    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}{suf}"
+    return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}{suf}"
 def info(title):
     s = page(BASE + "/wiki/" + urllib.parse.quote(title.replace(" ", "_")))
     if not s: return None
     cats = re.search(r'"wgCategories":\[(.*?)\]', s); cats = json.loads("[" + cats.group(1) + "]") if cats else []
-    lic = [c for c in cats if re.match(r"(pd|public domain|cc-zero|cc0|cc-by|cc by|no restrictions|flickr-no known copyright)", c, re.I)]
+    lic = [c for c in cats if re.match(r"(pd|public domain|cc-zero|cc0|cc-by|cc by|no restrictions|flickr-no known copyright|executive office of the president files|files from flickr's 'the commons')", c, re.I)]
     bad = [c for c in cats if re.search(r"(-nc|-nd|\bnc\b|non-commercial|fair use)", c, re.I)]
     m = re.search(r'class="fileInfo">\(([\d,]+) × ([\d,]+)', s)
     w, hgt = (int(m.group(1).replace(",", "")), int(m.group(2).replace(",", ""))) if m else (0, 0)
@@ -126,7 +127,7 @@ def pick_html(srcs, q):
         cs.sort(key=lambda c: -(sum(12 for w in kw if w in c[0].lower()) + min(8, c[1] * c[2] / 1e6)))
         for ti, w_, h_ in cs[:4]:
             seen.append(ti); i = info(ti)
-            if i and i["ok"] and min(i["w"], i["h"]) >= 600:
+            if i and i["ok"] and min(i["w"], i["h"]) >= MINSIDE:
                 i["alts"] = [c[0] for c in cs[:8] if c[0] != ti]; return i
             print("  skip", ti[:70], (i or {}).get("licence"), (i or {}).get("w"), flush=True)
     return None

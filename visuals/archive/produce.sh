@@ -13,7 +13,8 @@ case $VID in
   bubbles) MD=/home/user/series/04_VOICEOVER_BUBBLES.md ;;
   bitcoin) MD=/home/user/series/05_VOICEOVER_BITCOIN.md ;;
   inflation) MD=/home/user/series/06_VOICEOVER_INFLATION.md ;;
-  *) echo "video must be gold, bubbles, bitcoin or inflation"; exit 1 ;;
+  cuba) MD=/home/user/series/07_VOICEOVER_CUBA.md; export MUSIC_VOL=0.24 ;;
+  *) echo "video must be gold, bubbles, bitcoin, inflation or cuba"; exit 1 ;;
 esac
 if [ "$AUD" = kokoro ]; then
   python3 -I ../voice/generate.py "$VID/RECORDING_SHEET.md" "../voice/out/$VID"

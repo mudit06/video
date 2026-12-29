@@ -21,6 +21,7 @@ def parse(md):
         if not b or b.startswith('---') or b.startswith('**') or b.startswith('Recording rules') or b.startswith('Set the title') or b.startswith('- '):
             continue
         if b.startswith('# '): continue
+        if chapter == 'open' and not b.startswith('## '): continue   # notes above the first section are never narration
         if b.startswith('## '):
             h = b[3:].strip()
             if h.startswith('FACT LIST'): break
@@ -38,7 +39,7 @@ def parse(md):
             m = re.match(r'VOICE ([BC]) \(([^)]*)\):\s*(.*)$', s)
             if m:
                 units.append(dict(kind='line', who=m.group(1), name=m.group(2), text=m.group(3), chapter=chapter)); continue
-            s = re.sub(r'\s*\[ON SCREEN:[^\]]*\]', '', s).strip()  # screen directions anywhere in a line
+            s = re.sub(r'\s*\[(?:ON SCREEN|MAP|KINETIC)\b[^\]]*\]', '', s).strip()  # screen directions anywhere in a line
             s = re.sub(r'\{[A-Z]\d+\}', '', s).strip()
             if not s: continue
             if units and units[-1]['kind'] == 'narr' and units[-1].get('open'):

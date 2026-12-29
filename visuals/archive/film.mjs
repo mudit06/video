@@ -60,7 +60,7 @@ if (mode === 'video') {
     const F = 'aformat=sample_rates=48000:channel_layouts=stereo'; let n = 2, mix = ['[v]'];
     let fc = `[1:a]${F}${mus ? ',asplit[v][sc]' : '[v]'}`;
     if (sfx) { a.push('-ss', String(from), '-i', sfx); fc += `;[${n}:a]${F},volume=0.8[fx]`; mix.push('[fx]'); n++; }
-    if (mus) { a.push('-stream_loop', '-1', '-i', mus); fc += `;[${n}:a]${F},volume=0.32,equalizer=f=2400:width_type=o:width=1.2:g=-4[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md]`; mix.push('[md]'); n++; }
+    if (mus) { a.push('-stream_loop', '-1', '-i', mus); fc += `;[${n}:a]${F},volume=${process.env.MUSIC_VOL || 0.32},equalizer=f=2400:width_type=o:width=1.2:g=-4[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md]`; mix.push('[md]'); n++; }
     fc += `;${mix.join('')}amix=inputs=${mix.length}:duration=first:normalize=0[mx]`;
     const LN = 'I=-14:TP=-1.5:LRA=11';
     const { spawnSync } = await import('child_process');

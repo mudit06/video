@@ -1,0 +1,181 @@
+{
+"id": "N02",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 6,
+"s": 0.33,
+"e": 3.38,
+"para": 0,
+"text": "In 1823, Cuba belonged to Spain."
+},
+{
+"n": 20,
+"s": 3.85,
+"e": 11.189,
+"para": 0,
+"text": "It was one of the richest colonies on earth, built on sugar,"
+},
+{
+"n": 18,
+"s": 12.099,
+"e": 19.979,
+"para": 1,
+"text": "That April, America's Secretary of State, John Quincy Adams,"
+},
+{
+"n": 11,
+"s": 20.449,
+"e": 24.079,
+"para": 1,
+"text": "And in that letter, he described Cuba with a strange image."
+},
+{
+"n": 16,
+"s": 24.989,
+"e": 32.109,
+"para": 2,
+"text": "There are laws of political gravitation, Adams wrote, just a"
+},
+{
+"n": 16,
+"s": 32.579,
+"e": 37.319,
+"para": 2,
+"text": "An apple torn from its tree by a storm cannot help but fall "
+},
+{
+"n": 16,
+"s": 37.789,
+"e": 44.409,
+"para": 2,
+"text": "And Cuba, he wrote, once separated from Spain, could gravita"
+},
+{
+"n": 7,
+"s": 45.319,
+"e": 47.579,
+"para": 3,
+"text": "In other words: don't grab the apple."
+},
+{
+"n": 1,
+"s": 48.049,
+"e": 48.589,
+"para": 3,
+"text": "Wait."
+},
+{
+"n": 3,
+"s": 49.059,
+"e": 49.909,
+"para": 3,
+"text": "It will fall."
+},
+{
+"n": 4,
+"s": 50.819,
+"e": 51.819,
+"para": 4,
+"text": "Look at this map."
+},
+{
+"n": 11,
+"s": 52.289,
+"e": 56.009,
+"para": 4,
+"text": "Cuba sits right across the mouth of the Gulf of Mexico."
+},
+{
+"n": 16,
+"s": 56.479,
+"e": 62.079,
+"para": 4,
+"text": "Every ship leaving New Orleans, and the whole Mississippi tr"
+},
+{
+"n": 8,
+"s": 62.549,
+"e": 65.349,
+"para": 4,
+"text": "Whoever held Cuba could watch America's back door."
+},
+{
+"n": 3,
+"s": 66.259,
+"e": 67.519,
+"para": 5,
+"text": "So America waited."
+},
+{
+"n": 5,
+"s": 67.989,
+"e": 69.479,
+"para": 5,
+"text": "And then, it stopped waiting."
+},
+{
+"n": 20,
+"s": 70.389,
+"e": 79.449,
+"para": 6,
+"text": "In 1848, President James Polk had his Secretary of State, Ja"
+},
+{
+"n": 9,
+"s": 80.359,
+"e": 82.809,
+"para": 7,
+"text": "How much would you pay for an entire island?"
+},
+{
+"n": 3,
+"s": 83.279,
+"e": 84.149,
+"para": 7,
+"text": "Take a guess."
+},
+{
+"n": 4,
+"s": 87.459,
+"e": 89.129,
+"para": 8,
+"text": "One hundred million dollars."
+},
+{
+"n": 3,
+"s": 89.599,
+"e": 90.619,
+"para": 8,
+"text": "Spain said no."
+},
+{
+"n": 4,
+"s": 91.529,
+"e": 93.119,
+"para": 9,
+"text": "Then came private armies."
+},
+{
+"n": 20,
+"s": 93.589,
+"e": 104.376,
+"para": 9,
+"text": "A Venezuelan-born general called Narciso L\u00f3pez launched expe"
+},
+{
+"n": 12,
+"s": 104.846,
+"e": 109.996,
+"para": 9,
+"text": "His last one failed in 1851, and Spain executed him in Havan"
+},
+{
+"n": 18,
+"s": 110.906,
+"e": 119.316,
+"para": 10,
+"text": "And in 1854, three American ambassadors met in Ostend, in Be"
+}
+]
+}

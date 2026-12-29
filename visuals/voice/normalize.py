@@ -51,6 +51,9 @@ RESPELL = [  # whole-word replacements, applied before numbers; from the recordi
     (r"\bDiocletian's\b", "Dye-oh-klee-shun's"), (r"\bDiocletian\b", 'Dye-oh-klee-shun'), (r"\bLactantius\b", 'Lak-tan-shus'), (r"\bdenarii\b", 'deh-nah-ree-eye'),
     (r"\bassignats\b", 'ass-ig-nats'), (r"\bassignat\b", 'ass-ig-nat'), (r"\bpengő\b", 'peng-guh'), (r"\bRentenmark\b", 'Ren-ten-mark'),
     (r"\bVolcker's\b", "Voll-ker's"), (r"\bVolcker\b", 'Voll-ker'), (r"\bRuhr\b", 'Roor'),
+    (r"\bDíaz-Canel\b", 'Dee-ahs Kah-nell'), (r"\bGuantánamo\b", 'Gwahn-tah-nah-moh'), (r"\bBatista\b", 'Bah-tees-tah'), (r"\bNarciso López\b", 'Nar-see-soh Loh-pez'),
+    (r"\bArkhipov\b", 'Ar-khee-poff'), (r"\bAnadyr\b", 'Ah-nah-deer'), (r"\bLemnitzer\b", 'Lem-nit-ser'), (r"\bMariel\b", 'Mah-ree-ell'), (r"\bB-59\b", 'B fifty-nine'),
+    (r"\bU-2\b", 'U two'), (r"\bF-35s\b", 'F thirty-fives'), (r"\bF-35\b", 'F thirty-five'), (r"\bGuterres\b", 'Goo-tair-ess'), (r"\bRaúl\b", 'Rah-ool'), (r"\bNicolás Maduro\b", 'Nee-koh-lahs Mah-doo-roh'),
     (r"\bguilders\b", 'gilders'), (r"\bQuincampoix\b", 'Kan-kom-pwah'), (r"\bKalgoorlie\b", 'Kal-goor-lee'), (r"\bWindarra\b", 'Win-darr-ah'),
 ]
 

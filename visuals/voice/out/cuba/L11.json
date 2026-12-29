@@ -1,0 +1,20 @@
+{
+"id": "L11",
+"voice": "bm_lewis",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 1.02,
+"para": 0,
+"text": "Okay."
+},
+{
+"n": 4,
+"s": 1.49,
+"e": 3.1,
+"para": 0,
+"text": "The pills didn't work."
+}
+]
+}

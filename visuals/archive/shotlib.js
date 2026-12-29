@@ -370,7 +370,7 @@ SHOT.subscribe = (t, d, p, ctx) => {
   const coins = p.imgs || []; coins.forEach((r, i) => { const im = cutOf(r); if (!im) return; const k = 220 / Math.max(im.width, im.height), a = ease(t, .2 + i * .25, .4);
     X.save(); X.globalAlpha = a; X.translate(260 + i * (W - 520) / Math.max(1, coins.length - 1), 330 + Math.sin(t * 1.3 + i) * 10); X.shadowColor = 'rgba(30,15,5,.4)'; X.shadowBlur = 20; X.drawImage(im, -im.width * k / 2, -im.height * k / 2, im.width * k, im.height * k); X.restore(); });
   inkSeg(200, 520, W - 200, 520, 4, P.shadow, ease(t, .3, 1.5), ctx.f, 4);
-  txt('THE HISTORY OF MONEY', W / 2, 640, F.serif(80, 800), P.ink, 'center', ease(t, .6, .5));
+  txt(p.title || 'THE HISTORY OF MONEY', W / 2, 640, F.serif(80, 800), P.ink, 'center', ease(t, .6, .5));
   const a = at(ctx, p, 'go', 2), k = t < a ? 0 : eBack(clamp((t - a) / .5)), done = t > a + 1.6;
   X.save(); X.translate(W / 2, 800); X.scale(k, k); X.fillStyle = done ? '#5A5550' : '#C4362B'; X.beginPath(); X.roundRect(-230, -55, 460, 110, 55); X.fill();
   txt(done ? 'SUBSCRIBED' : 'SUBSCRIBE', 0, 16, F.mono(48, 1), '#FBF6EA', 'center'); X.restore();

@@ -38,7 +38,7 @@ function buildTL() {
 }
 // ---------- sound-effect cues (format of the cinematic-film skill's build_sfx.py); gains stay low: felt, not noticed
 window.sfxCues = () => {
-  const C = [], at = (ph, from, s0) => { if (typeof ph === 'number') return s0 + ph; if (typeof ph !== 'string') return null; const j = findWord(ph, from); return j < 0 ? null : A.words[j].s; };
+  const C = [], at = (ph, from, s0, e) => { if (typeof ph === 'number') return s0 + ph; if (e && e.cues[ph] !== undefined) return s0 + e.cues[ph]; if (typeof ph !== 'string') return null; const j = findWord(ph, from); return j < 0 ? null : A.words[j].s; };
   const add = (type, t, gain, dur) => { if (t != null && t >= 0) C.push(dur ? { type, t: +t.toFixed(3), gain, dur } : { type, t: +t.toFixed(3), gain }); };
   TL.forEach((e, i) => { const sh = e.sh, s = e.s, ty = sh.type;
     if (ty === 'card') { add('riser', s - 1.25, .3, 1.2); add('impact', s + .1, .45); }
@@ -52,9 +52,10 @@ window.sfxCues = () => {
     else if (ty === 'ticker') add('click', s + .1, .22);
     else if (ty === 'endscreen') add('riser', s - 1.25, .25, 1.2);
     if (ty === 'montage') Object.values(e.cues).forEach(c => c != null && add('click', s + c, .22));
-    if (sh.stamp) add('stamp', sh.stampAt != null ? at(sh.stampAt, e.wi, s) : s + 1, .45);
-    (sh.circles || []).forEach(c => add('pencil', c.at != null ? at(c.at, e.wi, s) : s + 1, .18, 1.1));
+    if (sh.stamp) add('stamp', sh.stampAt != null ? at(sh.stampAt, e.wi, s, e) : s + 1, .45);
+    (sh.circles || []).forEach(c => add('pencil', c.at != null ? at(c.at, e.wi, s, e) : s + 1, .18, 1.1));
     (e.lines || []).forEach(l => add('pop', s + l.s, .1));
+    if (window.SFXMORE) SFXMORE(e, add, v => at(v, e.wi, s, e));   // a film's own shot types
   });
   for (const L of (window.LOOPS || [])) if (L.s < 1e8) add('click', L.s, .18);
   C.sort((a, b) => a.t - b.t);
@@ -65,7 +66,7 @@ function shotAt(t) { let lo = 0, hi = TL.length - 1; while (lo < hi) { const m =
 function drawShot(i, t, f) {
   const e = TL[i], lt = t - e.s, sh = e.sh;
   X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over'; X.filter = 'none';
-  X.save(); const fn = SHOT[sh.type]; if (!fn) { look('black', f); placeholder('shot type ' + sh.type); } else fn(lt, e.d, sh, { f, seed: i + 1, lines: e.lines, cue: k => e.cues[k] }); X.restore();
+  X.save(); const fn = SHOT[sh.type]; if (!fn) { look('black', f); placeholder('shot type ' + sh.type); } else fn(lt, e.d, sh, { f, seed: i + 1, lines: e.lines, cue: k => e.cues[k] ?? (Array.isArray(sh.cues) ? e.cues[sh.cues.indexOf(k)] : undefined) }); X.restore();
   if (sh.badge) meterBadge(sh.badge, lt);
 }
 const XF = .4;

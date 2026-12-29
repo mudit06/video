@@ -16,7 +16,7 @@ for u in A['units']:
 for i, u in enumerate(A['units']):  # the close: first narration after the last chapter's content that starts "Go back"
     if u['kind'] == 'narr' and u['text'].startswith('Go back to') and i > len(A['units']) * .8: out.insert(-1, f"{ts(u['s'])} The lesson"); break
 else:
-    CLOSE = {'bitcoin': 'The Coins That Never Moved'}
+    CLOSE = {'cuba': 'What Never Changed', 'bitcoin': 'The Coins That Never Moved'}
     for u in A['units']:
         if u['kind'] == 'narr' and u['chapter'] == 'CLOSE': out.insert(-1, f"{ts(u['s'])} {CLOSE.get(vid, 'The lesson')}"); break
 p = pathlib.Path(vid) / 'CHAPTERS.txt'; p.write_text('\n'.join(out) + '\n'); print(p.read_text())

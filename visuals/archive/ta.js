@@ -131,7 +131,7 @@ function bubble(text, cx, cy, tx, ty, t, opts = {}) {
 // ---------- parchment map
 const MAP = { polys: [] };
 async function loadLand() {
-  const topo = await (await fetch('atlas/land-50m.json')).json();
+  const topo = await (await fetch(`atlas/${window.LANDFILE || 'land-50m'}.json`)).json();
   const g = topojson.feature(topo, topo.objects.land);
   const geoms = g.features ? g.features.map(f => f.geometry) : [g.geometry];
   for (const geom of geoms) for (const poly of (geom.type === 'Polygon' ? [geom.coordinates] : geom.coordinates))

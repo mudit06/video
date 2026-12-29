@@ -1,0 +1,27 @@
+{
+"id": "N11",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 12,
+"s": 0.33,
+"e": 4.87,
+"para": 0,
+"text": "This channel tells the stories behind the headlines, from th"
+},
+{
+"n": 17,
+"s": 5.34,
+"e": 10.2,
+"para": 0,
+"text": "If you want to know how close the next part came to ending t"
+},
+{
+"n": 9,
+"s": 10.67,
+"e": 15.51,
+"para": 0,
+"text": "Because in October 1962, the ninety miles almost disappeared"
+}
+]
+}

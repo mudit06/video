@@ -19,6 +19,9 @@ CAST = {'N': ('am_michael', .95),   # narrator
         'C': ('am_puck', .88),      # sketch VOICE C
         'S': ('am_michael', .95)}   # Shorts openers (narrator)
 LEAD, TAIL, SENT, PARA = .3, .5, .36, .8   # seconds of silence: before, after, between sentences, between paragraphs
+HOLD = [   # planned silences: extra seconds after a paragraph that ends with this text (countdowns, held beats)
+    ('Take a guess.', 2.4), ('Pause for a second and guess.', 2.4), ('to kill one man do you think it found?', 2.4), ("Now here's the twist.", .5),
+    ('the Maine exploded.', .5), ('And one thing has never changed.', .9)]
 PAD0, PAD1, THR = .03, .08, .006          # keep this much around detected speech; speech threshold (RMS, 10 ms)
 FINISH = 'highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200,aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=9'
 
@@ -71,7 +74,9 @@ def main():
         voice, speed = CAST[s['who']]
         paras = [sentences(re.sub(r'\s*\[[^\]]*\]', '', p)) for p in s['paras']]    # never speak [directions]
         spoken = [[normalize(x) for x in para] for para in paras]
-        key = hashlib.sha1(json.dumps([voice, speed, LEAD, TAIL, SENT, PARA, PAD0, PAD1, THR, FINISH, spoken]).encode()).hexdigest()
+        hold = [next((x for h, x in HOLD if p.rstrip().endswith(h)), 0) for p in s['paras']]
+        if s['paras'][-1].strip() == 'Ninety miles.': hold[-1] = 2.4   # the closing beat: the ruler holds in silence
+        key = hashlib.sha1(json.dumps([voice, speed, LEAD, TAIL, SENT, PARA, PAD0, PAD1, THR, FINISH, spoken] + ([hold] if any(hold) else [])).encode()).hexdigest()
         dst = out / f"{s['id']}.wav"
         if not force and dst.exists() and (out / f"{s['id']}.json").exists() and man.get(s['id'], {}).get('key') == key:
             kept += 1; total += man[s['id']]['dur']; continue
@@ -82,14 +87,14 @@ def main():
             parts.append(np.zeros(int(sr * sec), dtype=np.float32)); pos += int(sr * sec)
         gap(LEAD)
         for pi, (para, sp) in enumerate(zip(paras, spoken)):
-            if pi: gap(PARA)
+            if pi: gap(PARA + hold[pi - 1])
             for si, (orig, txt) in enumerate(zip(para, sp)):
                 if si: gap(SENT)
                 w, sr = k.create(txt, voice=st, speed=speed, lang=lang)
                 a0, a1 = speech_span(w, sr); w = w[a0:a1].astype(np.float32)
                 timing.append(dict(n=len(tokens(orig)), s=round((pos + int(PAD0 * sr)) / sr, 3), e=round((pos + len(w) - int(PAD1 * sr)) / sr, 3), para=pi, text=orig[:60]))
                 parts.append(w); pos += len(w)
-        gap(TAIL)
+        gap(TAIL + hold[-1])
         wav = np.concatenate(parts)
         raw = out / f"{s['id']}.raw.wav"; sf.write(raw, wav, sr)
         tmp = out / f"{s['id']}.tmp.wav"

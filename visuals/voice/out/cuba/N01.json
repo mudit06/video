@@ -1,0 +1,202 @@
+{
+"id": "N01",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.33,
+"para": 0,
+"text": "Ninety miles."
+},
+{
+"n": 14,
+"s": 1.8,
+"e": 5.57,
+"para": 0,
+"text": "That's roughly how far it is from Key West to the coast of C"
+},
+{
+"n": 6,
+"s": 6.04,
+"e": 8.21,
+"para": 0,
+"text": "Closer than Miami is to Orlando."
+},
+{
+"n": 6,
+"s": 8.68,
+"e": 11.02,
+"para": 0,
+"text": "Closer than London is to Manchester."
+},
+{
+"n": 6,
+"s": 11.49,
+"e": 13.66,
+"para": 0,
+"text": "Closer than Sydney is to Canberra."
+},
+{
+"n": 25,
+"s": 14.57,
+"e": 25.34,
+"para": 1,
+"text": "At around two in the morning, Eastern time, on the twenty-ei"
+},
+{
+"n": 18,
+"s": 26.25,
+"e": 33.97,
+"para": 2,
+"text": "The US government says it destroyed attack drones, aerial an"
+},
+{
+"n": 24,
+"s": 34.44,
+"e": 43.5,
+"para": 2,
+"text": "Cuba's president says the claim is false, that one person wa"
+},
+{
+"n": 9,
+"s": 44.41,
+"e": 48.81,
+"para": 3,
+"text": "Within hours, Cuba had cut diplomatic relations with Washing"
+},
+{
+"n": 6,
+"s": 49.28,
+"e": 51.7,
+"para": 3,
+"text": "American flights to Havana were cancelled."
+},
+{
+"n": 20,
+"s": 52.17,
+"e": 59.61,
+"para": 3,
+"text": "And news outlets were calling it the most direct American at"
+},
+{
+"n": 4,
+"s": 60.52,
+"e": 61.74,
+"para": 4,
+"text": "Now here's the twist."
+},
+{
+"n": 5,
+"s": 63.15,
+"e": 64.37,
+"para": 5,
+"text": "None of this is new."
+},
+{
+"n": 15,
+"s": 65.28,
+"e": 71.08,
+"para": 6,
+"text": "For two hundred years, American leaders have looked across t"
+},
+{
+"n": 3,
+"s": 71.55,
+"e": 72.56,
+"para": 6,
+"text": "To buy Cuba."
+},
+{
+"n": 3,
+"s": 73.03,
+"e": 73.81,
+"para": 6,
+"text": "To seize it."
+},
+{
+"n": 3,
+"s": 74.28,
+"e": 74.94,
+"para": 6,
+"text": "To run it."
+},
+{
+"n": 3,
+"s": 75.41,
+"e": 76.17,
+"para": 6,
+"text": "To invade it."
+},
+{
+"n": 4,
+"s": 76.64,
+"e": 77.98,
+"para": 6,
+"text": "To poison its leader."
+},
+{
+"n": 15,
+"s": 78.45,
+"e": 83.49,
+"para": 6,
+"text": "And at least once, to stage fake attacks on Americans and bl"
+},
+{
+"n": 6,
+"s": 84.4,
+"e": 86.28,
+"para": 7,
+"text": "That last one isn't a theory."
+},
+{
+"n": 11,
+"s": 86.75,
+"e": 92.89,
+"para": 7,
+"text": "It's a government document, signed in 1962 and released in 1"
+},
+{
+"n": 13,
+"s": 93.8,
+"e": 97.98,
+"para": 8,
+"text": "So why can't the most powerful country on earth leave one is"
+},
+{
+"n": 15,
+"s": 98.45,
+"e": 103.28,
+"para": 8,
+"text": "What's been fact, what's been rumour, and what really happen"
+},
+{
+"n": 4,
+"s": 104.19,
+"e": 105.74,
+"para": 9,
+"text": "Remember the ninety miles."
+},
+{
+"n": 4,
+"s": 106.21,
+"e": 108.01,
+"para": 9,
+"text": "It explains almost everything."
+},
+{
+"n": 38,
+"s": 108.92,
+"e": 122.809,
+"para": 10,
+"text": "And stay to the end, because you'll see the memo where Ameri"
+},
+{
+"n": 13,
+"s": 123.719,
+"e": 128.039,
+"para": 11,
+"text": "And to understand it, we go back to 1823, and to an apple."
+}
+]
+}

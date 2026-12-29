@@ -1,0 +1,709 @@
+{
+ "morro": {
+  "title": "File:Collectie Nationaal Museum van Wereldculturen TM-60062394 Morro Castle Cuba Detroit photographic Co. (Gerelateerd).jpg",
+  "licence": "CC-BY-SA-3.0",
+  "kind": "h",
+  "query": "File:Collectie Nationaal Museum van Wereldculturen TM-60062394 Morro Castle Cuba Detroit photographic Co. (Gerelateerd).jpg",
+  "alts": []
+ },
+ "malecon_morro": {
+  "title": "File:Malecon, Morro Castle, Havana, Cuba (NYPL b12647398-67647).tiff",
+  "licence": "PD US expired; PD-scan (PD-US-expired)",
+  "kind": "h",
+  "query": "File:Malecon, Morro Castle, Havana, Cuba (NYPL b12647398-67647).tiff",
+  "alts": []
+ },
+ "habana_1866": {
+  "title": "File:Habana 1866 ciudad.jpg",
+  "licence": "PD-old-100-expired; PD-Art (PD-old-100-expired)",
+  "kind": "d",
+  "query": "File:Habana 1866 ciudad.jpg",
+  "alts": []
+ },
+ "regla_1857": {
+  "title": "File:Almacenes de Regla y parte de la bah\u00eda 1857.jpg",
+  "licence": "CC-Zero",
+  "kind": "p",
+  "query": "File:Almacenes de Regla y parte de la bah\u00eda 1857.jpg",
+  "alts": []
+ },
+ "ingenio_flor": {
+  "title": "File:Ingenio Flor de Cuba 1857.jpg",
+  "licence": "CC-Zero",
+  "kind": "p",
+  "query": "File:Ingenio Flor de Cuba 1857.jpg",
+  "alts": []
+ },
+ "ingenio_boil": {
+  "title": "File:Ingenio Flor de Cuba casa de calderas 1857.jpg",
+  "licence": "CC-Zero",
+  "kind": "p",
+  "query": "File:Ingenio Flor de Cuba casa de calderas 1857.jpg",
+  "alts": []
+ },
+ "ingenio_buena": {
+  "title": "File:Ingenio Buena-Vista 1857.jpg",
+  "licence": "CC-Zero",
+  "kind": "p",
+  "query": "File:Ingenio Buena-Vista 1857.jpg",
+  "alts": []
+ },
+ "jqa": {
+  "title": "File:John Quincy Adams by Gilbert Stuart, 1818.jpg",
+  "licence": "PD-old-100-expired; PD-Art (PD-old-auto-expired)",
+  "kind": "p",
+  "query": "File:John Quincy Adams by Gilbert Stuart, 1818.jpg",
+  "alts": []
+ },
+ "jqa_1828": {
+  "title": "File:Portrait of John Quincy Adams by Gilbert Stuart and Thomas Sully (Harvard University Collection H187).jpg",
+  "licence": "PD US expired",
+  "kind": "p",
+  "query": "File:Portrait of John Quincy Adams by Gilbert Stuart and Thomas Sully (Harvard University Collection H187).jpg",
+  "alts": []
+ },
+ "polk": {
+  "title": "File:JamesKPolkMissouriHistoricalSociety.jpg",
+  "licence": "PD US expired",
+  "kind": "h",
+  "query": "File:JamesKPolkMissouriHistoricalSociety.jpg",
+  "alts": []
+ },
+ "polk_cabinet": {
+  "title": "File:Polkcabinet1849.png",
+  "licence": "PD US expired",
+  "kind": "h",
+  "query": "File:Polkcabinet1849.png",
+  "alts": []
+ },
+ "lopez": {
+  "title": "File:Genl. Narcisso Lopez LCCN2003671554.jpg",
+  "licence": "PD US expired",
+  "kind": "d",
+  "query": "File:Genl. Narcisso Lopez LCCN2003671554.jpg",
+  "alts": []
+ },
+ "lopez_seizure": {
+  "title": "File:Seizure of Lopez, 1851.jpg",
+  "licence": "PD-old missing SDC copyright status",
+  "kind": "d",
+  "query": "File:Seizure of Lopez, 1851.jpg",
+  "alts": []
+ },
+ "ostend_cartoon": {
+  "title": "File:The Ostend doctrine. Practical Democrats carrying out the principle LCCN2003656587.jpg",
+  "licence": "PD US expired",
+  "kind": "d",
+  "query": "File:The Ostend doctrine. Practical Democrats carrying out the principle LCCN2003656587.jpg",
+  "alts": []
+ },
+ "mambises": {
+  "title": "File:CubanMambisesSixthCorps.jpg",
+  "licence": "PD-old-70-expired",
+  "kind": "h",
+  "query": "File:CubanMambisesSixthCorps.jpg",
+  "alts": []
+ },
+ "yellow_kids": {
+  "title": "File:PulitzerHearstWarYellowKids.jpg",
+  "licence": "PD US",
+  "kind": "d",
+  "query": "File:PulitzerHearstWarYellowKids.jpg",
+  "alts": []
+ },
+ "maine_entering": {
+  "title": "File:USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
+  "licence": "PD US",
+  "kind": "h",
+  "query": "File:USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
+  "alts": []
+ },
+ "maine_wreck": {
+  "title": "File:Maine Wreck (1898).jpg",
+  "licence": "PD US expired",
+  "kind": "h",
+  "query": "File:Maine Wreck (1898).jpg",
+  "alts": []
+ },
+ "maine_wreck2": {
+  "title": "File:Wreck of the U.S.S. Maine in Havana Harbor..tif",
+  "licence": "PD US",
+  "kind": "h",
+  "query": "File:Wreck of the U.S.S. Maine in Havana Harbor..tif",
+  "alts": []
+ },
+ "maine_wreck3": {
+  "title": "File:Detroit Photographic Company (0992).jpg",
+  "licence": "PD US",
+  "kind": "h",
+  "query": "File:Detroit Photographic Company (0992).jpg",
+  "alts": []
+ },
+ "remember1": {
+  "title": "File:Remember the Maine (NYPL Hades-667925-1269171).jpg",
+  "licence": "PD US expired; PD-US missing SDC copyright status",
+  "kind": "d",
+  "query": "File:Remember the Maine (NYPL Hades-667925-1269171).jpg",
+  "alts": []
+ },
+ "remember2": {
+  "title": "File:\"And, Boys, Remember the Maine!\" - DPLA - ee86f42aa7942eaa18f23e062ed63e30.jpg",
+  "licence": "PD US",
+  "kind": "d",
+  "query": "File:\"And, Boys, Remember the Maine!\" - DPLA - ee86f42aa7942eaa18f23e062ed63e30.jpg",
+  "alts": []
+ },
+ "remember3": {
+  "title": "File:Remember the Maine (Boston Public Library).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "d",
+  "query": "File:Remember the Maine (Boston Public Library).jpg",
+  "alts": []
+ },
+ "havana_1950s": {
+  "title": "File:Street traffic with classic green Chevrolet and Jeep taxi, Havana.jpg",
+  "licence": "CC-Zero",
+  "kind": "h",
+  "query": "File:Street traffic with classic green Chevrolet and Jeep taxi, Havana.jpg",
+  "alts": []
+ },
+ "tropicana": {
+  "title": "File:Havana - Tropicana Night Club, 1950s v.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Havana - Tropicana Night Club, 1950s v.jpg",
+  "alts": []
+ },
+ "tropicana2": {
+  "title": "File:Havana - Tropicana Night Club, 1950s.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Havana - Tropicana Night Club, 1950s.jpg",
+  "alts": []
+ },
+ "nacional": {
+  "title": "File:Havana - Hotel Nacional, 1950s.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Havana - Hotel Nacional, 1950s.jpg",
+  "alts": []
+ },
+ "riviera": {
+  "title": "File:Havana - Hotel Habana Riviera.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Havana - Hotel Habana Riviera.jpg",
+  "alts": []
+ },
+ "batista": {
+  "title": "File:Fulgencio Batista, 1938.jpg",
+  "licence": "PD-Harris-Ewing",
+  "kind": "h",
+  "query": "File:Fulgencio Batista, 1938.jpg",
+  "alts": []
+ },
+ "batista_1952": {
+  "title": "File:Fulgencio Batista, Coup d'\u00e9tat Camp Columbia Press Conference, 10-Mar-1952. Havana, Cuba.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Fulgencio Batista, Coup d'\u00e9tat Camp Columbia Press Conference, 10-Mar-1952. Havana, Cuba.jpg",
+  "alts": []
+ },
+ "lansky": {
+  "title": "File:Meyer Lansky NYWTS 1.jpg",
+  "licence": "PD New York World-Telegram & Sun",
+  "kind": "h",
+  "query": "File:Meyer Lansky NYWTS 1.jpg",
+  "alts": []
+ },
+ "castro_mats": {
+  "title": "File:Fidel Castro - MATS Terminal Washington 1959.jpg",
+  "licence": "PD U.S. News & World Report",
+  "kind": "h",
+  "query": "File:Fidel Castro - MATS Terminal Washington 1959.jpg",
+  "alts": []
+ },
+ "castro_wash": {
+  "title": "File:Fidel Castro in Washington.jpg",
+  "licence": "PD U.S. News & World Report",
+  "kind": "h",
+  "query": "File:Fidel Castro in Washington.jpg",
+  "alts": []
+ },
+ "castro_agrarian": {
+  "title": "File:1959-cubacastrosignagrarianreformlaw.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:1959-cubacastrosignagrarianreformlaw.jpg",
+  "alts": []
+ },
+ "granma": {
+  "title": "File:Cuba Yate Granma Museo.JPG",
+  "licence": "CC-BY-SA-3.0",
+  "kind": "h",
+  "query": "File:Cuba Yate Granma Museo.JPG",
+  "alts": []
+ },
+ "moncada": {
+  "title": "File:Cuartel Moncada 1.jpg",
+  "licence": "CC-BY-SA-4.0",
+  "kind": "h",
+  "query": "File:Cuartel Moncada 1.jpg",
+  "alts": []
+ },
+ "kennedy": {
+  "title": "File:John F. Kennedy, White House photo portrait, looking up.jpg",
+  "licence": "PD reviewed files",
+  "kind": "h",
+  "query": "File:John F. Kennedy, White House photo portrait, looking up.jpg",
+  "alts": []
+ },
+ "kennedy_col": {
+  "title": "File:John F. Kennedy, White House color photo portrait.jpg",
+  "licence": "PD Old auto: author died less than 50 years ago",
+  "kind": "h",
+  "query": "File:John F. Kennedy, White House color photo portrait.jpg",
+  "alts": []
+ },
+ "upmann_sign": {
+  "title": "File:H. Upmann factory La Madama.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:H. Upmann factory La Madama.jpg",
+  "alts": []
+ },
+ "refinery": {
+  "title": "File:Oil-refinery-cuba-1.jpg",
+  "licence": "CC-BY-SA-3.0,2.5,2.0,1.0",
+  "kind": "h",
+  "query": "File:Oil-refinery-cuba-1.jpg",
+  "alts": []
+ },
+ "cia_program": {
+  "title": "File:Annex No. 1 A Program of Covert Action Against the Castro Regime - DPLA - 001cfb135bd155bbf5e5c65dba4f81f8 (page 1).jpg",
+  "licence": "PD US",
+  "kind": "d",
+  "query": "File:Annex No. 1 A Program of Covert Action Against the Castro Regime - DPLA - 001cfb135bd155bbf5e5c65dba4f81f8 (page 1).jpg",
+  "alts": []
+ },
+ "taylor_memo": {
+  "title": "File:Maxwell Taylor Memo to the President Paramilitary Study Report. June 13, 1961 - DPLA - fd03e1fc2192292eedc91e381c7860f0.jpg",
+  "licence": "PD US",
+  "kind": "d",
+  "query": "File:Maxwell Taylor Memo to the President Paramilitary Study Report. June 13, 1961 - DPLA - fd03e1fc2192292eedc91e381c7860f0.jpg",
+  "alts": []
+ },
+ "kennedy_2506": {
+  "title": "File:Kennedy greet 2506 Brigade (1962-12-29).jpg",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:Kennedy greet 2506 Brigade (1962-12-29).jpg",
+  "alts": []
+ },
+ "kennedy_2506b": {
+  "title": "File:JFK Brigade 2506 meeting.jpg",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:JFK Brigade 2506 meeting.jpg",
+  "alts": []
+ },
+ "northwoods1": {
+  "title": "File:NorthwoodsMemorandum.jpg",
+  "licence": "PD US Government",
+  "kind": "d",
+  "query": "File:NorthwoodsMemorandum.jpg",
+  "alts": []
+ },
+ "northwoods8": {
+  "title": "File:NorthwoodsMemorandum8.png",
+  "licence": "PD US Government",
+  "kind": "d",
+  "query": "File:NorthwoodsMemorandum8.png",
+  "alts": []
+ },
+ "lemnitzer": {
+  "title": "File:GEN Lyman L. Lemnitzer, portrait as CSA.jpg",
+  "licence": "PD US Army",
+  "kind": "h",
+  "query": "File:GEN Lyman L. Lemnitzer, portrait as CSA.jpg",
+  "alts": []
+ },
+ "conch": {
+  "title": "File:Strombus gigas shell (queen conch) (San Salvador Island, Bahamas) 1 (15955706170).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "o",
+  "query": "File:Strombus gigas shell (queen conch) (San Salvador Island, Bahamas) 1 (15955706170).jpg",
+  "alts": []
+ },
+ "conch2": {
+  "title": "File:Lobatus gigas 01.jpg",
+  "licence": "CC-BY-SA-3.0",
+  "kind": "o",
+  "query": "File:Lobatus gigas 01.jpg",
+  "alts": []
+ },
+ "khrushchev_castro": {
+  "title": "File:Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg",
+  "licence": "PD US not renewed; PD-US missing SDC copyright status",
+  "kind": "h",
+  "query": "File:Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg",
+  "alts": []
+ },
+ "u2_nasa": {
+  "title": "File:U-2 Spy Plane With Fictitious NASA Markings - GPN-2000-000112.jpg",
+  "licence": "PD NASA",
+  "kind": "h",
+  "query": "File:U-2 Spy Plane With Fictitious NASA Markings - GPN-2000-000112.jpg",
+  "alts": []
+ },
+ "mrbm": {
+  "title": "File:MRBM Field Launch Site San Cristobal No. 2 14 October 1962 - NARA - 193927.tif",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:MRBM Field Launch Site San Cristobal No. 2 14 October 1962 - NARA - 193927.tif",
+  "alts": []
+ },
+ "jfk_speech": {
+  "title": "File:Reading copy of the radio and television report to the American people on the Soviet arms build-up in Cuba, 22 October 1962 - DPLA - 3d844daad0849364a59f749051226267 (page 26).jpg",
+  "licence": "PD US",
+  "kind": "d",
+  "query": "File:Reading copy of the radio and television report to the American people on the Soviet arms build-up in Cuba, 22 October 1962 - DPLA - 3d844daad0849364a59f749051226267 (page 26).jpg",
+  "alts": []
+ },
+ "anderson": {
+  "title": "File:Rudolf Anderson.jpg",
+  "licence": "PD US Air Force",
+  "kind": "h",
+  "query": "File:Rudolf Anderson.jpg",
+  "alts": []
+ },
+ "r12": {
+  "title": "File:Soviet-R-12-nuclear-ballistic missile.jpg",
+  "licence": "PD CIA",
+  "kind": "h",
+  "query": "File:Soviet-R-12-nuclear-ballistic missile.jpg",
+  "alts": []
+ },
+ "arkhipov": {
+  "title": "File:Vasili Arkhipov.jpg",
+  "licence": "CC-BY-SA-4.0",
+  "kind": "h",
+  "query": "File:Vasili Arkhipov.jpg",
+  "alts": []
+ },
+ "mariel1": {
+  "title": "File:Mariel Boatlift Refugee boats (7167081147).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Mariel Boatlift Refugee boats (7167081147).jpg",
+  "alts": []
+ },
+ "mariel2": {
+  "title": "File:Mariel Boatlift (7349227338).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Mariel Boatlift (7349227338).jpg",
+  "alts": []
+ },
+ "mariel3": {
+  "title": "File:El Tony and others during Mariel Boatlift (7349394034).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:El Tony and others during Mariel Boatlift (7349394034).jpg",
+  "alts": []
+ },
+ "mariel5": {
+  "title": "File:Pier B during Mariel Boatlift (7349393900).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Pier B during Mariel Boatlift (7349393900).jpg",
+  "alts": []
+ },
+ "camello": {
+  "title": "File:Camel Bus in Havana.jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Camel Bus in Havana.jpg",
+  "alts": []
+ },
+ "cessna": {
+  "title": "File:Cessna 337 Super Skymaster (3305135977).jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Cessna 337 Super Skymaster (3305135977).jpg",
+  "alts": []
+ },
+ "coolidge": {
+  "title": "File:President Calvin Coolidge spreekt op 16 januari 1928 bij het Pan-Amerikaanse congres in Havanna, SFA005001264.jpg",
+  "licence": "PD-anon-70-EU; PD US",
+  "kind": "h",
+  "query": "File:President Calvin Coolidge spreekt op 16 januari 1928 bij het Pan-Amerikaanse congres in Havanna, SFA005001264.jpg",
+  "alts": []
+ },
+ "rickover": {
+  "title": "File:Hyman Rickover 1955.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:Hyman Rickover 1955.jpg",
+  "alts": []
+ },
+ "rickover2": {
+  "title": "File:Hyman Rickover inspecting USS Nautilus.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:Hyman Rickover inspecting USS Nautilus.jpg",
+  "alts": []
+ },
+ "gitmo_1916": {
+  "title": "File:Guantanamo Bay Naval Base, Cuba, 1916 \u2027 2.jpg",
+  "licence": "PD US expired",
+  "kind": "h",
+  "query": "File:Guantanamo Bay Naval Base, Cuba, 1916 \u2027 2.jpg",
+  "alts": []
+ },
+ "cane_cutting": {
+  "title": "File:Cutting Cane, Sugar Industry, Cuba (NYPL b12647398-67658).tiff",
+  "licence": "PD US expired; PD-scan (PD-US-expired)",
+  "kind": "h",
+  "query": "File:Cutting Cane, Sugar Industry, Cuba (NYPL b12647398-67658).tiff",
+  "alts": []
+ },
+ "cane_cutting2": {
+  "title": "File:Cuba - Cutting sugar cane.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Cuba - Cutting sugar cane.jpg",
+  "alts": []
+ },
+ "sierra": {
+  "title": "File:Fidel Castro and his men in the Sierra Maestra.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Fidel Castro and his men in the Sierra Maestra.jpg",
+  "alts": []
+ },
+ "castro_entry": {
+  "title": "File:Fidel Castro's entry into Havana, 1959.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Fidel Castro's entry into Havana, 1959.jpg",
+  "alts": []
+ },
+ "b59": {
+  "title": "File:Soviet b-59 submarine.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:Soviet b-59 submarine.jpg",
+  "alts": []
+ },
+ "anosov": {
+  "title": "File:P-3A VP-44 over USS Barry (DD-933) and Metallurg Anosov during Cuban Missile Crisis 1962.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:P-3A VP-44 over USS Barry (DD-933) and Metallurg Anosov during Cuban Missile Crisis 1962.jpg",
+  "alts": []
+ },
+ "blockade": {
+  "title": "File:Blockade over Cuba, 1962.jpg",
+  "licence": "PD US not renewed",
+  "kind": "h",
+  "query": "File:Blockade over Cuba, 1962.jpg",
+  "alts": []
+ },
+ "stevenson": {
+  "title": "File:Adlai Stevenson shows missiles to UN Security Council with David Parker standing.jpg",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:Adlai Stevenson shows missiles to UN Security Council with David Parker standing.jpg",
+  "alts": []
+ },
+ "mrbm_san": {
+  "title": "File:Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+  "alts": []
+ },
+ "irbm": {
+  "title": "File:Aerial Photograph of Intercontinental Range Ballistic Missile Launch Site Number One at Guanajay, Cuba - NARA - 193934.tif",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:Aerial Photograph of Intercontinental Range Ballistic Missile Launch Site Number One at Guanajay, Cuba - NARA - 193934.tif",
+  "alts": []
+ },
+ "embassy": {
+  "title": "File:US Embassy in Havana, Cuba.jpg",
+  "licence": "CC-BY-4.0",
+  "kind": "h",
+  "query": "File:US Embassy in Havana, Cuba.jpg",
+  "alts": []
+ },
+ "roulette": {
+  "title": "File:La Roulette in the Casino, from Monte-Carlo, 2nd Serie MET DP824612.jpg",
+  "licence": "CC-Zero",
+  "kind": "h",
+  "query": "File:La Roulette in the Casino, from Monte-Carlo, 2nd Serie MET DP824612.jpg",
+  "alts": []
+ },
+ "roulette2": {
+  "title": "File:Table de Roulette, Casino de Monte Carlo (Carte Postale Ancienne).jpg",
+  "licence": "PD-old missing SDC copyright status; PD-old-70-expired",
+  "kind": "h",
+  "query": "File:Table de Roulette, Casino de Monte Carlo (Carte Postale Ancienne).jpg",
+  "alts": []
+ },
+ "palace_1928": {
+  "title": "File:Cuban Presidental Palace, 1928 photo by Wide World.jpg",
+  "licence": "PD US expired",
+  "kind": "h",
+  "query": "File:Cuban Presidental Palace, 1928 photo by Wide World.jpg",
+  "alts": []
+ },
+ "mrbm_sa2": {
+  "title": "File:Aerial photo of an SA-2 site in cuba 1.jpg",
+  "licence": "PD US Air Force",
+  "kind": "h",
+  "query": "File:Aerial photo of an SA-2 site in cuba 1.jpg",
+  "alts": []
+ },
+ "batista_plan": {
+  "title": "File:General Fulgencio Batista viewing model of presidential palace in the Plan Piloto presidential palace Havana Cuba. 1958.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:General Fulgencio Batista viewing model of presidential palace in the Plan Piloto presidential palace Havana Cuba. 1958.jpg",
+  "alts": []
+ },
+ "barbudos": {
+  "title": "File:Barbudos - Fidel Castro and Camilo Cienfuegos.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Barbudos - Fidel Castro and Camilo Cienfuegos.jpg",
+  "alts": []
+ },
+ "granma2": {
+  "title": "File:Iate Granma.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:Iate Granma.jpg",
+  "alts": []
+ },
+ "eisenhower": {
+  "title": "File:Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+  "licence": "Executive Office of the President files",
+  "kind": "h",
+  "query": "File:Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+  "alts": []
+ },
+ "salinger": {
+  "title": "File:Press Secretary Pierre Salinger with Visitor (14190800322).jpg",
+  "licence": "Files from Flickr's 'The Commons'",
+  "kind": "h",
+  "query": "File:Press Secretary Pierre Salinger with Visitor (14190800322).jpg",
+  "alts": []
+ },
+ "upmann": {
+  "title": "File:H upmann magnum50 el2005.jpg",
+  "licence": "CC-BY-SA-3.0,2.5,2.0,1.0",
+  "kind": "h",
+  "query": "File:H upmann magnum50 el2005.jpg",
+  "alts": []
+ },
+ "brigade_landing": {
+  "title": "File:2506-landing (1).jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:2506-landing (1).jpg",
+  "alts": []
+ },
+ "brigade_houston": {
+  "title": "File:2506-houston.jpg",
+  "licence": "PD Cuba",
+  "kind": "h",
+  "query": "File:2506-houston.jpg",
+  "alts": []
+ },
+ "church": {
+  "title": "File:FrankChurch.jpg",
+  "licence": "PD US Congress",
+  "kind": "h",
+  "query": "File:FrankChurch.jpg",
+  "alts": []
+ },
+ "khrushchev": {
+  "title": "File:Nikita Khruchchev Colour.jpg",
+  "licence": "PD US Government",
+  "kind": "h",
+  "query": "File:Nikita Khruchchev Colour.jpg",
+  "alts": []
+ },
+ "u2": {
+  "title": "File:U-2 flight.jpg",
+  "licence": "PD US not renewed",
+  "kind": "h",
+  "query": "File:U-2 flight.jpg",
+  "alts": []
+ },
+ "mrbm2": {
+  "title": "File:Kubkrise1962MRBMSite1.jpg",
+  "licence": "PD US Air Force",
+  "kind": "h",
+  "query": "File:Kubkrise1962MRBMSite1.jpg",
+  "alts": []
+ },
+ "jupiter": {
+  "title": "File:Jupiter missile deployment in Turkey.jpg",
+  "licence": "PD US Army",
+  "kind": "h",
+  "query": "File:Jupiter missile deployment in Turkey.jpg",
+  "alts": []
+ },
+ "world98": {
+  "title": "File:World98.jpg",
+  "licence": "PD US expired",
+  "kind": "d",
+  "query": "File:World98.jpg",
+  "alts": []
+ },
+ "b36_escort": {
+  "title": "File:USS Charles P. Cecil (DD-835) and a Martin SP-5B Marlin of VP-45 escort the Soviet submarine B-36 during the Cuban Missile Crisis, in October 1962.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:USS Charles P. Cecil (DD-835) and a Martin SP-5B Marlin of VP-45 escort the Soviet submarine B-36 during the Cuban Missile Crisis, in October 1962.jpg",
+  "alts": []
+ },
+ "krasnograd": {
+  "title": "File:Soviet freighter Krasnograd steams for Cuba in September 1962.jpg",
+  "licence": "PD US Navy",
+  "kind": "h",
+  "query": "File:Soviet freighter Krasnograd steams for Cuba in September 1962.jpg",
+  "alts": []
+ },
+ "jupiter_pad": {
+  "title": "File:Jupiter emplacement.jpg",
+  "licence": "PD US Air Force",
+  "kind": "h",
+  "query": "File:Jupiter emplacement.jpg",
+  "alts": []
+ },
+ "bicycle": {
+  "title": "File:Havana street with bicycle 2004.jpg",
+  "licence": "CC-BY-2.0",
+  "kind": "h",
+  "query": "File:Havana street with bicycle 2004.jpg",
+  "alts": []
+ },
+ "buchanan": {
+  "title": "File:James Buchanan.jpg",
+  "licence": "PD-old missing SDC copyright status; PD Old",
+  "kind": "h",
+  "query": "File:James Buchanan.jpg",
+  "alts": []
+ },
+ "scandal": {
+  "title": "File:Anything for a scandal (LOC) (15050173076).jpg",
+  "licence": "Files from Flickr's 'The Commons'",
+  "kind": "d",
+  "query": "File:Anything for a scandal (LOC) (15050173076).jpg",
+  "alts": []
+ }
+}

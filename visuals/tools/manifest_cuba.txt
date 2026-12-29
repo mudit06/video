@@ -1,0 +1,106 @@
+# America vs CUBA (video 5): slug | File:Title | kind. Licence is checked by assets.py and logged in assets/cuba/CREDITS.csv
+morro|File:Collectie Nationaal Museum van Wereldculturen TM-60062394 Morro Castle Cuba Detroit photographic Co. (Gerelateerd).jpg|h
+malecon_morro|File:Malecon, Morro Castle, Havana, Cuba (NYPL b12647398-67647).tiff|h
+habana_1866|File:Habana 1866 ciudad.jpg|d
+regla_1857|File:Almacenes de Regla y parte de la bahía 1857.jpg|p
+ingenio_flor|File:Ingenio Flor de Cuba 1857.jpg|p
+ingenio_boil|File:Ingenio Flor de Cuba casa de calderas 1857.jpg|p
+ingenio_buena|File:Ingenio Buena-Vista 1857.jpg|p
+jqa|File:John Quincy Adams by Gilbert Stuart, 1818.jpg|p
+jqa_1828|File:Portrait of John Quincy Adams by Gilbert Stuart and Thomas Sully (Harvard University Collection H187).jpg|p
+polk|File:JamesKPolkMissouriHistoricalSociety.jpg|h
+polk_cabinet|File:Polkcabinet1849.png|h
+lopez|File:Genl. Narcisso Lopez LCCN2003671554.jpg|d
+lopez_seizure|File:Seizure of Lopez, 1851.jpg|d
+ostend_cartoon|File:The Ostend doctrine. Practical Democrats carrying out the principle LCCN2003656587.jpg|d
+mambises|File:CubanMambisesSixthCorps.jpg|h
+yellow_kids|File:PulitzerHearstWarYellowKids.jpg|d
+maine_entering|File:USS Maine entering Havana harbor HD-SN-99-01929.JPEG|h
+maine_wreck|File:Maine Wreck (1898).jpg|h
+maine_wreck2|File:Wreck of the U.S.S. Maine in Havana Harbor..tif|h
+maine_wreck3|File:Detroit Photographic Company (0992).jpg|h
+remember1|File:Remember the Maine (NYPL Hades-667925-1269171).jpg|d
+remember2|File:"And, Boys, Remember the Maine!" - DPLA - ee86f42aa7942eaa18f23e062ed63e30.jpg|d
+remember3|File:Remember the Maine (Boston Public Library).jpg|d
+havana_1950s|File:Street traffic with classic green Chevrolet and Jeep taxi, Havana.jpg|h
+tropicana|File:Havana - Tropicana Night Club, 1950s v.jpg|h
+tropicana2|File:Havana - Tropicana Night Club, 1950s.jpg|h
+nacional|File:Havana - Hotel Nacional, 1950s.jpg|h
+riviera|File:Havana - Hotel Habana Riviera.jpg|h
+batista|File:Fulgencio Batista, 1938.jpg|h
+batista_1952|File:Fulgencio Batista, Coup d'état Camp Columbia Press Conference, 10-Mar-1952. Havana, Cuba.jpg|h
+batista_plan|File:General Fulgencio Batista viewing model of presidential palace in the Plan Piloto presidential palace Havana Cuba. 1958.jpg|h
+lansky|File:Meyer Lansky NYWTS 1.jpg|h
+castro_mats|File:Fidel Castro - MATS Terminal Washington 1959.jpg|h
+castro_wash|File:Fidel Castro in Washington.jpg|h
+barbudos|File:Barbudos - Fidel Castro and Camilo Cienfuegos.jpg|h
+castro_agrarian|File:1959-cubacastrosignagrarianreformlaw.jpg|h
+granma|File:Cuba Yate Granma Museo.JPG|h
+granma2|File:Iate Granma.jpg|h
+granma_men|File:Expedicionarios-del-yate-granma.jpg|h
+moncada|File:Cuartel Moncada 1.jpg|h
+eisenhower|File:Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg|h
+kennedy|File:John F. Kennedy, White House photo portrait, looking up.jpg|h
+kennedy_col|File:John F. Kennedy, White House color photo portrait.jpg|h
+salinger|File:Press Secretary Pierre Salinger with Visitor (14190800322).jpg|h
+upmann|File:H upmann magnum50 el2005.jpg|h
+upmann_sign|File:H. Upmann factory La Madama.jpg|h
+refinery|File:Oil-refinery-cuba-1.jpg|h
+brigade_landing|File:2506-landing (1).jpg|h
+brigade_houston|File:2506-houston.jpg|h
+skyhawks|File:A4D-2 Skyhawks of VA-34 in flight over USS Essex (CVS-9) during the Bay of Pigs Invasion in April 1961.jpg|h
+cia_program|File:Annex No. 1 A Program of Covert Action Against the Castro Regime - DPLA - 001cfb135bd155bbf5e5c65dba4f81f8 (page 1).jpg|d
+taylor_memo|File:Maxwell Taylor Memo to the President Paramilitary Study Report. June 13, 1961 - DPLA - fd03e1fc2192292eedc91e381c7860f0.jpg|d
+kennedy_2506|File:Kennedy greet 2506 Brigade (1962-12-29).jpg|h
+kennedy_2506b|File:JFK Brigade 2506 meeting.jpg|h
+northwoods1|File:NorthwoodsMemorandum.jpg|d
+northwoods8|File:NorthwoodsMemorandum8.png|d
+church|File:FrankChurch.jpg|h
+lemnitzer|File:GEN Lyman L. Lemnitzer, portrait as CSA.jpg|h
+conch|File:Strombus gigas shell (queen conch) (San Salvador Island, Bahamas) 1 (15955706170).jpg|o
+conch2|File:Lobatus gigas 01.jpg|o
+khrushchev|File:Nikita Khruchchev Colour.jpg|h
+khrushchev_castro|File:Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg|h
+u2|File:U-2 flight.jpg|h
+u2_nasa|File:U-2 Spy Plane With Fictitious NASA Markings - GPN-2000-000112.jpg|h
+mrbm|File:MRBM Field Launch Site San Cristobal No. 2 14 October 1962 - NARA - 193927.tif|h
+mrbm2|File:Kubkrise1962MRBMSite1.jpg|h
+jfk_speech|File:Reading copy of the radio and television report to the American people on the Soviet arms build-up in Cuba, 22 October 1962 - DPLA - 3d844daad0849364a59f749051226267 (page 26).jpg|d
+anderson|File:Rudolf Anderson.jpg|h
+jupiter|File:Jupiter missile deployment in Turkey.jpg|h
+r12|File:Soviet-R-12-nuclear-ballistic missile.jpg|h
+arkhipov|File:Vasili Arkhipov.jpg|h
+mariel1|File:Mariel Boatlift Refugee boats (7167081147).jpg|h
+mariel2|File:Mariel Boatlift (7349227338).jpg|h
+mariel3|File:El Tony and others during Mariel Boatlift (7349394034).jpg|h
+mariel4|File:Mariel Refugees.jpg|h
+mariel5|File:Pier B during Mariel Boatlift (7349393900).jpg|h
+camello|File:Camel Bus in Havana.jpg|h
+cessna|File:Cessna 337 Super Skymaster (3305135977).jpg|h
+coolidge|File:President Calvin Coolidge spreekt op 16 januari 1928 bij het Pan-Amerikaanse congres in Havanna, SFA005001264.jpg|h
+world98|File:World98.jpg|d
+rickover|File:Hyman Rickover 1955.jpg|h
+rickover2|File:Hyman Rickover inspecting USS Nautilus.jpg|h
+gitmo_1916|File:Guantanamo Bay Naval Base, Cuba, 1916 ‧ 2.jpg|h
+cane_cutting|File:Cutting Cane, Sugar Industry, Cuba (NYPL b12647398-67658).tiff|h
+cane_cutting2|File:Cuba - Cutting sugar cane.jpg|h
+sierra|File:Fidel Castro and his men in the Sierra Maestra.jpg|h
+castro_entry|File:Fidel Castro's entry into Havana, 1959.jpg|h
+b36_escort|File:USS Charles P. Cecil (DD-835) and a Martin SP-5B Marlin of VP-45 escort the Soviet submarine B-36 during the Cuban Missile Crisis, in October 1962.jpg|h
+b59|File:Soviet b-59 submarine.jpg|h
+anosov|File:P-3A VP-44 over USS Barry (DD-933) and Metallurg Anosov during Cuban Missile Crisis 1962.jpg|h
+krasnograd|File:Soviet freighter Krasnograd steams for Cuba in September 1962.jpg|h
+blockade|File:Blockade over Cuba, 1962.jpg|h
+stevenson|File:Adlai Stevenson shows missiles to UN Security Council with David Parker standing.jpg|h
+mrbm_san|File:Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif|h
+irbm|File:Aerial Photograph of Intercontinental Range Ballistic Missile Launch Site Number One at Guanajay, Cuba - NARA - 193934.tif|h
+jupiter_pad|File:Jupiter emplacement.jpg|h
+bicycle|File:Havana street with bicycle 2004.jpg|h
+embassy|File:US Embassy in Havana, Cuba.jpg|h
+roulette|File:La Roulette in the Casino, from Monte-Carlo, 2nd Serie MET DP824612.jpg|h
+roulette2|File:Table de Roulette, Casino de Monte Carlo (Carte Postale Ancienne).jpg|h
+palace_1928|File:Cuban Presidental Palace, 1928 photo by Wide World.jpg|h
+mrbm_sa2|File:Aerial photo of an SA-2 site in cuba 1.jpg|h
+departure_1910|File:Departure of U.S.S. South Carolina from Havana Harbor, April 7, 1910.jpg|h
+buchanan|File:James Buchanan.jpg|h
+scandal|File:Anything for a scandal (LOC) (15050173076).jpg|d
