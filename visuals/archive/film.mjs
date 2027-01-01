@@ -71,6 +71,7 @@ if (mode === 'video') {
       const j = JSON.parse((String(meas).match(/\{[^{}]*"input_i"[^{}]*\}/) || [])[0]);
       ln += `:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true`;
     } catch (e) {}
+    if (opt('tp')) ln += ',aresample=48000,alimiter=limit=0.75:attack=3:release=60:level=false';   // keep AAC overshoot under -1 dBTP
     execFileSync('ffmpeg', [...a, '-filter_complex', fc + `;[mx]${ln}[out]`, '-map', '0:v', '-map', '[out]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   }
   for (const p of parts) if (p) fs.rmSync(p); console.log('done', out, ((Date.now() - t0) / 60000).toFixed(1), 'min');
