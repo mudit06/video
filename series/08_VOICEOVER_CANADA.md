@@ -31,6 +31,8 @@ It's the latest round in the biggest trade fight between the two countries in li
 
 Now here's the twist.
 
+[PAUSE: 0.5]
+
 None of this is new.
 
 America has tried to take Canada before. It invited Canada to join. It invaded. Twice. It burned a Canadian capital. And Britain burned America's. {A7}
@@ -106,6 +108,8 @@ The former president, Thomas Jefferson, was confident. In August 1812 he wrote t
 [QUOTE, typed on screen: "The acquisition of Canada this year, as far as the neighborhood of Quebec, will be a mere matter of marching…" Thomas Jefferson to William Duane, 4 August 1812]
 
 A mere matter of marching. {A14}
+
+[PAUSE: 0.4]
 
 It wasn't.
 
@@ -237,6 +241,8 @@ For the next forty years, the big argument between the two countries wasn't abou
 In 1891, Canada's first prime minister, John A. Macdonald, fought an election against a rival who wanted unrestricted free trade with the United States. Macdonald's posters read:
 
 [ON SCREEN: poster text: "THE OLD FLAG · THE OLD POLICY · THE OLD LEADER"]
+
+[PAUSE: 3]
 
 He won. {A31}
 
@@ -467,6 +473,8 @@ Canada's case. Canada says it is not a source of fentanyl, and points to America
 
 [ON SCREEN: both columns hold for 4 seconds, equal length, no verdict]
 
+[PAUSE: 3.5]
+
 What both sides agree on is the size of what's at stake. Eight hundred and seventy-two billion dollars of trade a year. Canada is the top export market for twenty-seven American states. And most of the foreign crude oil America buys comes from Canada. {A67}
 
 [ON SCREEN: "62% OF US CRUDE IMPORTS (2024)"]
@@ -486,6 +494,8 @@ And for two hundred and fifty years, whenever the question was whether Canada wo
 
 No.
 
+[PAUSE: 1]
+
 But look at what happened in between. The warships left the lakes. The pig war ended without a shot. The two armies fought side by side. A town of under ten thousand fed six and a half thousand strangers. And some car parts now cross a border seven or eight times before the car is done.
 
 The two countries are so tangled together that a fight between them is, in a way, a fight with yourself.
@@ -496,9 +506,11 @@ So, what do you think? Tell me in the comments, and tell me which country you're
 
 Remember the line. It explains almost everything.
 
+[END SCREEN: Cuba film left, subscribe centre, Gold film right]
+
 And if you want to see what happens when America looks south instead of north, our film on the entire history of America and Cuba is right here.
 
-[END SCREEN: Cuba film left, subscribe centre, Gold film right]
+[PAUSE: 7]
 
 ---
 

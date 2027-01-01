@@ -51,8 +51,27 @@ RESPELL = [  # whole-word replacements, applied before numbers; from the recordi
     (r"\bDiocletian's\b", "Dye-oh-klee-shun's"), (r"\bDiocletian\b", 'Dye-oh-klee-shun'), (r"\bLactantius\b", 'Lak-tan-shus'), (r"\bdenarii\b", 'deh-nah-ree-eye'),
     (r"\bassignats\b", 'ass-ig-nats'), (r"\bassignat\b", 'ass-ig-nat'), (r"\bpengő\b", 'peng-guh'), (r"\bRentenmark\b", 'Ren-ten-mark'),
     (r"\bVolcker's\b", "Voll-ker's"), (r"\bVolcker\b", 'Voll-ker'), (r"\bRuhr\b", 'Roor'),
+    (r"\bSection 338\b", 'Section three thirty-eight'), (r"\bUSMCA\b", 'U-S-M-C-A'), (r"\bCUSMA\b", 'Kuzma'),
     (r"\bguilders\b", 'gilders'), (r"\bQuincampoix\b", 'Kan-kom-pwah'), (r"\bKalgoorlie\b", 'Kal-goor-lee'), (r"\bWindarra\b", 'Win-darr-ah'),
 ]
+
+
+# Names eSpeak says wrong, fixed in its own phoneme output (checked with Tokenizer.phonemize): (what it says, what it should say)
+IPA = [(r'[ˈˌ]?æɹuːst[ˈˌ]?ʊk', 'əɹˈuːstʊk'),        # Aroostook: uh-ROO-stook
+       (r't[ˈˌ]?ɛkəms[ˈˌ]?eɪ', 'təkˈʌmsə'),          # Tecumseh: tuh-KUM-suh
+       (r'kw[ˈˌ]iːnstən', 'kwˈiːnztən'),             # Queenston: KWEENZ-tun
+       (r'ʃ[ˈˌ]ɜːdaʊn', 'ʃˈɪɹdaʊn'),                 # Sheardown: SHEER-down
+       (r'b[ˈˌ]ɑːmɑːɹk', 'bˈoʊmɑːɹk'),               # Bomarc: BOH-mark
+       (r'l[ˈˌ]ɔːɹiɚ', 'lˈɔːɹiˌeɪ'),                 # Laurier: LOR-ee-ay
+       (r'tʃ[ˈˌ]æmpleɪn', 'ʃæmplˈeɪn'),              # Champlain: sham-PLAIN
+       (r't[ˈˌ]?ɹ[ˈˌ]?uːdoʊ', 'tɹuːdˈoʊ'),           # Trudeau: troo-DOH
+       (r's[ˈˌ]ɛkɔːɹd', 'sˈiːkɔːɹd')]                # Secord: SEE-cord
+
+
+def fix_ipa(ph):
+    out = ph
+    for a, b in IPA: out = re.sub(a, b, out)
+    return out if out != ph else None
 
 
 def money(m):

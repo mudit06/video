@@ -125,4 +125,32 @@ def inflation_b():  # the loaf that never changes, and its 1923 price tag
     text(d, (40, 590), 'ONE LOAF OF BREAD', font('OldStandard-Bold.ttf', 100), (244, 232, 205), 6, (30, 18, 10))
     grain(im.convert('RGB'), 6).save(OUT / 'inflation_B.jpg', quality=92)
 
+def canada_a():  # the border line, drawn in code (thumb_canada_line.mjs), navy side and maple side
+    im = Image.open(OUT / '_line.png').convert('RGB').resize((W, H), Image.LANCZOS); im = Image.eval(im, lambda v: min(255, int(v * 1.28 + 6))).convert('RGBA')
+    tint = Image.new('RGBA', (W, H)); td = ImageDraw.Draw(tint)
+    td.polygon([(0, 0), (W, 0), (0, H)], fill=(31, 58, 125, 120)); td.polygon([(W, 0), (W, H), (0, H)], fill=(200, 16, 46, 105))
+    strip = Image.new('L', (W, H), 255); sd = ImageDraw.Draw(strip); sd.line([(-60, H + 95), (W + 60, 35)], fill=40, width=150); sd.polygon([(612, 262), (640, 300), (652, 475), (572, 475), (588, 300)], fill=0); tint.putalpha(Image.composite(tint.getchannel('A'), Image.new('L', (W, H), 0), strip.filter(ImageFilter.GaussianBlur(9)))); im.alpha_composite(tint)
+    d = ImageDraw.Draw(im); text(d, (44, 30), '250', font('OldStandard-Bold.ttf', 250), (250, 240, 215), 10, (10, 8, 6)); text(d, (W - 44, H - 210), 'YEARS', font('OldStandard-Bold.ttf', 180), (250, 240, 215), 10, (10, 8, 6), 'ra')
+    d.rounded_rectangle((W - 232, 34, W - 34, 134), radius=12, fill=(200, 16, 46, 255), outline=(250, 240, 215, 255), width=5); d.text((W - 133, 84), '35%', font=font('PlexMono-Bold.ttf', 74), fill=(255, 250, 238), anchor='mm')
+    grain(im.convert('RGB'), 6).save(OUT / 'canada_A.jpg', quality=92)
+
+def canada_b():  # Washington burning, 1814 (engraving of 1876, public domain)
+    import json
+    src = Image.open(R.parent / 'assets/canada/washington_1876.jpg').convert('RGB'); k = max(W / src.width, H / src.height); src = src.resize((int(src.width * k) + 1, int(src.height * k) + 1), Image.LANCZOS); y0 = int((src.height - H) * .25); src = src.crop((0, y0, W, y0 + H))
+    im = ImageOps.colorize(ImageOps.autocontrast(ImageOps.grayscale(src), 1), (30, 12, 6), (255, 214, 150), (196, 84, 34)).convert('RGBA')
+    fade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); fd = ImageDraw.Draw(fade)
+    for y in range(360, H): fd.line([(0, y), (W, y)], fill=(16, 8, 5, int(min(215, (y - 360) * 1.1))))
+    im.alpha_composite(fade); im = vignette(im.convert('RGB'), .35).convert('RGBA')
+    NA = json.loads((R / 'na.js').read_text().split('=', 1)[1].rstrip().rstrip(';')); S = 3; L = Image.new('RGBA', (360 * S, 300 * S), (0, 0, 0, 0)); ld = ImageDraw.Draw(L)
+    prov = ['Ontario', 'Québec', 'Nova Scotia', 'New Brunswick', 'Manitoba', 'British Columbia', 'Prince Edward Island', 'Saskatchewan', 'Alberta', 'Newfoundland and Labrador', 'Northwest Territories', 'Yukon', 'Nunavut']
+    import math
+    pj = lambda lo, la: ((165 + (90 - la) * 6.3 * math.sin(math.radians(lo + 96))) * S, (-30 + (90 - la) * 6.3 * math.cos(math.radians(lo + 96))) * S)
+    rings = [[pj(*q) for q in r] for n in prov for r in NA['states'][n] if len(r) > 2]
+    for r in rings: ld.line(r + [r[0]], fill=(255, 246, 226, 255), width=8 * S, joint='curve')
+    for r in rings: ld.polygon(r, fill=(200, 16, 46, 255))
+    L = L.resize((360, 300), Image.LANCZOS); im.alpha_composite(L, (W - 380, 24))
+    d = ImageDraw.Draw(im); text(d, (W / 2, H - 236), 'INVADED', font('OldStandard-Bold.ttf', 216), (250, 240, 215), 10, (10, 6, 4), 'ma')
+    d.rounded_rectangle((26, 18, 384, 206), radius=10, fill=(247, 240, 222, 255)); stamp(im, '1814', (205, 112), 100, 3, (200, 16, 46))
+    grain(im.convert('RGB'), 6).save(OUT / 'canada_B.jpg', quality=92)
+
 for n in sys.argv[1:]: globals()[n](); print('ok', n)

@@ -12,9 +12,11 @@ MOODS = {  # one per section: cold open, title, each chapter card..., the lesson
     # cold open, title + Ch1 first block, Ch2 pizza, Ch3 dark market, Ch4 Mt. Gox, Ch5 2017 mania, Ch6 countries, Ch7 2022, Ch8 Wall Street, Ch9 fall of 2026, close, end screen
     'bitcoin': ['dramatic', 'calm', 'bright', 'dark', 'dramatic', 'bright', 'inspirational', 'dramatic', 'inspirational', 'dark', 'calm', 'inspirational'],
     # cold open, title + Ch1 Rome, Ch2 Continental, Ch3 assignats, Ch4 1923, Ch5 Hungary, Ch6 1970s, Ch7 Volcker, Ch8 Zimbabwe, Ch9 2021-23, Ch10 2026, close, end screen
+    # cold open, title + Ch1 1775, Ch2 1812, Ch3 pig war, Ch4 neighbours, Ch5 north pole, Ch6 plans, Ch7 allies, Ch8 friends, Ch9 2018-27 (neutral, so calm), close, end screen
+    'canada': ['dramatic', 'calm', 'dramatic', 'bright', 'calm', 'inspirational', 'dark', 'inspirational', 'calm', 'calm', 'inspirational', 'calm'],
     'inflation': ['dramatic', 'calm', 'inspirational', 'dark', 'dramatic', 'dark', 'calm', 'dramatic', 'dark', 'dramatic', 'calm', 'inspirational', 'calm'],
 }
-LESSON = {'bitcoin': "But there's one part of this story"}   # where the closing section starts (default: 'Go back to')
+LESSON = {'canada': "So let's go back to the line", 'bitcoin': "But there's one part of this story"}   # where the closing section starts (default: 'Go back to')
 XF, LEVEL = 3.0, -18   # crossfade seconds; per-track loudness before the renderer's own music level
 
 

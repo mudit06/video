@@ -12,3 +12,7 @@ node_modules/
 # secrets never go in this repo
 .env
 .env.*
+
+# render logs and thumbnail intermediates
+visuals/archive/out/*.log
+visuals/archive/out/thumbs/_line.png

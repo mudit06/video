@@ -8,12 +8,14 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 VID=$1; AUD=$2; MUS=${3:-}
+MUSVOL=0.32; [ "$VID" = canada ] && MUSVOL=0.24   # the canada plan asks for a quieter bed under the voice
 case $VID in
   gold) MD=/home/user/gold-video/06_VOICEOVER_GOLD_v2.md ;;
   bubbles) MD=/home/user/series/04_VOICEOVER_BUBBLES.md ;;
   bitcoin) MD=/home/user/series/05_VOICEOVER_BITCOIN.md ;;
   inflation) MD=/home/user/series/06_VOICEOVER_INFLATION.md ;;
-  *) echo "video must be gold, bubbles, bitcoin or inflation"; exit 1 ;;
+  canada) MD=/home/user/series/08_VOICEOVER_CANADA.md ;;
+  *) echo "video must be gold, bubbles, bitcoin, inflation or canada"; exit 1 ;;
 esac
 if [ "$AUD" = kokoro ]; then
   python3 -I ../voice/generate.py "$VID/RECORDING_SHEET.md" "../voice/out/$VID"
@@ -28,7 +30,7 @@ node film.mjs "$VID" check
 node film.mjs "$VID" cues
 python3 -I sfx_synth.py --project "out/$VID"
 mkdir -p out/final
-node film.mjs "$VID" video "out/final/${VID}.mp4" --fps 24 --workers 3 --audio "$VID/voice.wav" --sfx "out/$VID/audio/sfx.wav" ${MUS:+--music "$MUS"}
+node film.mjs "$VID" video "out/final/${VID}.mp4" --fps 24 --workers 3 --audio "$VID/voice.wav" --sfx "out/$VID/audio/sfx.wav" ${MUS:+--music "$MUS" --musvol "$MUSVOL"}
 python3 -I credits.py "$VID"
 cp "$VID/CHAPTERS.txt" "out/final/${VID}_CHAPTERS.txt"
 cp "$VID/$VID.srt" "out/final/${VID}.srt"

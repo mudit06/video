@@ -19,4 +19,9 @@ else:
     CLOSE = {'bitcoin': 'The Coins That Never Moved'}
     for u in A['units']:
         if u['kind'] == 'narr' and u['chapter'] == 'CLOSE': out.insert(-1, f"{ts(u['s'])} {CLOSE.get(vid, 'The lesson')}"); break
+if vid == 'canada':   # the upload names from PUBLISHING_CANADA.md on the real times
+    names = ['The Longest Border on Earth', 'The Fourteenth Colony (1775)', 'A Mere Matter of Marching: the War of 1812', 'The Pig War: Drawing the Line (1817–1872)', 'Why Canada Became a Country (1854–1871)', 'The Flag Over the North Pole (1891–1911)', 'The Secret Invasion Plans (1921–1935)', 'Allies (1940–1965)', 'The Friends Who Argue (1965–2016)', 'The Fifty-First State (2018–2027)']
+    cards = [u['s'] for u in A['units'] if u['kind'] == 'card']; line = [u['s'] for u in A['units'] if u['kind'] == 'narr' and u['text'].startswith("So let's go back to the line")]
+    assert len(cards) == 9 and len(line) == 1, (len(cards), line)
+    out = [f'{ts(t)} {n}' for t, n in zip([0] + cards + line, names + ['Remember the Line'])]
 p = pathlib.Path(vid) / 'CHAPTERS.txt'; p.write_text('\n'.join(out) + '\n'); print(p.read_text())

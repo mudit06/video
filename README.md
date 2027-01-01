@@ -12,8 +12,9 @@ Claude writes each script. Code does everything else: voice, timing, shots, musi
 | 2 | The ENTIRE History of Stock Market BUBBLES | ✅ `series/04_VOICEOVER_BUBBLES.md` | ✅ (fact list in the script) | ✅ | ✅ 33.0 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING.md` |
 | 3 | The ENTIRE History of BITCOIN (and every crypto crash) | ✅ `series/05_VOICEOVER_BITCOIN.md` | ✅ `series/BITCOIN_FACT_CHECK.md` | ✅ | ✅ 34.0 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_BITCOIN.md` |
 | 4 | Every Time Money Died: The ENTIRE History of Inflation | ✅ `series/06_VOICEOVER_INFLATION.md` | ✅ `series/INFLATION_FACT_CHECK.md` | ✅ | ✅ 25.7 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_INFLATION.md` |
+| 6 | The ENTIRE History of America vs CANADA | ✅ `series/08_VOICEOVER_CANADA.md` | ✅ `series/CANADA_FACT_CHECK.md` | ✅ | ✅ 30.6 min, −14 LUFS | ✅ A/B | `visuals/PUBLISHING_CANADA.md` |
 
-All four are **upload-ready**. The rendered MP4s (about 11 GB together) are **not in this repository**, because they are too large. Re-render any of them with one command (see "Rebuild a film" below), or use the copies on the machine where they were made (`visuals/archive/out/final/*.mp4`).
+All of these are **upload-ready**. The rendered MP4s are **not in this repository**, because they are too large. Re-render any of them with one command (see "Rebuild a film" below), or use the copies on the machine where they were made (`visuals/archive/out/final/*.mp4`).
 
 In the repository for each film: captions `visuals/archive/out/final/<film>.srt`, chapters `<film>_CHAPTERS.txt`, image credits `<film>_CREDITS.txt/.csv`, music credits `<film>_MUSIC_CREDITS.txt`, and thumbnails in `visuals/archive/out/thumbs/<film>_A.jpg` and `_B.jpg`.
 
@@ -24,6 +25,8 @@ In the repository for each film: captions `visuals/archive/out/final/<film>.srt`
 - [ ] Choose the first Short for each film (recommended: Bitcoin X1 "the pizza", Inflation I1 "Hungary, 15 hours").
 - [ ] Upload settings: altered or synthetic content = **No** for all four. Bitcoin: **turn on comment moderation** and block the scam words listed in `PUBLISHING_BITCOIN.md`.
 - [ ] Bitcoin upload day: remake thumbnail A with that day's price: `BTC_PRICE=<price> python3 -I visuals/archive/thumbs.py bitcoin_a`.
+
+- [ ] Canada upload day: recheck the live tariff facts listed at the top of `visuals/PUBLISHING_CANADA.md`. If one moved, change only the lines it affects and the date in the chapter 9 strip (`OPTS` in `visuals/archive/canada/lib2.js`), then rerun `produce.sh canada`.
 
 **Optional checks**
 - [ ] Inflation: UK CPI for November comes out on 16 Dec 2026 at 07:00. The film quotes only US 2026 figures, so nothing in the video depends on it (`series/INFLATION_FACT_CHECK.md`, last section).

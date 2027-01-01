@@ -14,8 +14,12 @@ def tokens(text):
             if w: out.append((w, raw))
     return out
 
+HOLD = {'QUESTION CARD': 4.8, 'POLL CARD': 4.0}   # seconds: read the question, then a 3-second countdown
+
 def parse(md):
     units, chapter = [], 'open'
+    head = re.search(r'^Target: about', md, re.M)   # scripts with a prose preamble: start at the first heading
+    if head: md = md[re.search(r'^## ', md, re.M).start():]
     for block in re.split(r'\n\s*\n', md):
         b = block.strip()
         if not b or b.startswith('---') or b.startswith('**') or b.startswith('Recording rules') or b.startswith('Set the title') or b.startswith('- '):
@@ -34,13 +38,21 @@ def parse(md):
             m = re.match(r'\[(SUBSCRIBE LINE|END SCREEN|MAP BEAT|CHAPTER \d+ CONTINUES|SKETCH:[^\]]*)\]$', s)
             if m:
                 units.append(dict(kind='mark', text=m.group(1), chapter=chapter)); continue
+            m = re.match(r'\[(QUESTION CARD|POLL CARD|QUOTE|PAUSE)\b[^"\d]*(.*)\]$', s)   # silent holds: a card the viewer reads, no narration
+            if m:
+                k, rest = m.groups(); sec = float(rest) if k == 'PAUSE' else HOLD[k] if k in HOLD else round(1.2 + .04 * len(rest.split('"')[1]), 1)
+                units.append(dict(kind='hold', text=f'{k}: {rest}', sec=sec, chapter=chapter)); continue
+            if re.match(r'\[SKETCH:.*\]$', s): units.append(dict(kind='mark', text=s[1:-1], chapter=chapter)); continue
+            if re.match(r'\[END SCREEN:.*\]$', s): units.append(dict(kind='mark', text='END SCREEN', chapter=chapter)); continue
+            if re.match(r'\[(MAP|CHART|SPLIT SCREEN)\b.*\]$', s): continue   # edit notes
             if s == 'NARRATOR:': continue
             m = re.match(r'VOICE ([BC]) \(([^)]*)\):\s*(.*)$', s)
             if m:
                 units.append(dict(kind='line', who=m.group(1), name=m.group(2), text=m.group(3), chapter=chapter)); continue
-            s = re.sub(r'\s*\[ON SCREEN:[^\]]*\]', '', s).strip()  # screen directions anywhere in a line
+            s = re.sub(r'\s*\[ON SCREEN\b[^\]]*\]', '', s).strip()  # screen directions anywhere in a line
             s = re.sub(r'\{[A-Z]\d+\}', '', s).strip()
             if not s: continue
+            if units and units[-1]['kind'] == 'line' and not units[-1]['text']: units[-1]['text'] = s; continue   # the line sits under its "VOICE B (NAME):" tag
             if units and units[-1]['kind'] == 'narr' and units[-1].get('open'):
                 units[-1]['text'] += ' ' + s
             else:
@@ -58,6 +70,8 @@ def estimate(units):
             u['s'] = t; t += 3.5 if u['kind'] == 'card' else 4.5; u['e'] = t; u['w0'] = u['w1'] = len(words); prev = u['kind']; continue
         if u['kind'] == 'mark':
             u['s'] = u['e'] = t; u['w0'] = u['w1'] = len(words); prev = 'mark'; continue
+        if u['kind'] == 'hold':
+            u['s'] = t; t += u['sec']; u['e'] = t; u['w0'] = u['w1'] = len(words); prev = 'hold'; continue
         per = 60 / 146 if u['kind'] == 'narr' else 60 / 165
         u['s'] = t; u['w0'] = len(words)
         for w, raw in tokens(u['text']):

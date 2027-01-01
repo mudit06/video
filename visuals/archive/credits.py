@@ -4,7 +4,7 @@ import subprocess
 vid = sys.argv[1]
 used = {tuple(l[1:].split('/')) for l in subprocess.run(['node', 'refs.mjs', vid], capture_output=True, text=True, check=True).stdout.split()}
 rows = []
-for folder in ('gold', 'bubbles', 'bitcoin', 'inflation'):
+for folder in ('gold', 'bubbles', 'bitcoin', 'inflation', 'canada'):
     p = pathlib.Path('/home/user/visuals/assets') / folder / 'CREDITS.csv'
     if not p.exists(): continue
     for r in csv.DictReader(p.open()):

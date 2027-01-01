@@ -10,7 +10,7 @@ import sys, re, json, time, hashlib, pathlib, subprocess
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE)); from normalize import normalize
+sys.path.insert(0, str(HERE)); from normalize import normalize, fix_ipa
 sys.path.insert(0, str(HERE.parent / 'archive')); from vo import tokens
 
 # who reads what: (voice, speed). A voice can be a blend, e.g. 'am_michael+am_fenrir'.
@@ -39,6 +39,7 @@ def sentences(p):
     out, start = [], 0
     for m in re.finditer(r'[.?!…]+["”’)]*(?=\s|$)', p):
         chunk = p[start:m.end()]
+        if m.end() < len(p) and re.search(r'\b[A-Z][a-z]+ [A-Z]\.$', chunk) and re.match(r'\s+[A-Z][a-z]', p[m.end():]): continue   # "John A. Macdonald"
         if m.end() < len(p) and re.search(r'(\b[A-Z]\.[A-Z]\.|\b(?:Mr|Mrs|Dr|St|Mt|vs|No)\.)$', chunk): continue
         out.append(chunk.strip()); start = m.end()
     if p[start:].strip(): out.append(p[start:].strip())
@@ -71,7 +72,9 @@ def main():
         voice, speed = CAST[s['who']]
         paras = [sentences(re.sub(r'\s*\[[^\]]*\]', '', p)) for p in s['paras']]    # never speak [directions]
         spoken = [[normalize(x) for x in para] for para in paras]
-        key = hashlib.sha1(json.dumps([voice, speed, LEAD, TAIL, SENT, PARA, PAD0, PAD1, THR, FINISH, spoken]).encode()).hexdigest()
+        fixes = [fix_ipa(k.tokenizer.phonemize(x, 'en-us')) for para in spoken for x in para] if not voice.startswith('b') else []
+        fixes = [x for x in fixes if x]   # only sentences that contain a name eSpeak says wrong are spoken from corrected phonemes
+        key = hashlib.sha1(json.dumps([voice, speed, LEAD, TAIL, SENT, PARA, PAD0, PAD1, THR, FINISH, spoken] + ([fixes] if fixes else [])).encode()).hexdigest()
         dst = out / f"{s['id']}.wav"
         if not force and dst.exists() and (out / f"{s['id']}.json").exists() and man.get(s['id'], {}).get('key') == key:
             kept += 1; total += man[s['id']]['dur']; continue
@@ -85,7 +88,8 @@ def main():
             if pi: gap(PARA)
             for si, (orig, txt) in enumerate(zip(para, sp)):
                 if si: gap(SENT)
-                w, sr = k.create(txt, voice=st, speed=speed, lang=lang)
+                ipa = fix_ipa(k.tokenizer.phonemize(txt, lang)) if lang == 'en-us' else None
+                w, sr = k.create(ipa or txt, voice=st, speed=speed, lang=lang, is_phonemes=bool(ipa))
                 a0, a1 = speech_span(w, sr); w = w[a0:a1].astype(np.float32)
                 timing.append(dict(n=len(tokens(orig)), s=round((pos + int(PAD0 * sr)) / sr, 3), e=round((pos + len(w) - int(PAD1 * sr)) / sr, 3), para=pi, text=orig[:60]))
                 parts.append(w); pos += len(w)

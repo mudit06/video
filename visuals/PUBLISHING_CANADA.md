@@ -1,11 +1,13 @@
 # Publishing pack: America vs CANADA (video 6)
 
 Script: `08_VOICEOVER_CANADA.md` (v2, fact-checked). Fact check: `CANADA_FACT_CHECK.md`. Visual plan: `VISUAL_AND_AUDIO_PLAN_CANADA.md`.
-Estimated runtime: about 27 minutes (about 3,850 spoken words at 146 a minute). Replace every time below with `archive/out/final/canada_CHAPTERS.txt` after the render.
+Runtime: **30:34** (rendered 1 January 2027). The chapter times below are the real ones, from `archive/out/final/canada_CHAPTERS.txt`. Ready-to-paste text with all credits: `archive/out/final/canada_YOUTUBE.txt`.
 
 Altered or synthetic content: **No**, as for the first five films (TTS narration of our own script; sketches labelled "dramatised" with invented characters; no real person is shown saying anything they didn't say).
 
 Politics: chapter 9 gives the US case and Canada's case equal space and the same number of on-screen points, with no party named. Keep it that way in the title, thumbnail, description and comment replies.
+
+**Last recheck: 1 January 2027, before recording. Nothing had moved, so no line changed: no Federal Register notice yet, no Canadian counter-measure beyond the statement, no deal.**
 
 **Recheck before upload (live story):** A4, A5, A61–A67. Has the Federal Register notice been published and the 35% started? Has Canada announced a response? Any deal or new tariff? If anything moved, change only the chapter 9 lines it affects (and the cold-open tariff line), and update the date on the "Facts as of …" card.
 
@@ -30,16 +32,16 @@ Chapter 9 shows what each government says, with equal room for both. Facts are a
 
 CHAPTERS
 0:00 The Longest Border on Earth
-2:19 The Fourteenth Colony (1775)
-4:12 A Mere Matter of Marching: the War of 1812
-7:25 The Pig War: Drawing the Line (1817–1872)
-9:43 Why Canada Became a Country (1854–1871)
-11:29 The Flag Over the North Pole (1891–1911)
-13:27 The Secret Invasion Plans (1921–1935)
-15:53 Allies (1940–1965)
-18:31 The Friends Who Argue (1965–2016)
-22:12 The Fifty-First State (2018–2027)
-26:17 Remember the Line
+2:28 The Fourteenth Colony (1775)
+4:33 A Mere Matter of Marching: the War of 1812
+8:11 The Pig War: Drawing the Line (1817–1872)
+10:37 Why Canada Became a Country (1854–1871)
+12:35 The Flag Over the North Pole (1891–1911)
+14:47 The Secret Invasion Plans (1921–1935)
+17:38 Allies (1940–1965)
+20:33 The Friends Who Argue (1965–2016)
+24:35 The Fifty-First State (2018–2027)
+29:08 Remember the Line
 
 SOURCES
 Trade and tariffs 2018–2027: White House fact sheets (20 Jul 2026; 31 Dec 2026); Office of the Prime Minister of Canada (31 Dec 2026); USTR, Canada country page (2025 trade data); Statistics Canada (travel, 23 Feb 2026; exports, 19 Feb 2026); US Energy Information Administration; International Boundary Commission; Global Affairs Canada; Blakes and Covington tariff timelines; White & Case on the USMCA joint review (Jul 2026).
@@ -67,10 +69,10 @@ No music under the Shorts (keeps the full revenue share). Link each to the long 
 
 | # | Span in the film | First line | On-screen text (first 2 s) | Ends on |
 |---|---|---|---|---|
-| ★ S1 | War Plan Red + Defence Scheme No. 1, ~13:27–14:30, ~55 s | "In 1921, Canada drew up a secret plan to invade the United States. America had one too." | BOTH HAD A PLAN | "even best friends, once, kept a plan in the drawer." |
-| S2 | The Pig War, ~8:47–9:35 | "Britain and America nearly went to war over a pig." | 461 SOLDIERS. 1 PIG. | "the only casualty was a pig." |
-| S3 | Burning of Washington + question card, ~5:35–6:25 | "Who burned the White House in 1814? Most people get this wrong." | WHO BURNED IT? | "York was part of the reason the White House burned." |
-| S4 | Gander on 9/11, ~21:25–21:55 | "On September 11th, thirty-eight planes landed in a Canadian town of under ten thousand people." | 38 PLANES | "Their story became a Broadway musical." |
+| ★ S1 | War Plan Red + Defence Scheme No. 1, starts 14:47 (the question card is at 15:01), ends 16:22; trim to ~55 s | "In 1921, Canada drew up a secret plan to invade the United States. America had one too." | BOTH HAD A PLAN | "even best friends, once, kept a plan in the drawer." |
+| S2 | The Pig War, 9:32–10:32 | "Britain and America nearly went to war over a pig." | 461 SOLDIERS. 1 PIG. | "the only casualty was a pig." |
+| S3 | Burning of Washington + question card, 5:54–6:54 | "Who burned the White House in 1814? Most people get this wrong." | WHO BURNED IT? | "York was part of the reason the White House burned." |
+| S4 | Gander on 9/11, 23:20–23:52 | "On September 11th, thirty-eight planes landed in a Canadian town of under ten thousand people." | 38 PLANES | "Their story became a Broadway musical." |
 
 ## 4. Ad suitability note
 

@@ -4,6 +4,7 @@
 <body><canvas id="cv"></canvas>
 <script src="topo/topojson-client.min.js"></script>
 <script src="world.js"></script>
+<script src="na.js"></script>
 <script src="core.js"></script>
 <script src="ta.js"></script>
 <script src="shotlib.js"></script>
@@ -20,7 +21,7 @@ function findWord(phrase, from) {
   for (let i = from; i <= Wd.length - ph.length; i++) { let ok = true; for (let k = 0; k < ph.length; k++) if (Wd[i + k].w !== ph[k]) { ok = false; break; } if (ok) return i; }
   return -1;
 }
-function findUnit(text, fromTime) { const U = A.units; for (let i = 0; i < U.length; i++) if (U[i].s >= fromTime - .01 && ['card', 'sting', 'mark'].includes(U[i].kind) && U[i].text.toUpperCase().includes(text.toUpperCase())) return i; return -1; }
+function findUnit(text, fromTime) { const U = A.units; for (let i = 0; i < U.length; i++) if (U[i].s >= fromTime - .01 && ['card', 'sting', 'mark', 'hold'].includes(U[i].kind) && U[i].text.toUpperCase().includes(text.toUpperCase())) return i; return -1; }
 function buildTL() {
   let wc = 0, tc = 0; const errs = [];
   for (const sh of SHOTS) {
@@ -52,7 +53,19 @@ window.sfxCues = () => {
     else if (ty === 'ticker') add('click', s + .1, .22);
     else if (ty === 'endscreen') add('riser', s - 1.25, .25, 1.2);
     if (ty === 'montage') Object.values(e.cues).forEach(c => c != null && add('click', s + c, .22));
-    if (sh.stamp) add('stamp', sh.stampAt != null ? at(sh.stampAt, e.wi, s) : s + 1, .45);
+    const rel = v => typeof v === 'number' ? s + v : e.cues[v] != null ? s + e.cues[v] : null;   // times inside the shot, as at() reads them
+    if (ty === 'qcard') { if (sh.answer === undefined) { if (sh.count !== false) for (let k = 3; k > 0; k--) add('tick', e.e - .1 - k, .5); } else add('impact', s + .2, .35); }
+    else if (ty === 'scene' || ty === 'driveway' || ty === 'folders' || ty === 'openfolder') add('slide', s + .1, .25);
+    else if (ty === 'typed') add('ticks', s + .4, .2);
+    else if (ty === 'slam') (sh.words || []).forEach((w, k) => add('impact', w.at !== undefined ? rel(w.at) : s + .2 + k * .7, .34));
+    else if (ty === 'versus' || ty === 'seats' || ty === 'bars') add('ticks', s + .5, .24);
+    else if (ty === 'flip') (sh.rows || []).forEach((r, k) => add('click', r.at !== undefined ? rel(r.at) : s + 1 + k * 1.4, .4));
+    for (const q of [...(sh.st || []), ...(sh.type === 'line' ? sh.stamps || [] : [])]) add('stamp', q.at !== undefined ? rel(q.at) : s + 1.2, .4);
+    for (const q of sh.pl || []) add('pop', q.at !== undefined ? rel(q.at) : s + .8, .16);
+    for (const q of sh.ct || []) add('ticks', q.at !== undefined ? rel(q.at) : s + .6, .22);
+    if (sh.tick) add('shimmer', (sh.tickAt !== undefined ? rel(sh.tickAt) : s + 1), .55);
+    for (const [type, when, gain, dur] of sh.sfx || []) add(type, rel(when), gain ?? .3, dur);
+    if (sh.stamp) add('stamp', sh.stampAt != null ? (rel(sh.stampAt) ?? at(sh.stampAt, e.wi, s)) : s + 1, .45);
     (sh.circles || []).forEach(c => add('pencil', c.at != null ? at(c.at, e.wi, s) : s + 1, .18, 1.1));
     (e.lines || []).forEach(l => add('pop', s + l.s, .1));
   });
@@ -78,6 +91,7 @@ function render(f) {
   } else drawShot(i, t, f);
   X.setTransform(1, 0, 0, 1, 0, 0);
   for (const L of (window.LOOPS || [])) if (t >= L.s && t < L.e && !['card', 'title', 'sketch', 'endscreen'].includes(e.sh.type)) loopBadge(L, t - L.s);
+  if (window.OPTS && OPTS.overlay) OPTS.overlay(t, i, e);   // per-film frame furniture (corner icons, dated strip)
   if (window.OPTS && OPTS.footer && !['card', 'title'].includes(e.sh.type)) txt(OPTS.footer, W - 40, H - 22, F.mono(20), 'rgba(120,110,100,.75)', 'right');
   finish(['card', 'title', 'endscreen', 'ticker'].includes(e.sh.type) ? 'black' : 'paper', f);
   if (CAP) { const u = A.units.find(u => (u.kind === 'narr' || u.kind === 'line') && t >= u.s && t <= u.e + .4); X.fillStyle = 'rgba(0,0,0,.62)'; X.fillRect(0, H - 92, W, 92);

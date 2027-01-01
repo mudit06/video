@@ -132,6 +132,7 @@ def build(vid, md, adir):
         if u['kind'] != 'line' and prev == 'line': t += GAP['sketch_out']
         if u['kind'] in ('card', 'sting'):
             u['s'] = t; t += GAP[u['kind']]; u['e'] = t; u['w0'] = u['w1'] = len(words); prev = u['kind']; continue
+        if u['kind'] == 'hold': u['s'] = t; t += u['sec']; u['e'] = t; u['w0'] = u['w1'] = len(words); prev = 'hold'; continue
         if u['kind'] == 'mark': u['s'] = u['e'] = t; u['w0'] = u['w1'] = len(words); prev = 'mark'; continue
         s = seg_of[ui]
         if s['id'] in done: prev = u['kind']; continue

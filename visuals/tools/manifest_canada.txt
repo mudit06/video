@@ -1,0 +1,53 @@
+# America vs CANADA. slug | query or File: | kind | fallback categories
+montgomery | File:The Death of General Montgomery in the Attack on Quebec December 31 1775.jpeg | p | Category:The Death of General Montgomery in the Attack on Quebec, December 31, 1775
+quebec_map_1777 | File:Quebec1775FrenchMap.jpg | d
+articles | File:Articles page1.jpg | d | Category:Articles of Confederation
+franklin | File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | p | Category:Portrait of Benjamin Franklin by Joseph-Siffrein Duplessis
+loyalists | File:Tory Refugees by Howard Pyle.jpg | p | Category:United Empire Loyalists
+jefferson | File:Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800)(cropped).jpg | p | Category:Official White House portrait of Thomas Jefferson
+impressment | impressment american seamen | p | Category:Impressment
+brock | Isaac Brock portrait | p | Category:Isaac Brock
+tecumseh | File:Tecumseh02.jpg | p | Category:Tecumseh
+detroit_surrender | surrender Hull Detroit 1812 | p | Category:Siege of Detroit
+queenston | File:Push on, brave York volunteers.jpg | p | Category:Battle of Queenston Heights
+york_fleet | File:Arrival of the American fleet prior to the capture of York (April 27, 1813).jpg | p | Category:Battle of York
+york_plan | File:Plan of the harbour, fort and town of York, the capital of Upper Canada (March 16th, 1816).jpg | d | Category:Battle of York
+washington_1814 | File:BurningofWashington1814.jpg | d | Category:Burning of Washington
+washington_1876 | File:Burning of Washington 1814.jpg | d | Category:Burning of Washington
+capitol_ruin | File:US Capitol 1814c.jpg | p | Category:Burning of Washington
+whitehouse_ruin | File:The President's House by George Munger, 1814-1815 - Crop.jpg | p | Category:Burning of Washington
+prevost | George Prevost portrait | p | Category:George Prevost
+secord | File:Laura Secord warns Fitzgibbons, 1813.jpg | p | Category:Laura Secord
+ghent | File:Signing of Treaty of Ghent (1814).jpg | p | Category:Treaty of Ghent
+neworleans | File:Battle of New Orleans, Jean Hyacinthe de Laclotte.jpg | p | Category:Battle of New Orleans
+constitution_guerriere | Constitution Guerriere | p | Category:USS Constitution vs HMS Guerriere
+timber | lumber camp logging winter | h | Category:Log drives in Canada
+pig_photo | pig Berkshire | h | Category:Pigs in art
+english_camp | English Camp blockhouse | h | Category:English Camp (San Juan Island)
+american_camp | American Camp San Juan | h | Category:San Juan Island National Historical Park
+kaiser | Wilhelm photograph Kaiser | h | Category:Photographs of Wilhelm I, German Emperor;Category:Wilhelm I, German Emperor
+ridgeway | File:The Battle of Ridgeway.jpg | d | Category:Battle of Ridgeway
+confederation | File:Fathers of Confederation LAC c001855.jpg | p | Category:Fathers of Confederation
+alaska_cheque | File:Alaska Purchase (hi-res).jpg | d | Category:Alaska Purchase
+sumner | Charles Sumner Brady | h | Category:Charles Sumner
+css_alabama | CSS Alabama Kearsarge | p | Category:CSS Alabama
+oldflag | File:Macdonald1891.jpg | d | Category:Canadian federal election, 1891
+macdonald | John Macdonald photograph | h | Category:John A. Macdonald
+taft | Taft portrait photograph | h | Category:William Howard Taft in 1909;Category:William Howard Taft
+champ_clark | Champ Clark | h | Category:Champ Clark
+laurier | Wilfrid Laurier photograph | h | Category:Wilfrid Laurier
+reciprocity_cartoon | File:Reciprocity pigs.jpg | d | Category:Canadian federal election, 1911
+borden | Robert Borden | h | Category:Robert Borden
+alaska_map | File:Alaska boundary dispute.jpg | d | Category:Alaska boundary dispute
+prohibition | File:Prohibition agents destroying barrels of alcohol (United States, prohibition era) 2.jpg | h | Category:Prohibition in the United States
+rumrunner | rum runner boat | h | Category:Rum-running
+smoot_hawley | Smoot Hawley | h | Category:Smoot–Hawley Tariff Act;Category:Reed Smoot
+depression | breadline depression unemployed | h | Category:Great Depression in the United States
+king_fdr | File:KingRooseveltChurchill.jpg | h | Category:Quebec Conference, 1943
+alcan1 | File:Alcan construction.jpg | h | Category:Alaska Highway
+alcan2 | Alaska Highway 1942 engineers | h | Category:Construction of the Alaska Highway;Category:Alaska Highway construction;Category:Alaska Highway
+fssf | First Special Service Force | h | Category:1st Special Service Force;Category:First Special Service Force
+norad | File:Cheyenne Mountain Aerial.jpg | h | Category:Cheyenne Mountain Complex
+bomarc | Bomarc missile launch | h | Category:CIM-10 Bomarc
+pearson | Lester Pearson | h | Category:Lester B. Pearson
+lbj | Lyndon Johnson 1964 | h | Category:Lyndon B. Johnson;Category:Official portraits of Lyndon B. Johnson

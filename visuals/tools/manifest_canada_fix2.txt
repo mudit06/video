@@ -1,0 +1,42 @@
+# replacements chosen by eye from category listings (film 6, canada)
+champ_clark | File:Champ Clark, bust portrait LCCN2016651348.jpg | h
+taft | File:William Howard Taft 1909.jpg | h
+laurier | File:Portrait of Wilfrid Laurier.jpg | h
+laurier2 | File:Sir Wilfrid Laurier by Carl Vandyk (1911) (NPG x134963).jpg | h
+laurier_campaign | File:Sir Wilfrid Laurier campaigning.jpg | h
+johnny_canuck | File:JohnnyCanuckandLaurier.jpg | d
+reciprocity_pigs | File:Reciprocity pigs.jpg | d
+css_alabama | File:Battle of Kearsarge and Alabama (1892) by Xanthus Smith.jpg | p
+kaiser | File:Wilhelm, Deutsche Kaiser und König von Preussen, in der Uniform des Kaiserl. Königl. Oesterreichischen Infanterie-Regiments No. 34, mit dem St. Stephan-Orden. 1872 (NYPL b14896507-90669).tiff | h
+english_camp | File:English Camp blockhouse.jpg | h
+english_camp2 | File:Block house, British Camp, San Juan Island, ca 1910s (WASTATE 2621).jpeg | h
+bomarc | File:Boeing CIM-10 Bomarc USAF.jpg | h
+bomarc2 | File:Bomarc B missile Canada Aviation Museum Ottawa 2006.jpg | h
+tape_recorder | File:Government Exhibit Number 60- Uher 5000 Reel-to-Reel Tape Recorder - NARA - 595593 (page 4).jpg | h
+embassy_tehran | File:USA Embassy in Tehran.jpg | h
+whitehouse | File:White House north side.JPG | h
+empty_lcbo | File:Empty LCBO shelves.jpg | h
+steel | File:Worker tends to an open-hearth furnace, Stelco Steel Company of Canada, Hamilton, Ontario Un ouvrier veille au fonctionnement d'un four Siemens-Martin à la Steel Company of Canada, à Hamilton (Ontario).jpg | h
+toronto | File:AM AndrewMoore Toronto.jpg | h
+autoplant | File:GM Oshawa.jpg | h
+ford_line | File:Ford Motor Company assembly line.jpg | h
+rouge | File:River Rouge aerial 4a25915r.jpg | h
+pearson | File:Lester B. Pearson (1963 ABC press photo) (slightly cropped).jpg | h
+f105 | File:F-105 during bomb run over North Vietnam 1966.JPG | h
+fssf | File:1st Special Service Force members being briefed at Anzio 3396066.jpg | h
+fssf2 | File:1st Special Service Force members boarding a C-47 3378674.jpg | h
+ogdensburg | File:Ogdensburg, N.Y. 1857 from the St Lawrence River. Showing Steamships New York, Northerner and Niagara RMG PY0275.tiff | d
+oregon_treaty | File:Oregon Treaty - NARA - 299808.tif | d
+halifax_chart | File:Admiralty Chart No 311 Halifax Harbour, Published 1891, Large Corrections 1935.jpg | d
+gander_runway | File:Gander Airport - runway.jpg | h
+gander_welcome | File:Welcome to Gander (2509716658).jpg | h
+gander_sat | File:Gander International Airport (satellite view).jpg | h
+dewline | File:Distant Early Warning radar site 1N.jpg | h
+slash49 | File:Border between Canada and the USA at the 49th parallel (53023778470).jpg | h
+slash3 | File:Canada-United States Border, Northwest Angle, Minnesota (43925981272).jpg | h
+bordermarker | File:Canada Border Marker - Northwest Angle, Minnesota (24075872227).jpg | h
+scotch | File:700 cases of Scotch seized from the Admiral Schley (Suniland, November 1924).jpg | h
+loghaul | File:Log Drivers-by Michael Nowack-1881.jpg | p
+pressgang | File:C. J. Staniland Press Gang.jpg | p
+slims_bridge | File:Construction of the Slim's River Bridge. 1942.jpg | h
+ridgeway | File:The battle of Ridgeway, C.W. June 2nd 1866 LCCN2004669162.tif | d

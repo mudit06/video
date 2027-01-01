@@ -46,10 +46,11 @@ def thumb_url(title, width):
     name = title[5:].replace(" ", "_"); h = hashlib.md5(name.encode()).hexdigest(); q = urllib.parse.quote(name)
     suf = ".jpg" if name.lower().endswith((".tif", ".tiff")) else ""
     if name.lower().endswith(".png") or name.lower().endswith(".gif"): suf = ""
-    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}{suf}"
+    return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}{suf}"
 def info(title):
     s = page(BASE + "/wiki/" + urllib.parse.quote(title.replace(" ", "_")))
     if not s: return None
+    s = re.sub(r"<style.*?</style>", "", s.replace("&#95;", "_"), flags=re.S)   # Commons now writes its field ids with an encoded underscore
     cats = re.search(r'"wgCategories":\[(.*?)\]', s); cats = json.loads("[" + cats.group(1) + "]") if cats else []
     lic = [c for c in cats if re.match(r"(pd|public domain|cc-zero|cc0|cc-by|cc by|no restrictions|flickr-no known copyright)", c, re.I)]
     bad = [c for c in cats if re.search(r"(-nc|-nd|\bnc\b|non-commercial|fair use)", c, re.I)]
@@ -117,16 +118,16 @@ def cat_html(cat, q, depth=1):
             out += cat_html(urllib.parse.unquote(sc).replace("_", " "), q, 0)
     return out
 
-def pick_html(srcs, q):
+def pick_html(srcs, q, floor=600):
     kw = [w.lower() for w in re.findall(r"[A-Za-z]{4,}", q)]; seen = []
     for src in srcs:
         if src.startswith("File:"): cs = [(src, 9999, 9999)]
         else: cs = cat_html(src, q)
-        cs = [c for c in cs if c[0] not in seen and (c[1] == 0 or min(c[1], c[2]) >= 600)]
+        cs = [c for c in cs if c[0] not in seen and (c[1] == 0 or min(c[1], c[2]) >= floor)]
         cs.sort(key=lambda c: -(sum(12 for w in kw if w in c[0].lower()) + min(8, c[1] * c[2] / 1e6)))
         for ti, w_, h_ in cs[:4]:
             seen.append(ti); i = info(ti)
-            if i and i["ok"] and min(i["w"], i["h"]) >= 600:
+            if i and i["ok"] and min(i["w"], i["h"]) >= floor:
                 i["alts"] = [c[0] for c in cs[:8] if c[0] != ti]; return i
             print("  skip", ti[:70], (i or {}).get("licence"), (i or {}).get("w"), flush=True)
     return None
@@ -149,7 +150,8 @@ def main():
         if have and not redo: continue
         try:
             srcs = ([q] if q.startswith("File:") else []) + cats
-            c = pick_html(srcs, q)
+            floor = int(parts[4]) if len(parts) > 4 and parts[4] else 600   # optional 5th column: accept a smaller scan (shown as a taped print, never full frame)
+            c = pick_html(srcs, q, floor)
             if not c: print("NONE", slug, srcs, flush=True); continue
             want = 1920 if c["w"] > 1920 else max([s for s in STD if s < c["w"]] or [330])
             try: data = get(thumb_url(c["title"], want), sec=2.5, binary=True)
@@ -160,7 +162,7 @@ def main():
             for h in have: h.unlink()
             im.save(f, quality=92) if ext == ".jpg" else im.save(f)
             R[slug] = dict(title=c["title"], licence=c["licence"], kind=kind, query=q, alts=c.get("alts", []))
-            credits[f.name] = dict(file=f.name, title=c["title"], licence=c["licence"], artist=c["artist"], date=c["date"], page=c["page"], restrictions="")
+            credits[f.name] = dict(file=f.name, title=c["title"], licence=c["licence"], artist=c["artist"], date=re.sub(r"\s*date QS:.*$", "", c["date"] or ""), page=c["page"], restrictions="")
             print("OK", slug, "|", c["title"][:70], "|", c["licence"], im.size, flush=True)
         except Exception as e:
             print("FAIL", slug, e, flush=True)
