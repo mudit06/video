@@ -1,0 +1,118 @@
+{
+"id": "N21",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 26,
+"s": 0.33,
+"e": 11.33,
+"para": 0,
+"text": "The Auto Pact of January 1965 let cars and car parts cross t"
+},
+{
+"n": 6,
+"s": 12.24,
+"e": 14.04,
+"para": 1,
+"text": "Remember the car in your driveway?"
+},
+{
+"n": 6,
+"s": 14.51,
+"e": 16.46,
+"para": 1,
+"text": "This is where that story begins."
+},
+{
+"n": 14,
+"s": 16.93,
+"e": 21.323,
+"para": 1,
+"text": "From here on, a North American car is built in two countries"
+},
+{
+"n": 6,
+"s": 22.233,
+"e": 24.093,
+"para": 2,
+"text": "But the friendship kept having fights."
+},
+{
+"n": 33,
+"s": 25.003,
+"e": 38.461,
+"para": 3,
+"text": "During the Vietnam War, somewhere between fifty thousand and"
+},
+{
+"n": 12,
+"s": 38.931,
+"e": 44.011,
+"para": 3,
+"text": "Prime Minister Pierre Trudeau said Canada should be \"a refug"
+},
+{
+"n": 16,
+"s": 44.921,
+"e": 52.241,
+"para": 4,
+"text": "In 1971, President Richard Nixon slapped a ten percent surch"
+},
+{
+"n": 5,
+"s": 52.711,
+"e": 54.481,
+"para": 4,
+"text": "Canada asked for an exemption."
+},
+{
+"n": 4,
+"s": 54.951,
+"e": 55.981,
+"para": 4,
+"text": "It didn't get one."
+},
+{
+"n": 15,
+"s": 56.891,
+"e": 61.721,
+"para": 5,
+"text": "And that year, on a White House tape, Nixon used a rude word"
+},
+{
+"n": 17,
+"s": 62.191,
+"e": 68.151,
+"para": 5,
+"text": "Trudeau's reply, as he later told it, was that he'd been cal"
+},
+{
+"n": 10,
+"s": 69.061,
+"e": 72.311,
+"para": 6,
+"text": "Then came the night that Americans still thank Canada for."
+},
+{
+"n": 17,
+"s": 73.221,
+"e": 82.071,
+"para": 7,
+"text": "In November 1979, revolutionaries in Iran seized the America"
+},
+{
+"n": 5,
+"s": 82.541,
+"e": 84.961,
+"para": 7,
+"text": "But six American diplomats escaped."
+},
+{
+"n": 18,
+"s": 85.431,
+"e": 92.101,
+"para": 7,
+"text": "For almost three months, they hid in the homes of two Canadi"
+}
+]
+}

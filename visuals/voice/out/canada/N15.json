@@ -1,0 +1,34 @@
+{
+"id": "N15",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 8,
+"s": 0.33,
+"e": 3.64,
+"para": 0,
+"text": "By the 1920s, the two countries were friends."
+},
+{
+"n": 3,
+"s": 4.11,
+"e": 5.13,
+"para": 0,
+"text": "Trade was booming."
+},
+{
+"n": 4,
+"s": 5.6,
+"e": 6.82,
+"para": 0,
+"text": "The border was open."
+},
+{
+"n": 10,
+"s": 7.73,
+"e": 10.21,
+"para": 1,
+"text": "So what I'm about to show you sounds like fiction."
+}
+]
+}

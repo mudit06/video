@@ -1,0 +1,55 @@
+{
+"id": "N08",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 18,
+"s": 0.33,
+"e": 7.03,
+"para": 0,
+"text": "Ask an American, and many will say the United States, becaus"
+},
+{
+"n": 12,
+"s": 7.5,
+"e": 11.82,
+"para": 0,
+"text": "Ask a Canadian, and many will say Canada, because it wasn't "
+},
+{
+"n": 30,
+"s": 12.29,
+"e": 23.83,
+"para": 0,
+"text": "Many historians say neither side achieved what it went to wa"
+},
+{
+"n": 8,
+"s": 24.74,
+"e": 27.22,
+"para": 1,
+"text": "And one more Canadian hero from that war."
+},
+{
+"n": 23,
+"s": 27.69,
+"e": 37.63,
+"para": 1,
+"text": "In June 1813, a woman named Laura Secord walked around thirt"
+},
+{
+"n": 12,
+"s": 38.1,
+"e": 43.046,
+"para": 1,
+"text": "The battle itself, at Beaver Dams, was won mainly by Mohawk "
+},
+{
+"n": 14,
+"s": 43.516,
+"e": 48.846,
+"para": 1,
+"text": "But she became a legend, and today, a Canadian chocolate bra"
+}
+]
+}

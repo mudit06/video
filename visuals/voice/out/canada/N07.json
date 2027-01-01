@@ -1,0 +1,139 @@
+{
+"id": "N07",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 3,
+"s": 0.33,
+"e": 1.43,
+"para": 0,
+"text": "Hold that answer."
+},
+{
+"n": 6,
+"s": 1.9,
+"e": 3.3,
+"para": 0,
+"text": "We'll get there in a minute."
+},
+{
+"n": 13,
+"s": 4.21,
+"e": 10.47,
+"para": 1,
+"text": "In April 1813, American troops captured York, the little cap"
+},
+{
+"n": 6,
+"s": 10.94,
+"e": 12.71,
+"para": 1,
+"text": "Today, you know it as Toronto."
+},
+{
+"n": 10,
+"s": 13.18,
+"e": 17.253,
+"para": 1,
+"text": "The Americans burned its parliament buildings and the govern"
+},
+{
+"n": 7,
+"s": 18.163,
+"e": 20.673,
+"para": 2,
+"text": "Sixteen months later, the bill came due."
+},
+{
+"n": 26,
+"s": 21.583,
+"e": 32.563,
+"para": 3,
+"text": "In August 1814, a British force of about four and a half tho"
+},
+{
+"n": 4,
+"s": 33.033,
+"e": 34.313,
+"para": 3,
+"text": "They burned the Capitol."
+},
+{
+"n": 4,
+"s": 34.783,
+"e": 36.103,
+"para": 3,
+"text": "They burned the Treasury."
+},
+{
+"n": 6,
+"s": 36.573,
+"e": 38.393,
+"para": 3,
+"text": "And they burned the President's House."
+},
+{
+"n": 5,
+"s": 39.303,
+"e": 40.703,
+"para": 4,
+"text": "So the answer is B."
+},
+{
+"n": 4,
+"s": 41.173,
+"e": 42.753,
+"para": 4,
+"text": "The British, not Canadians."
+},
+{
+"n": 24,
+"s": 43.223,
+"e": 51.823,
+"para": 4,
+"text": "But the British commander in Canada said it plainly: this wa"
+},
+{
+"n": 10,
+"s": 52.293,
+"e": 55.383,
+"para": 4,
+"text": "York was part of the reason the White House burned."
+},
+{
+"n": 10,
+"s": 56.293,
+"e": 59.423,
+"para": 5,
+"text": "That December, the two sides signed the Treaty of Ghent."
+},
+{
+"n": 14,
+"s": 59.893,
+"e": 64.373,
+"para": 5,
+"text": "Its terms were simple: everything goes back to how it was be"
+},
+{
+"n": 4,
+"s": 64.843,
+"e": 66.183,
+"para": 5,
+"text": "Not one border moved."
+},
+{
+"n": 24,
+"s": 67.093,
+"e": 76.647,
+"para": 6,
+"text": "News travelled slowly, so the biggest American victory, the "
+},
+{
+"n": 3,
+"s": 77.557,
+"e": 78.417,
+"para": 7,
+"text": "So who won?"
+}
+]
+}

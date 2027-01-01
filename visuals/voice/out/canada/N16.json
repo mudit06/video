@@ -1,0 +1,118 @@
+{
+"id": "N16",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 4,
+"s": 0.33,
+"e": 1.68,
+"para": 0,
+"text": "The answer is Canada."
+},
+{
+"n": 18,
+"s": 2.59,
+"e": 11.77,
+"para": 1,
+"text": "In April 1921, a Canadian officer named James Sutherland Bro"
+},
+{
+"n": 29,
+"s": 12.24,
+"e": 26.693,
+"para": 1,
+"text": "If war with America ever came, Canadian flying columns would"
+},
+{
+"n": 5,
+"s": 27.603,
+"e": 29.753,
+"para": 2,
+"text": "It was cancelled in 1928."
+},
+{
+"n": 2,
+"s": 30.663,
+"e": 31.503,
+"para": 3,
+"text": "And America?"
+},
+{
+"n": 17,
+"s": 31.973,
+"e": 37.903,
+"para": 3,
+"text": "In May 1930, the US Secretaries of War and the Navy approved"
+},
+{
+"n": 7,
+"s": 38.373,
+"e": 40.323,
+"para": 3,
+"text": "Its code name was War Plan Red."
+},
+{
+"n": 20,
+"s": 40.793,
+"e": 48.103,
+"para": 3,
+"text": "In a war with Britain, the plan called for American forces t"
+},
+{
+"n": 14,
+"s": 49.013,
+"e": 55.107,
+"para": 4,
+"text": "A later update, in the mid-1930s, reportedly allowed the use"
+},
+{
+"n": 6,
+"s": 55.577,
+"e": 59.137,
+"para": 4,
+"text": "The plan was declassified in 1974."
+},
+{
+"n": 10,
+"s": 60.047,
+"e": 64.127,
+"para": 5,
+"text": "Now, to be fair, military planners write plans for everythin"
+},
+{
+"n": 15,
+"s": 64.597,
+"e": 71.147,
+"para": 5,
+"text": "Neither plan was ever put into action, and historians treat "
+},
+{
+"n": 15,
+"s": 71.617,
+"e": 76.237,
+"para": 5,
+"text": "But they tell you something: even best friends, once, kept a"
+},
+{
+"n": 7,
+"s": 77.147,
+"e": 79.407,
+"para": 6,
+"text": "Meanwhile, the border had a new business."
+},
+{
+"n": 5,
+"s": 79.877,
+"e": 82.917,
+"para": 6,
+"text": "In 1920, America banned alcohol."
+},
+{
+"n": 7,
+"s": 83.387,
+"e": 85.747,
+"para": 6,
+"text": "Canada didn't ban making it for export."
+}
+]
+}

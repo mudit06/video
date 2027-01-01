@@ -1,0 +1,48 @@
+{
+"id": "N04",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 3.36,
+"para": 0,
+"text": "Thirty-seven years later, America tried again."
+},
+{
+"n": 10,
+"s": 4.27,
+"e": 8.82,
+"para": 1,
+"text": "In June 1812, the United States declared war on Britain."
+},
+{
+"n": 30,
+"s": 9.29,
+"e": 22.69,
+"para": 1,
+"text": "The reasons were real: British ships were stopping American "
+},
+{
+"n": 16,
+"s": 23.6,
+"e": 29.884,
+"para": 2,
+"text": "And Canada, still British, was the one piece of the British "
+},
+{
+"n": 7,
+"s": 30.794,
+"e": 34.094,
+"para": 3,
+"text": "The former president, Thomas Jefferson, was confident."
+},
+{
+"n": 9,
+"s": 34.564,
+"e": 38.234,
+"para": 3,
+"text": "In August 1812 he wrote to a newspaper editor:"
+}
+]
+}

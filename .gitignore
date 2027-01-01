@@ -16,3 +16,4 @@ node_modules/
 # render logs and thumbnail intermediates
 visuals/archive/out/*.log
 visuals/archive/out/thumbs/_line.png
+visuals/archive/out/*/audio/

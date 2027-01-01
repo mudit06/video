@@ -1,0 +1,41 @@
+{
+"id": "N12",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 15,
+"s": 0.33,
+"e": 5.63,
+"para": 0,
+"text": "For the next forty years, the big argument between the two c"
+},
+{
+"n": 4,
+"s": 6.1,
+"e": 7.31,
+"para": 0,
+"text": "It was about tariffs."
+},
+{
+"n": 4,
+"s": 7.78,
+"e": 9.31,
+"para": 0,
+"text": "And it decided elections."
+},
+{
+"n": 24,
+"s": 10.22,
+"e": 21.779,
+"para": 1,
+"text": "In 1891, Canada's first prime minister, John A. Macdonald, f"
+},
+{
+"n": 3,
+"s": 22.249,
+"e": 23.849,
+"para": 1,
+"text": "Macdonald's posters read:"
+}
+]
+}

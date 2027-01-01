@@ -1,0 +1,125 @@
+{
+"id": "N09",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 3.757,
+"para": 0,
+"text": "After 1814, something surprising happened."
+},
+{
+"n": 6,
+"s": 4.227,
+"e": 6.247,
+"para": 0,
+"text": "The two sides started to disarm."
+},
+{
+"n": 12,
+"s": 7.157,
+"e": 12.217,
+"para": 1,
+"text": "In 1817, they agreed to almost empty the Great Lakes of wars"
+},
+{
+"n": 16,
+"s": 12.687,
+"e": 18.287,
+"para": 1,
+"text": "One armed vessel each on Lake Ontario and Lake Champlain, tw"
+},
+{
+"n": 11,
+"s": 18.757,
+"e": 22.107,
+"para": 1,
+"text": "It's one of the oldest arms-control agreements in the world."
+},
+{
+"n": 23,
+"s": 23.017,
+"e": 31.296,
+"para": 2,
+"text": "And in 1818, they drew a straight line along the forty-ninth"
+},
+{
+"n": 4,
+"s": 32.206,
+"e": 33.206,
+"para": 3,
+"text": "Look at this map."
+},
+{
+"n": 15,
+"s": 33.676,
+"e": 37.756,
+"para": 3,
+"text": "That straight line is why the border looks like someone drew"
+},
+{
+"n": 3,
+"s": 38.226,
+"e": 39.386,
+"para": 3,
+"text": "Because someone did."
+},
+{
+"n": 10,
+"s": 40.296,
+"e": 42.456,
+"para": 4,
+"text": "But the ends of the line were still a mess."
+},
+{
+"n": 20,
+"s": 42.926,
+"e": 51.516,
+"para": 4,
+"text": "In the east, in 1838 and 1839, Maine and New Brunswick calle"
+},
+{
+"n": 6,
+"s": 51.986,
+"e": 54.096,
+"para": 4,
+"text": "It's remembered as the Aroostook War."
+},
+{
+"n": 5,
+"s": 54.566,
+"e": 55.966,
+"para": 4,
+"text": "There were no battle deaths."
+},
+{
+"n": 7,
+"s": 56.436,
+"e": 59.066,
+"para": 4,
+"text": "A treaty split the land in 1842."
+},
+{
+"n": 20,
+"s": 59.976,
+"e": 68.786,
+"para": 5,
+"text": "In the west, expansionist Americans shouted \"Fifty-four fort"
+},
+{
+"n": 18,
+"s": 69.256,
+"e": 77.396,
+"para": 5,
+"text": "In 1846 the two sides settled on the forty-ninth parallel ag"
+},
+{
+"n": 6,
+"s": 78.306,
+"e": 79.676,
+"para": 6,
+"text": "And then there was the pig."
+}
+]
+}

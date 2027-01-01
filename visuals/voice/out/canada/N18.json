@@ -1,0 +1,62 @@
+{
+"id": "N18",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 5,
+"s": 0.33,
+"e": 2.24,
+"para": 0,
+"text": "Canada had actually moved first."
+},
+{
+"n": 14,
+"s": 2.71,
+"e": 8.909,
+"para": 0,
+"text": "A month before Smoot\u2013Hawley became law, Canada put duties on"
+},
+{
+"n": 9,
+"s": 9.379,
+"e": 12.759,
+"para": 0,
+"text": "Then a new Canadian government raised tariffs even higher."
+},
+{
+"n": 14,
+"s": 13.669,
+"e": 18.145,
+"para": 1,
+"text": "Trade between the two countries fell by more than two thirds"
+},
+{
+"n": 14,
+"s": 18.615,
+"e": 22.915,
+"para": 1,
+"text": "The Great Depression did much of that damage, but the tariff"
+},
+{
+"n": 16,
+"s": 23.385,
+"e": 28.975,
+"para": 1,
+"text": "By 1935, both sides had signed a new trade deal to climb out"
+},
+{
+"n": 3,
+"s": 29.885,
+"e": 30.995,
+"para": 2,
+"text": "Remember that chart."
+},
+{
+"n": 6,
+"s": 31.465,
+"e": 33.125,
+"para": 2,
+"text": "It will matter in chapter nine."
+}
+]
+}

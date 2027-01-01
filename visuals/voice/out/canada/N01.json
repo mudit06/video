@@ -1,0 +1,104 @@
+{
+"id": "N01",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 7,
+"s": 0.33,
+"e": 1.98,
+"para": 0,
+"text": "Look at the car in your driveway."
+},
+{
+"n": 22,
+"s": 2.45,
+"e": 9.7,
+"para": 0,
+"text": "Some of the parts inside it may have crossed a North America"
+},
+{
+"n": 8,
+"s": 10.17,
+"e": 12.31,
+"para": 0,
+"text": "That's according to the people who build them."
+},
+{
+"n": 14,
+"s": 13.22,
+"e": 17.67,
+"para": 1,
+"text": "And one of those borders is the longest between any two coun"
+},
+{
+"n": 8,
+"s": 18.14,
+"e": 21.31,
+"para": 1,
+"text": "Five thousand, five hundred and twenty-five miles."
+},
+{
+"n": 8,
+"s": 21.78,
+"e": 25.05,
+"para": 1,
+"text": "Eight thousand, eight hundred and ninety-one kilometres."
+},
+{
+"n": 13,
+"s": 25.96,
+"e": 30.59,
+"para": 2,
+"text": "Every single day, around three hundred and twenty-eight thou"
+},
+{
+"n": 38,
+"s": 31.5,
+"e": 46.95,
+"para": 3,
+"text": "On the thirty-first of December, 2026, the American presiden"
+},
+{
+"n": 21,
+"s": 47.86,
+"e": 57.98,
+"para": 4,
+"text": "Canada's prime minister called it \"entirely unjustified\", an"
+},
+{
+"n": 16,
+"s": 58.89,
+"e": 64.11,
+"para": 5,
+"text": "It's the latest round in the biggest trade fight between the"
+},
+{
+"n": 11,
+"s": 64.58,
+"e": 68.46,
+"para": 5,
+"text": "American tariffs under a law that had never been used before"
+},
+{
+"n": 8,
+"s": 68.93,
+"e": 73.1,
+"para": 5,
+"text": "Canadian boycotts of American whiskey, wine and holidays."
+},
+{
+"n": 12,
+"s": 73.57,
+"e": 77.92,
+"para": 5,
+"text": "And an American president saying Canada should become the fi"
+},
+{
+"n": 4,
+"s": 78.83,
+"e": 80.05,
+"para": 6,
+"text": "Now here's the twist."
+}
+]
+}

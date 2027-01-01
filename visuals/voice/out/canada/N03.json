@@ -1,0 +1,195 @@
+{
+"id": "N03",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 13,
+"s": 0.33,
+"e": 5.98,
+"para": 0,
+"text": "When the American Revolution began, there weren't thirteen B"
+},
+{
+"n": 3,
+"s": 6.45,
+"e": 7.23,
+"para": 0,
+"text": "There were more."
+},
+{
+"n": 10,
+"s": 7.7,
+"e": 10.53,
+"para": 0,
+"text": "And the rebels wanted the biggest one to join them."
+},
+{
+"n": 20,
+"s": 11.44,
+"e": 21.88,
+"para": 1,
+"text": "In 1774 and 1775, the Continental Congress sent open letters"
+},
+{
+"n": 18,
+"s": 22.35,
+"e": 29.893,
+"para": 1,
+"text": "And when the Americans wrote their first constitution, the A"
+},
+{
+"n": 10,
+"s": 30.803,
+"e": 34.003,
+"para": 2,
+"text": "Any other colony needed nine states to vote it in."
+},
+{
+"n": 5,
+"s": 34.473,
+"e": 36.063,
+"para": 2,
+"text": "Canada could just walk in."
+},
+{
+"n": 3,
+"s": 36.533,
+"e": 37.573,
+"para": 2,
+"text": "No vote needed."
+},
+{
+"n": 4,
+"s": 38.483,
+"e": 39.843,
+"para": 3,
+"text": "Canada didn't walk in."
+},
+{
+"n": 5,
+"s": 40.313,
+"e": 41.953,
+"para": 3,
+"text": "So the Americans marched in."
+},
+{
+"n": 4,
+"s": 42.863,
+"e": 43.863,
+"para": 4,
+"text": "Look at this map."
+},
+{
+"n": 10,
+"s": 44.773,
+"e": 49.783,
+"para": 5,
+"text": "In the autumn of 1775, two American armies headed north."
+},
+{
+"n": 6,
+"s": 50.253,
+"e": 53.323,
+"para": 5,
+"text": "One, under Richard Montgomery, took Montreal."
+},
+{
+"n": 24,
+"s": 53.793,
+"e": 64.093,
+"para": 5,
+"text": "The other, under Benedict Arnold, dragged boats through the "
+},
+{
+"n": 14,
+"s": 65.003,
+"e": 71.593,
+"para": 6,
+"text": "Before dawn on the thirty-first of December, 1775, in a bliz"
+},
+{
+"n": 6,
+"s": 72.503,
+"e": 75.113,
+"para": 7,
+"text": "Montgomery was killed early, by grapeshot."
+},
+{
+"n": 6,
+"s": 75.583,
+"e": 77.103,
+"para": 7,
+"text": "Arnold was shot in the leg."
+},
+{
+"n": 10,
+"s": 77.573,
+"e": 81.103,
+"para": 7,
+"text": "By morning, more than four hundred Americans had been captur"
+},
+{
+"n": 6,
+"s": 81.573,
+"e": 83.453,
+"para": 7,
+"text": "The British lost five men killed."
+},
+{
+"n": 18,
+"s": 84.363,
+"e": 92.183,
+"para": 8,
+"text": "In the spring, Congress sent its most famous diplomat, Benja"
+},
+{
+"n": 7,
+"s": 92.653,
+"e": 94.903,
+"para": 8,
+"text": "He achieved almost nothing, and went home."
+},
+{
+"n": 10,
+"s": 95.813,
+"e": 99.783,
+"para": 9,
+"text": "And after the war, Canada got something America didn't expec"
+},
+{
+"n": 16,
+"s": 100.253,
+"e": 107.013,
+"para": 9,
+"text": "Roughly forty to fifty thousand Loyalists, Americans who had"
+},
+{
+"n": 12,
+"s": 107.483,
+"e": 111.793,
+"para": 9,
+"text": "Many of them, and their children, would never forgive the Un"
+},
+{
+"n": 13,
+"s": 112.703,
+"e": 116.643,
+"para": 10,
+"text": "So the first chapter ends with a pattern you'll see again an"
+},
+{
+"n": 7,
+"s": 117.113,
+"e": 119.673,
+"para": 10,
+"text": "America assumes Canada will want to join."
+},
+{
+"n": 3,
+"s": 120.143,
+"e": 121.213,
+"para": 10,
+"text": "Canada says no."
+}
+]
+}

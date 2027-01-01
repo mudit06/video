@@ -1,0 +1,48 @@
+{
+"id": "N13",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 0.97,
+"para": 0,
+"text": "He won."
+},
+{
+"n": 15,
+"s": 1.88,
+"e": 8.02,
+"para": 1,
+"text": "In 1911, it happened again, and this time the Americans help"
+},
+{
+"n": 15,
+"s": 8.93,
+"e": 14.73,
+"para": 2,
+"text": "The American president, William Howard Taft, had agreed a ne"
+},
+{
+"n": 17,
+"s": 15.2,
+"e": 20.557,
+"para": 2,
+"text": "In a public message to Congress, he said Canada was \"coming "
+},
+{
+"n": 23,
+"s": 21.467,
+"e": 29.727,
+"para": 3,
+"text": "In a private letter, later leaked, he went further, writing "
+},
+{
+"n": 29,
+"s": 30.637,
+"e": 41.217,
+"para": 4,
+"text": "And in the House of Representatives, the man who would soon "
+}
+]
+}

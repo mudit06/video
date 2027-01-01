@@ -1,0 +1,27 @@
+{
+"id": "L02",
+"voice": "am_puck",
+"sentences": [
+{
+"n": 1,
+"s": 0.33,
+"e": 0.85,
+"para": 0,
+"text": "Fish."
+},
+{
+"n": 3,
+"s": 1.32,
+"e": 2.14,
+"para": 0,
+"text": "It's all fish."
+},
+{
+"n": 3,
+"s": 2.61,
+"e": 3.59,
+"para": 0,
+"text": "Very heavy fish."
+}
+]
+}

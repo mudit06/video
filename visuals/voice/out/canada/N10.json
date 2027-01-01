@@ -1,0 +1,83 @@
+{
+"id": "N10",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 30,
+"s": 0.33,
+"e": 13.23,
+"para": 0,
+"text": "On the fifteenth of June, 1859, on San Juan Island, between "
+},
+{
+"n": 5,
+"s": 14.14,
+"e": 15.98,
+"para": 1,
+"text": "Both countries claimed the island."
+},
+{
+"n": 7,
+"s": 16.45,
+"e": 19.08,
+"para": 1,
+"text": "So the pig became an international incident."
+},
+{
+"n": 19,
+"s": 19.99,
+"e": 29.09,
+"para": 2,
+"text": "Within weeks, four hundred and sixty-one American soldiers w"
+},
+{
+"n": 3,
+"s": 30.0,
+"e": 31.17,
+"para": 3,
+"text": "And nobody fired."
+},
+{
+"n": 12,
+"s": 31.64,
+"e": 36.138,
+"para": 3,
+"text": "The standoff lasted years, with both sides camped on the sam"
+},
+{
+"n": 17,
+"s": 36.608,
+"e": 42.428,
+"para": 3,
+"text": "The dispute was finally handed to the German Kaiser, who pas"
+},
+{
+"n": 8,
+"s": 42.898,
+"e": 46.548,
+"para": 3,
+"text": "In 1872 they ruled for the United States."
+},
+{
+"n": 13,
+"s": 47.458,
+"e": 52.308,
+"para": 4,
+"text": "America's National Park Service sums it up: the only casualt"
+},
+{
+"n": 3,
+"s": 53.218,
+"e": 54.278,
+"para": 5,
+"text": "Remember the line."
+},
+{
+"n": 10,
+"s": 54.748,
+"e": 57.348,
+"para": 5,
+"text": "Even when they could have fought over it, they didn't."
+}
+]
+}

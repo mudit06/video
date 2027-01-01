@@ -1,0 +1,27 @@
+{
+"id": "N17",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 20,
+"s": 0.33,
+"e": 7.74,
+"para": 0,
+"text": "By one estimate, around three quarters of the liquor smuggle"
+},
+{
+"n": 13,
+"s": 8.21,
+"e": 13.92,
+"para": 0,
+"text": "Canadian distillers, some of whom became very rich, sold int"
+},
+{
+"n": 17,
+"s": 14.83,
+"e": 22.619,
+"para": 1,
+"text": "And then, in June 1930, America passed the Smoot\u2013Hawley tari"
+}
+]
+}

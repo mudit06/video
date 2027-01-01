@@ -1,0 +1,41 @@
+{
+"id": "N06",
+"voice": "am_michael",
+"sentences": [
+{
+"n": 2,
+"s": 0.33,
+"e": 1.08,
+"para": 0,
+"text": "It wasn't."
+},
+{
+"n": 41,
+"s": 1.99,
+"e": 18.49,
+"para": 1,
+"text": "Twelve days after Jefferson wrote that letter, the American "
+},
+{
+"n": 14,
+"s": 19.4,
+"e": 24.62,
+"para": 2,
+"text": "Two months later, at Queenston Heights on the Niagara River,"
+},
+{
+"n": 3,
+"s": 25.09,
+"e": 26.16,
+"para": 2,
+"text": "Brock was killed."
+},
+{
+"n": 12,
+"s": 26.63,
+"e": 31.06,
+"para": 2,
+"text": "But the Americans lost again, and nearly a thousand were tak"
+}
+]
+}

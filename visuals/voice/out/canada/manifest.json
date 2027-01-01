@@ -1,0 +1,147 @@
+{
+ "N01": {
+  "key": "56d6720a1ccdafc0b2d1498e27195b26aa3c1b11",
+  "voice": "am_michael",
+  "dur": 80.63
+ },
+ "N03": {
+  "key": "296c6ff1c749aa587b7fac844f9f5eec1237697f",
+  "voice": "am_michael",
+  "dur": 121.79
+ },
+ "N05": {
+  "key": "0fdbfade54d3852822fa357c55ef87b21f55a35a",
+  "voice": "am_michael",
+  "dur": 2.38
+ },
+ "N07": {
+  "key": "c55cca8ae3e3b954b0a60e5474c4e369982565ef",
+  "voice": "am_michael",
+  "dur": 79.0
+ },
+ "N09": {
+  "key": "2732cf0a62d019fd15fa78b0685d38d92fcf8927",
+  "voice": "am_michael",
+  "dur": 80.26
+ },
+ "N10": {
+  "key": "aac205fe942f78dc850a707ad5a28e3d1cb554b3",
+  "voice": "am_michael",
+  "dur": 57.93
+ },
+ "N12": {
+  "key": "8076301f36ab62602eccd74696ff2fe22aaa6bd7",
+  "voice": "am_michael",
+  "dur": 24.43
+ },
+ "N14": {
+  "key": "69bd5bd8fce94f9f9d18765efa77d75bc7112adb",
+  "voice": "am_michael",
+  "dur": 53.53
+ },
+ "N16": {
+  "key": "d0213c9830e61e74b8208f34f35ccc63a25548ca",
+  "voice": "am_michael",
+  "dur": 86.33
+ },
+ "N17": {
+  "key": "ed1a5b075dcdd8b916e8e45a7b19de255beb1163",
+  "voice": "am_michael",
+  "dur": 23.2
+ },
+ "N19": {
+  "key": "b63755e53aaed12f94b7318eddec860ab1fb16b7",
+  "voice": "am_michael",
+  "dur": 164.4
+ },
+ "N21": {
+  "key": "1f865a3030c716bd0eadfa68c5f0c51c26bdfca1",
+  "voice": "am_michael",
+  "dur": 92.68
+ },
+ "N23": {
+  "key": "a428aab2da52569fcdb873a20869e9e064b06c07",
+  "voice": "am_michael",
+  "dur": 248.71
+ },
+ "N25": {
+  "key": "8a669224e947a66fec47021ec911ea9b9ab40843",
+  "voice": "am_michael",
+  "dur": 27.22
+ },
+ "N27": {
+  "key": "0c0e52137211d67cea029e67fa54e018d2e83037",
+  "voice": "am_michael",
+  "dur": 9.71
+ },
+ "N02": {
+  "key": "09234bbbb030a3e0339d69281f65110be9f0383e",
+  "voice": "am_michael",
+  "dur": 62.8
+ },
+ "N04": {
+  "key": "407d70aab84705c311e796fe2c0752b5b8b97a76",
+  "voice": "am_michael",
+  "dur": 38.81
+ },
+ "N06": {
+  "key": "b7e31052cb6400b6c505a77f61a4291207c35e46",
+  "voice": "am_michael",
+  "dur": 31.64
+ },
+ "N08": {
+  "key": "c23694d8a160619db2329e64a079f149d3718b97",
+  "voice": "am_michael",
+  "dur": 49.43
+ },
+ "L01": {
+  "key": "c0655b1a0c38ea31b75c017575ff3705ec257553",
+  "voice": "bm_lewis",
+  "dur": 5.43
+ },
+ "N11": {
+  "key": "9bed449f835fceb8e8bed17ca09477b2fad154b8",
+  "voice": "am_michael",
+  "dur": 114.74
+ },
+ "N13": {
+  "key": "bf219b9d344b1ec56953ba6f0278ece58ff4b7d4",
+  "voice": "am_michael",
+  "dur": 41.8
+ },
+ "N15": {
+  "key": "95f61ff6a423b6f0af3a5bf1eec824b0b434015d",
+  "voice": "am_michael",
+  "dur": 10.79
+ },
+ "L02": {
+  "key": "8608aec609e9921f7356cc787ca5cf9b6870122d",
+  "voice": "am_puck",
+  "dur": 4.17
+ },
+ "N18": {
+  "key": "100f77135a0f6a865755a6fbea2fe50014664bc0",
+  "voice": "am_michael",
+  "dur": 33.71
+ },
+ "N20": {
+  "key": "08c69d3395c291aef861aada3860b5483ceb482f",
+  "voice": "am_michael",
+  "dur": 8.2
+ },
+ "N22": {
+  "key": "2653a866596fec6c50311cbfd441ecc602b82d95",
+  "voice": "am_michael",
+  "dur": 146.44
+ },
+ "N24": {
+  "key": "780098b4a99c15808be2657e403e9cd1af1feb46",
+  "voice": "am_michael",
+  "dur": 44.69
+ },
+ "N26": {
+  "key": "d1d23e5b3159f5a852e2d3b6824bbd8061c04c63",
+  "voice": "am_michael",
+  "dur": 10.63
+ }
+}
