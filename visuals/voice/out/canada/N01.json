@@ -3,101 +3,115 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 7,
+"n": 6,
 "s": 0.33,
-"e": 1.98,
+"e": 2.55,
 "para": 0,
-"text": "Look at the car in your driveway."
+"text": "America and Canada are best friends."
+},
+{
+"n": 16,
+"s": 3.02,
+"e": 7.81,
+"para": 0,
+"text": "So why did each of them once draw up a secret plan to invade"
+},
+{
+"n": 9,
+"s": 8.28,
+"e": 10.75,
+"para": 0,
+"text": "The story starts with the car in your driveway."
 },
 {
 "n": 22,
-"s": 2.45,
-"e": 9.7,
-"para": 0,
+"s": 11.66,
+"e": 18.91,
+"para": 1,
 "text": "Some of the parts inside it may have crossed a North America"
 },
 {
 "n": 8,
-"s": 10.17,
-"e": 12.31,
-"para": 0,
+"s": 19.38,
+"e": 21.52,
+"para": 1,
 "text": "That's according to the people who build them."
 },
 {
 "n": 14,
-"s": 13.22,
-"e": 17.67,
-"para": 1,
+"s": 22.43,
+"e": 26.88,
+"para": 2,
 "text": "And one of those borders is the longest between any two coun"
 },
 {
 "n": 8,
-"s": 18.14,
-"e": 21.31,
-"para": 1,
+"s": 27.35,
+"e": 30.52,
+"para": 2,
 "text": "Five thousand, five hundred and twenty-five miles."
 },
 {
 "n": 8,
-"s": 21.78,
-"e": 25.05,
-"para": 1,
+"s": 30.99,
+"e": 34.26,
+"para": 2,
 "text": "Eight thousand, eight hundred and ninety-one kilometres."
 },
 {
 "n": 13,
-"s": 25.96,
-"e": 30.59,
-"para": 2,
+"s": 35.17,
+"e": 39.8,
+"para": 3,
 "text": "Every single day, around three hundred and twenty-eight thou"
 },
 {
 "n": 38,
-"s": 31.5,
-"e": 46.95,
-"para": 3,
+"s": 40.71,
+"e": 56.16,
+"para": 4,
 "text": "On the thirty-first of December, 2026, the American presiden"
 },
 {
 "n": 21,
-"s": 47.86,
-"e": 57.98,
-"para": 4,
+"s": 57.07,
+"e": 67.19,
+"para": 5,
 "text": "Canada's prime minister called it \"entirely unjustified\", an"
 },
 {
 "n": 16,
-"s": 58.89,
-"e": 64.11,
-"para": 5,
+"s": 68.1,
+"e": 73.32,
+"para": 6,
 "text": "It's the latest round in the biggest trade fight between the"
 },
 {
 "n": 11,
-"s": 64.58,
-"e": 68.46,
-"para": 5,
+"s": 73.79,
+"e": 77.67,
+"para": 6,
 "text": "American tariffs under a law that had never been used before"
 },
 {
 "n": 8,
-"s": 68.93,
-"e": 73.1,
-"para": 5,
+"s": 78.14,
+"e": 82.31,
+"para": 6,
 "text": "Canadian boycotts of American whiskey, wine and holidays."
 },
 {
 "n": 12,
-"s": 73.57,
-"e": 77.92,
-"para": 5,
+"s": 82.78,
+"e": 87.13,
+"para": 6,
 "text": "And an American president saying Canada should become the fi"
 },
 {
 "n": 4,
-"s": 78.83,
-"e": 80.05,
-"para": 6,
+"s": 88.04,
+"e": 89.26,
+"para": 7,
 "text": "Now here's the twist."
 }
 ]

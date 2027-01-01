@@ -3,11 +3,60 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 5,
+"n": 2,
 "s": 0.33,
-"e": 1.8,
+"e": 1.08,
 "para": 0,
-"text": "A mere matter of marching."
+"text": "It wasn't."
+},
+{
+"n": 41,
+"s": 1.99,
+"e": 18.49,
+"para": 1,
+"text": "Twelve days after Jefferson wrote that letter, the American "
+},
+{
+"n": 14,
+"s": 19.4,
+"e": 24.62,
+"para": 2,
+"text": "Two months later, at Queenston Heights on the Niagara River,"
+},
+{
+"n": 3,
+"s": 25.09,
+"e": 26.16,
+"para": 2,
+"text": "Brock was killed."
+},
+{
+"n": 12,
+"s": 26.63,
+"e": 31.06,
+"para": 2,
+"text": "But the Americans lost again, and nearly a thousand were tak"
+},
+{
+"n": 4,
+"s": 31.97,
+"e": 33.2,
+"para": 3,
+"text": "So here's a question."
+},
+{
+"n": 7,
+"s": 33.67,
+"e": 36.1,
+"para": 3,
+"text": "Who burned the White House in 1814?"
+},
+{
+"n": 6,
+"s": 36.57,
+"e": 39.46,
+"para": 3,
+"text": "Canadians, the British, or Americans themselves?"
 }
 ]
 }

@@ -24,7 +24,7 @@ Written 15 Dec 2026, to continue the work in a new session (possibly on another 
 | 2 | The ENTIRE History of Stock Market BUBBLES | 33.0 min | ✅ same |
 | 3 | The ENTIRE History of BITCOIN (and every crypto crash) | 34.0 min | ✅ same |
 | 4 | Every Time Money Died: The ENTIRE History of Inflation | 25.7 min | ✅ same |
-| 6 | The ENTIRE History of America vs CANADA | 30.6 min | ✅ same. `shots.js` is built by `visuals/archive/canada/build.sh` from `lib.js`, `lib2.js` and `shots_list.js`: edit those, not `shots.js` |
+| 6 | The ENTIRE History of America vs CANADA | 31.7 min | ✅ same. `shots.js` is built by `visuals/archive/canada/build.sh` from `lib.js`, `lib2.js` and `shots_list.js`: edit those, not `shots.js` |
 
 - **End-screen loop:** Gold → Inflation → Bitcoin → Bubbles → Gold. Each script ends with a one-line hook to the next film.
 - **Recurring callbacks:** "Remember the scale." (Gold), "This time is different." (Bubbles), "Remember the pizza." (Bitcoin), "Remember the loaf." (Inflation).

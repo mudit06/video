@@ -3,151 +3,53 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 6,
-"s": 0.33,
-"e": 2.31,
-"para": 0,
-"text": "Here's something most people never learn."
-},
-{
-"n": 8,
-"s": 2.78,
-"e": 5.97,
-"para": 0,
-"text": "Canada partly exists because of the United States."
-},
-{
-"n": 14,
-"s": 6.88,
-"e": 13.36,
-"para": 1,
-"text": "In 1854, the two sides signed their first free-trade deal, t"
-},
-{
-"n": 13,
-"s": 13.83,
-"e": 18.523,
-"para": 1,
-"text": "For twelve years, timber, grain and fish crossed the line wi"
-},
-{
-"n": 6,
-"s": 19.433,
-"e": 21.373,
-"para": 2,
-"text": "Then came the American Civil War."
-},
-{
-"n": 17,
-"s": 21.843,
-"e": 29.343,
-"para": 2,
-"text": "Britain's sympathy for the South made Washington furious, an"
-},
-{
-"n": 6,
-"s": 30.253,
-"e": 32.873,
-"para": 3,
-"text": "That same year, something stranger happened."
-},
-{
-"n": 20,
-"s": 33.343,
-"e": 41.183,
-"para": 3,
-"text": "Well-armed Irish-American veterans of the Civil War, members"
-},
-{
 "n": 15,
-"s": 41.653,
-"e": 47.263,
-"para": 3,
-"text": "Their plan was to seize Canadian territory and trade it to B"
-},
-{
-"n": 12,
-"s": 48.173,
-"e": 53.863,
-"para": 4,
-"text": "At Ridgeway, in June 1866, they beat a force of Canadian mil"
-},
-{
-"n": 7,
-"s": 54.333,
-"e": 56.533,
-"para": 4,
-"text": "Nine Canadians were killed in the battle."
-},
-{
-"n": 3,
-"s": 57.443,
-"e": 58.503,
-"para": 5,
-"text": "The raids failed."
-},
-{
-"n": 7,
-"s": 58.973,
-"e": 61.483,
-"para": 5,
-"text": "But they frightened the separate British colonies."
+"s": 0.33,
+"e": 5.63,
+"para": 0,
+"text": "For the next forty years, the big argument between the two c"
 },
 {
 "n": 4,
-"s": 61.953,
-"e": 63.253,
-"para": 5,
-"text": "Alone, each was small."
+"s": 6.1,
+"e": 7.31,
+"para": 0,
+"text": "It was about tariffs."
 },
 {
-"n": 15,
-"s": 63.723,
-"e": 67.623,
-"para": 5,
-"text": "Together, they might be strong enough to stand next to the g"
-},
-{
-"n": 15,
-"s": 68.533,
-"e": 74.903,
-"para": 6,
-"text": "One year later, on the first of July, 1867, they joined into"
-},
-{
-"n": 16,
-"s": 75.813,
-"e": 82.173,
-"para": 7,
-"text": "The same year, the United States bought Alaska from Russia, "
-},
-{
-"n": 6,
-"s": 83.083,
-"e": 85.423,
-"para": 8,
-"text": "And some Americans wanted Canada next."
-},
-{
-"n": 30,
-"s": 85.893,
-"e": 99.953,
-"para": 8,
-"text": "In 1869, one powerful senator said Britain owed America arou"
+"n": 4,
+"s": 7.78,
+"e": 9.31,
+"para": 0,
+"text": "And it decided elections."
 },
 {
 "n": 24,
-"s": 100.863,
-"e": 112.293,
-"para": 9,
-"text": "In the end, after a treaty sent the claims to arbitration, a"
+"s": 10.22,
+"e": 21.779,
+"para": 1,
+"text": "In 1891, Canada's first prime minister, John A. Macdonald, f"
+},
+{
+"n": 6,
+"s": 22.249,
+"e": 25.059,
+"para": 1,
+"text": "Macdonald's posters read: \"The old flag."
 },
 {
 "n": 3,
-"s": 112.763,
-"e": 114.163,
-"para": 9,
-"text": "Canada stayed Canadian."
+"s": 25.529,
+"e": 26.759,
+"para": 1,
+"text": "The old policy."
+},
+{
+"n": 3,
+"s": 27.229,
+"e": 28.159,
+"para": 1,
+"text": "The old leader.\""
 }
 ]
 }

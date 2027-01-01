@@ -173,3 +173,7 @@ Independent check of the script's spoken words and on-screen notes, done 1 Jan 2
 - L294: see R20.
 - L30: "worst … in living memory" is opinion.
 - L42: "friendliest border" is rhetorical and fine.
+
+## Lines added in script v3 (review pass, 1 January 2027)
+
+No new facts. Each added line restates a fact already checked above: the new hook (both invasion plans), "its own capital would burn" (Washington, 1814), "invaded again… not by the American army" (the Fenian raids, 1866), "it would bring down a government" (Laurier, 1911), and the spoken Jefferson, Macdonald poster and Champ Clark quotes, which were on screen before. Champ Clark's line is still introduced "as it's commonly quoted".

@@ -1,4 +1,4 @@
-# The ENTIRE History of America vs CANADA: full voiceover (v2, fact-checked, 1 Jan 2027)
+# The ENTIRE History of America vs CANADA: full voiceover (v3, fact-checked, 1 Jan 2027: quotes and questions now spoken, a new hook, and a bridge line at most chapter ends)
 
 Recording rules are the same as for Gold, Bubbles, Bitcoin, Inflation and Cuba: **NARRATOR** is the main voice; **VOICE B / VOICE C** are sketch characters (generic, invented people, never a real person). Lines in `[square brackets]` are edit notes. `{A12}` links to the fact list at the end. **Every 2025–2027 line is rechecked on recording day and again just before upload.**
 
@@ -13,7 +13,9 @@ Callback phrase: **"Remember the line."** Recurring object: **the line itself**,
 ## COLD OPEN
 
 NARRATOR:
-Look at the car in your driveway. Some of the parts inside it may have crossed a North American border seven or eight times before the car was finished. That's according to the people who build them. {A1}
+America and Canada are best friends. So why did each of them once draw up a secret plan to invade the other? The story starts with the car in your driveway.
+
+Some of the parts inside it may have crossed a North American border seven or eight times before the car was finished. That's according to the people who build them. {A1}
 
 [ON SCREEN: a single piston icon ping-pongs across a dotted border line, a counter ticking 1 … 8]
 
@@ -39,7 +41,7 @@ America has tried to take Canada before. It invited Canada to join. It invaded. 
 
 [ON SCREEN: the verbs drop one by one: INVITE · INVADE · INVADE · BURN]
 
-Both countries once drew up secret plans to invade each other. Those aren't theories. They're military documents, and you'll see them. {A8}
+And those secret plans to invade each other? They aren't theories. They're military documents, and you'll see them. {A8}
 
 So how did two countries that fought a real war end up with the friendliest border on the planet? And why, two hundred and fifty years later, does it suddenly feel like a fight again?
 
@@ -90,6 +92,8 @@ And after the war, Canada got something America didn't expect. Roughly forty to 
 
 So the first chapter ends with a pattern you'll see again and again. America assumes Canada will want to join. Canada says no.
 
+And the next time America marched north, its own capital would burn.
+
 ---
 
 ## CHAPTER 2: A MERE MATTER OF MARCHING
@@ -105,7 +109,7 @@ And Canada, still British, was the one piece of the British Empire America could
 
 The former president, Thomas Jefferson, was confident. In August 1812 he wrote to a newspaper editor:
 
-[QUOTE, typed on screen: "The acquisition of Canada this year, as far as the neighborhood of Quebec, will be a mere matter of marching…" Thomas Jefferson to William Duane, 4 August 1812]
+"The acquisition of Canada this year, as far as the neighborhood of Quebec, will be a mere matter of marching."
 
 A mere matter of marching. {A14}
 
@@ -119,7 +123,9 @@ Twelve days after Jefferson wrote that letter, the American general at Detroit s
 
 Two months later, at Queenston Heights on the Niagara River, the Americans tried again. Brock was killed. But the Americans lost again, and nearly a thousand were taken prisoner. {A16}
 
-[QUESTION CARD: "Who burned the White House in 1814?" A: Canadians · B: the British · C: Americans themselves. 3-second countdown]
+So here's a question. Who burned the White House in 1814? Canadians, the British, or Americans themselves?
+
+[QUESTION CARD: "Who burned the White House in 1814?" A: Canadians · B: the British · C: Americans themselves. 3-second countdown, hold 3.2s]
 
 Hold that answer. We'll get there in a minute.
 
@@ -146,6 +152,8 @@ So who won?
 Ask an American, and many will say the United States, because it held off the world's greatest empire. Ask a Canadian, and many will say Canada, because it wasn't conquered. Many historians say neither side achieved what it went to war for, and that the real losers were the Indigenous nations who fought alongside Britain and lost their lands anyway. {A19}
 
 And one more Canadian hero from that war. In June 1813, a woman named Laura Secord walked around thirty kilometres through enemy country to warn the British of an American attack. The battle itself, at Beaver Dams, was won mainly by Mohawk warriors. But she became a legend, and today, a Canadian chocolate brand carries her name. {A20}
+
+So the guns went quiet. Until somebody shot a pig.
 
 ---
 
@@ -186,13 +194,15 @@ Within weeks, four hundred and sixty-one American soldiers with fourteen cannon 
 
 [ON SCREEN: 461 soldiers · 14 cannon vs warships · ~70 guns, counters facing each other across the strait]
 
-And nobody fired. The standoff lasted years, with both sides camped on the same island. The dispute was finally handed to the German Kaiser, who passed it to a panel of experts. In 1872 they ruled for the United States. {A25}
+So who fired first? Nobody did. The standoff lasted years, with both sides camped on the same island. The dispute was finally handed to the German Kaiser, who passed it to a panel of experts. In 1872 they ruled for the United States. {A25}
 
 America's National Park Service sums it up: the only casualty was a pig. {A25}
 
 [ON SCREEN: corner pig icon ticks]
 
 Remember the line. Even when they could have fought over it, they didn't.
+
+But Canada was about to be invaded again. And this time, not by the American army.
 
 ---
 
@@ -229,6 +239,8 @@ And some Americans wanted Canada next. In 1869, one powerful senator said Britai
 
 In the end, after a treaty sent the claims to arbitration, an international tribunal in 1872 awarded America fifteen and a half million dollars. Canada stayed Canadian. {A30}
 
+The next fight had no guns at all. And it would bring down a government.
+
 ---
 
 ## CHAPTER 5: THE FLAG OVER THE NORTH POLE
@@ -238,11 +250,11 @@ In the end, after a treaty sent the claims to arbitration, an international trib
 NARRATOR:
 For the next forty years, the big argument between the two countries wasn't about guns. It was about tariffs. And it decided elections.
 
-In 1891, Canada's first prime minister, John A. Macdonald, fought an election against a rival who wanted unrestricted free trade with the United States. Macdonald's posters read:
+In 1891, Canada's first prime minister, John A. Macdonald, fought an election against a rival who wanted unrestricted free trade with the United States. Macdonald's posters read: "The old flag. The old policy. The old leader."
 
 [ON SCREEN: poster text: "THE OLD FLAG · THE OLD POLICY · THE OLD LEADER"]
 
-[PAUSE: 3]
+[PAUSE: 0.5]
 
 He won. {A31}
 
@@ -254,7 +266,7 @@ In a private letter, later leaked, he went further, writing that the deal would 
 
 And in the House of Representatives, the man who would soon become Speaker, Champ Clark, supported the deal with a line that, as it's commonly quoted, went like this:
 
-[QUOTE: "I hope to see the day when the American flag will float over every square foot of the British North American possessions clear to the North Pole." Champ Clark, February 1911, as commonly quoted]
+"I hope to see the day when the American flag will float over every square foot of the British North American possessions, clear to the North Pole."
 
 Canadians heard that. {A33}
 
@@ -270,6 +282,8 @@ And slowly, Canadians learned a lesson they would keep for a century: when it co
 
 And if you're still here at the halfway point, you're exactly who this channel is for. Subscribing is free, and it's how YouTube knows to show you the next film.
 
+Now, about those secret plans.
+
 [ON SCREEN: subscribe card; the line on the map flickers on "free"]
 
 ---
@@ -283,7 +297,9 @@ By the 1920s, the two countries were friends. Trade was booming. The border was 
 
 So what I'm about to show you sounds like fiction.
 
-[QUESTION CARD: "Which country drew up a plan to invade the other first?" USA · CANADA. 3-second countdown]
+Which country drew up a plan to invade the other first? The United States, or Canada?
+
+[QUESTION CARD: "Which country drew up a plan to invade the other first?" USA · CANADA. 3-second countdown, hold 3.2s]
 
 The answer is Canada.
 
@@ -315,7 +331,9 @@ By one estimate, around three quarters of the liquor smuggled into the United St
 
 And then, in June 1930, America passed the Smoot–Hawley tariff, raising duties on thousands of goods. {A38}
 
-[QUESTION CARD: "Who hit back first?" 3-second countdown]
+So who hit back first?
+
+[QUESTION CARD: "Who hit back first?" 3-second countdown, hold 3.2s]
 
 Canada had actually moved first. A month before Smoot–Hawley became law, Canada put duties on sixteen American products. Then a new Canadian government raised tariffs even higher. {A38}
 
@@ -393,7 +411,7 @@ In November 1979, revolutionaries in Iran seized the American embassy in Tehran 
 
 [SKETCH: an invented dinner table, six empty chairs filling one by one, curtains drawn. DRAMATISED]
 
-Canada's government quietly issued them real Canadian passports. On the twenty-seventh of January, 1980, the six walked through Tehran airport as Canadians, and flew out. {A49}
+So how do you get six hidden Americans out of Tehran? Canada's government quietly issued them real Canadian passports. On the twenty-seventh of January, 1980, the six walked through Tehran airport as Canadians, and flew out. {A49}
 
 When the story broke, Americans put up thank-you signs and Canadian flags across the country. {A49}
 
@@ -409,7 +427,7 @@ And one fight never ended: softwood lumber. Since 1982, America has accused Cana
 
 Then came the eleventh of September, 2001.
 
-With American airspace closed, more than two hundred flights, carrying over thirty-three thousand passengers, were sent to land in Canada. {A52}
+So where do you put a sky full of planes? With American airspace closed, more than two hundred flights, carrying over thirty-three thousand passengers, were sent to land in Canada. {A52}
 
 [ON SCREEN: map: hundreds of plane icons turning away from US airspace and landing across Canada]
 
@@ -420,6 +438,8 @@ Canada went to Afghanistan with America. One hundred and fifty-eight Canadian so
 Two allies. Two different answers. And the friendship survived both.
 
 Remember the line. Twenty feet of cleared forest, and more than eight thousand markers, tended by both countries together. For most of the twentieth century, the two nations agreed on almost nothing so much as the idea that this line would never be fought over again. {A54}
+
+Then came 2018.
 
 ---
 
@@ -473,7 +493,7 @@ Canada's case. Canada says it is not a source of fentanyl, and points to America
 
 [ON SCREEN: both columns hold for 4 seconds, equal length, no verdict]
 
-[PAUSE: 3.5]
+[PAUSE: 2.5]
 
 What both sides agree on is the size of what's at stake. Eight hundred and seventy-two billion dollars of trade a year. Canada is the top export market for twenty-seven American states. And most of the foreign crude oil America buys comes from Canada. {A67}
 
@@ -500,7 +520,9 @@ But look at what happened in between. The warships left the lakes. The pig war e
 
 The two countries are so tangled together that a fight between them is, in a way, a fight with yourself.
 
-[QUESTION CARD: "Will America and Canada make a deal in 2027?" YES · NO · NOT THIS YEAR. "Tell me in the comments"]
+Will America and Canada make a deal in 2027? Yes, no, or not this year?
+
+[QUESTION CARD: "Will America and Canada make a deal in 2027?" YES · NO · NOT THIS YEAR. "Tell me in the comments", hold 2.5s]
 
 So, what do you think? Tell me in the comments, and tell me which country you're watching from.
 

@@ -1,73 +1,73 @@
 {
  "N01": {
-  "key": "56d6720a1ccdafc0b2d1498e27195b26aa3c1b11",
+  "key": "6aa6bda2e508129f0e2c508fd900748b7367a3c8",
   "voice": "am_michael",
-  "dur": 80.63
+  "dur": 89.84
  },
  "N03": {
-  "key": "296c6ff1c749aa587b7fac844f9f5eec1237697f",
+  "key": "c4c889a1ef45c5bfa7e03b09cb98b722646da0b8",
   "voice": "am_michael",
-  "dur": 121.79
+  "dur": 126.9
  },
  "N05": {
-  "key": "0fdbfade54d3852822fa357c55ef87b21f55a35a",
+  "key": "2f0bb61ca4b6c35fb35cf91946b2859f3a0b160e",
   "voice": "am_michael",
-  "dur": 2.38
+  "dur": 40.04
  },
  "N07": {
-  "key": "c55cca8ae3e3b954b0a60e5474c4e369982565ef",
+  "key": "22d9fc27b32afb66df07f17c27562dd8fa8febb6",
   "voice": "am_michael",
-  "dur": 79.0
+  "dur": 53.76
  },
  "N09": {
-  "key": "2732cf0a62d019fd15fa78b0685d38d92fcf8927",
+  "key": "f7e9a6e9b88853508d984142b106fad26b4c5c4f",
   "voice": "am_michael",
-  "dur": 80.26
+  "dur": 66.05
  },
  "N10": {
-  "key": "aac205fe942f78dc850a707ad5a28e3d1cb554b3",
+  "key": "86c280055dc2857306d72ba4cfd41499e38495c7",
   "voice": "am_michael",
-  "dur": 57.93
+  "dur": 119.82
  },
  "N12": {
-  "key": "8076301f36ab62602eccd74696ff2fe22aaa6bd7",
+  "key": "45da5bc115a621e7e2886eb6e5d28feb0d580062",
   "voice": "am_michael",
-  "dur": 24.43
+  "dur": 107.73
  },
  "N14": {
-  "key": "69bd5bd8fce94f9f9d18765efa77d75bc7112adb",
-  "voice": "am_michael",
-  "dur": 53.53
- },
- "N16": {
   "key": "d0213c9830e61e74b8208f34f35ccc63a25548ca",
   "voice": "am_michael",
   "dur": 86.33
  },
- "N17": {
-  "key": "ed1a5b075dcdd8b916e8e45a7b19de255beb1163",
+ "N16": {
+  "key": "100f77135a0f6a865755a6fbea2fe50014664bc0",
   "voice": "am_michael",
-  "dur": 23.2
+  "dur": 33.71
  },
- "N19": {
+ "N17": {
   "key": "b63755e53aaed12f94b7318eddec860ab1fb16b7",
   "voice": "am_michael",
   "dur": 164.4
  },
- "N21": {
+ "N19": {
   "key": "1f865a3030c716bd0eadfa68c5f0c51c26bdfca1",
   "voice": "am_michael",
   "dur": 92.68
  },
- "N23": {
+ "N21": {
   "key": "a428aab2da52569fcdb873a20869e9e064b06c07",
   "voice": "am_michael",
   "dur": 248.71
  },
- "N25": {
-  "key": "8a669224e947a66fec47021ec911ea9b9ab40843",
+ "N23": {
+  "key": "81fc0909b7ea01fb8b131b982ee23583d3d91bd5",
   "voice": "am_michael",
-  "dur": 27.22
+  "dur": 34.03
+ },
+ "N25": {
+  "key": "0c0e52137211d67cea029e67fa54e018d2e83037",
+  "voice": "am_michael",
+  "dur": 9.71
  },
  "N27": {
   "key": "0c0e52137211d67cea029e67fa54e018d2e83037",
@@ -75,24 +75,24 @@
   "dur": 9.71
  },
  "N02": {
-  "key": "09234bbbb030a3e0339d69281f65110be9f0383e",
+  "key": "915b3bef0f4e60d431f3d92caeaf6bbc46541964",
   "voice": "am_michael",
-  "dur": 62.8
+  "dur": 61.11
  },
  "N04": {
-  "key": "407d70aab84705c311e796fe2c0752b5b8b97a76",
+  "key": "92c2656c6b1b1265988d6ad6e821f2d0541cc543",
   "voice": "am_michael",
-  "dur": 38.81
+  "dur": 48.68
  },
  "N06": {
-  "key": "b7e31052cb6400b6c505a77f61a4291207c35e46",
+  "key": "c55cca8ae3e3b954b0a60e5474c4e369982565ef",
   "voice": "am_michael",
-  "dur": 31.64
+  "dur": 79.0
  },
  "N08": {
-  "key": "c23694d8a160619db2329e64a079f149d3718b97",
+  "key": "2732cf0a62d019fd15fa78b0685d38d92fcf8927",
   "voice": "am_michael",
-  "dur": 49.43
+  "dur": 80.26
  },
  "L01": {
   "key": "c0655b1a0c38ea31b75c017575ff3705ec257553",
@@ -100,19 +100,19 @@
   "dur": 5.43
  },
  "N11": {
-  "key": "9bed449f835fceb8e8bed17ca09477b2fad154b8",
+  "key": "56e53562a861921018015baf373ca5a980ace04f",
   "voice": "am_michael",
-  "dur": 114.74
+  "dur": 28.74
  },
  "N13": {
-  "key": "bf219b9d344b1ec56953ba6f0278ece58ff4b7d4",
+  "key": "a16b982cc18c888c3a83f78377216028b0cda22b",
   "voice": "am_michael",
-  "dur": 41.8
+  "dur": 17.2
  },
  "N15": {
-  "key": "95f61ff6a423b6f0af3a5bf1eec824b0b434015d",
+  "key": "2bdc581972d8955ff746a20dcdaa7d161da5542b",
   "voice": "am_michael",
-  "dur": 10.79
+  "dur": 25.47
  },
  "L02": {
   "key": "8608aec609e9921f7356cc787ca5cf9b6870122d",
@@ -120,24 +120,24 @@
   "dur": 4.17
  },
  "N18": {
-  "key": "100f77135a0f6a865755a6fbea2fe50014664bc0",
-  "voice": "am_michael",
-  "dur": 33.71
- },
- "N20": {
   "key": "08c69d3395c291aef861aada3860b5483ceb482f",
   "voice": "am_michael",
   "dur": 8.2
  },
- "N22": {
-  "key": "2653a866596fec6c50311cbfd441ecc602b82d95",
+ "N20": {
+  "key": "1dc8258acde32cea739415f4a1762bace8331737",
   "voice": "am_michael",
-  "dur": 146.44
+  "dur": 154.99
  },
- "N24": {
+ "N22": {
   "key": "780098b4a99c15808be2657e403e9cd1af1feb46",
   "voice": "am_michael",
   "dur": 44.69
+ },
+ "N24": {
+  "key": "d1d23e5b3159f5a852e2d3b6824bbd8061c04c63",
+  "voice": "am_michael",
+  "dur": 10.63
  },
  "N26": {
   "key": "d1d23e5b3159f5a852e2d3b6824bbd8061c04c63",

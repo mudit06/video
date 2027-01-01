@@ -3,123 +3,102 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 5,
+"n": 30,
 "s": 0.33,
-"e": 3.757,
+"e": 13.23,
 "para": 0,
-"text": "After 1814, something surprising happened."
-},
-{
-"n": 6,
-"s": 4.227,
-"e": 6.247,
-"para": 0,
-"text": "The two sides started to disarm."
-},
-{
-"n": 12,
-"s": 7.157,
-"e": 12.217,
-"para": 1,
-"text": "In 1817, they agreed to almost empty the Great Lakes of wars"
-},
-{
-"n": 16,
-"s": 12.687,
-"e": 18.287,
-"para": 1,
-"text": "One armed vessel each on Lake Ontario and Lake Champlain, tw"
-},
-{
-"n": 11,
-"s": 18.757,
-"e": 22.107,
-"para": 1,
-"text": "It's one of the oldest arms-control agreements in the world."
-},
-{
-"n": 23,
-"s": 23.017,
-"e": 31.296,
-"para": 2,
-"text": "And in 1818, they drew a straight line along the forty-ninth"
-},
-{
-"n": 4,
-"s": 32.206,
-"e": 33.206,
-"para": 3,
-"text": "Look at this map."
-},
-{
-"n": 15,
-"s": 33.676,
-"e": 37.756,
-"para": 3,
-"text": "That straight line is why the border looks like someone drew"
-},
-{
-"n": 3,
-"s": 38.226,
-"e": 39.386,
-"para": 3,
-"text": "Because someone did."
-},
-{
-"n": 10,
-"s": 40.296,
-"e": 42.456,
-"para": 4,
-"text": "But the ends of the line were still a mess."
-},
-{
-"n": 20,
-"s": 42.926,
-"e": 51.516,
-"para": 4,
-"text": "In the east, in 1838 and 1839, Maine and New Brunswick calle"
-},
-{
-"n": 6,
-"s": 51.986,
-"e": 54.096,
-"para": 4,
-"text": "It's remembered as the Aroostook War."
+"text": "On the fifteenth of June, 1859, on San Juan Island, between "
 },
 {
 "n": 5,
-"s": 54.566,
-"e": 55.966,
-"para": 4,
-"text": "There were no battle deaths."
+"s": 14.14,
+"e": 15.98,
+"para": 1,
+"text": "Both countries claimed the island."
 },
 {
 "n": 7,
-"s": 56.436,
-"e": 59.066,
+"s": 16.45,
+"e": 19.08,
+"para": 1,
+"text": "So the pig became an international incident."
+},
+{
+"n": 19,
+"s": 19.99,
+"e": 29.09,
+"para": 2,
+"text": "Within weeks, four hundred and sixty-one American soldiers w"
+},
+{
+"n": 4,
+"s": 30.0,
+"e": 31.25,
+"para": 3,
+"text": "So who fired first?"
+},
+{
+"n": 2,
+"s": 31.72,
+"e": 32.7,
+"para": 3,
+"text": "Nobody did."
+},
+{
+"n": 12,
+"s": 33.17,
+"e": 37.668,
+"para": 3,
+"text": "The standoff lasted years, with both sides camped on the sam"
+},
+{
+"n": 17,
+"s": 38.138,
+"e": 43.958,
+"para": 3,
+"text": "The dispute was finally handed to the German Kaiser, who pas"
+},
+{
+"n": 8,
+"s": 44.428,
+"e": 48.078,
+"para": 3,
+"text": "In 1872 they ruled for the United States."
+},
+{
+"n": 13,
+"s": 48.988,
+"e": 53.838,
 "para": 4,
-"text": "A treaty split the land in 1842."
+"text": "America's National Park Service sums it up: the only casualt"
 },
 {
-"n": 20,
-"s": 59.976,
-"e": 68.786,
+"n": 3,
+"s": 54.748,
+"e": 55.808,
 "para": 5,
-"text": "In the west, expansionist Americans shouted \"Fifty-four fort"
+"text": "Remember the line."
 },
 {
-"n": 18,
-"s": 69.256,
-"e": 77.396,
+"n": 10,
+"s": 56.278,
+"e": 58.878,
 "para": 5,
-"text": "In 1846 the two sides settled on the forty-ninth parallel ag"
+"text": "Even when they could have fought over it, they didn't."
 },
 {
-"n": 6,
-"s": 78.306,
-"e": 79.676,
+"n": 8,
+"s": 59.788,
+"e": 62.348,
 "para": 6,
-"text": "And then there was the pig."
+"text": "But Canada was about to be invaded again."
+},
+{
+"n": 8,
+"s": 62.818,
+"e": 65.468,
+"para": 6,
+"text": "And this time, not by the American army."
 }
 ]
 }

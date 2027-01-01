@@ -3,32 +3,32 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 8,
+"n": 20,
 "s": 0.33,
-"e": 3.64,
+"e": 7.74,
 "para": 0,
-"text": "By the 1920s, the two countries were friends."
+"text": "By one estimate, around three quarters of the liquor smuggle"
 },
 {
-"n": 3,
-"s": 4.11,
-"e": 5.13,
+"n": 13,
+"s": 8.21,
+"e": 13.92,
 "para": 0,
-"text": "Trade was booming."
+"text": "Canadian distillers, some of whom became very rich, sold int"
 },
 {
-"n": 4,
-"s": 5.6,
-"e": 6.82,
-"para": 0,
-"text": "The border was open."
-},
-{
-"n": 10,
-"s": 7.73,
-"e": 10.21,
+"n": 17,
+"s": 14.83,
+"e": 22.619,
 "para": 1,
-"text": "So what I'm about to show you sounds like fiction."
+"text": "And then, in June 1930, America passed the Smoot\u2013Hawley tari"
+},
+{
+"n": 5,
+"s": 23.529,
+"e": 24.889,
+"para": 2,
+"text": "So who hit back first?"
 }
 ]
 }

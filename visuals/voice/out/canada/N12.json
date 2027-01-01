@@ -3,39 +3,130 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 15,
+"n": 2,
 "s": 0.33,
-"e": 5.63,
+"e": 0.97,
 "para": 0,
-"text": "For the next forty years, the big argument between the two c"
+"text": "He won."
 },
 {
-"n": 4,
-"s": 6.1,
-"e": 7.31,
-"para": 0,
-"text": "It was about tariffs."
-},
-{
-"n": 4,
-"s": 7.78,
-"e": 9.31,
-"para": 0,
-"text": "And it decided elections."
-},
-{
-"n": 24,
-"s": 10.22,
-"e": 21.779,
+"n": 15,
+"s": 1.88,
+"e": 8.02,
 "para": 1,
-"text": "In 1891, Canada's first prime minister, John A. Macdonald, f"
+"text": "In 1911, it happened again, and this time the Americans help"
+},
+{
+"n": 15,
+"s": 8.93,
+"e": 14.73,
+"para": 2,
+"text": "The American president, William Howard Taft, had agreed a ne"
+},
+{
+"n": 17,
+"s": 15.2,
+"e": 20.557,
+"para": 2,
+"text": "In a public message to Congress, he said Canada was \"coming "
+},
+{
+"n": 23,
+"s": 21.467,
+"e": 29.727,
+"para": 3,
+"text": "In a private letter, later leaked, he went further, writing "
+},
+{
+"n": 29,
+"s": 30.637,
+"e": 41.217,
+"para": 4,
+"text": "And in the House of Representatives, the man who would soon "
+},
+{
+"n": 27,
+"s": 42.127,
+"e": 50.967,
+"para": 5,
+"text": "\"I hope to see the day when the American flag will float ove"
 },
 {
 "n": 3,
-"s": 22.249,
-"e": 23.849,
-"para": 1,
-"text": "Macdonald's posters read:"
+"s": 51.877,
+"e": 53.037,
+"para": 6,
+"text": "Canadians heard that."
+},
+{
+"n": 17,
+"s": 53.947,
+"e": 61.827,
+"para": 7,
+"text": "In September 1911, Canadian voters threw out the prime minis"
+},
+{
+"n": 7,
+"s": 62.297,
+"e": 64.227,
+"para": 7,
+"text": "The free-trade deal died with him."
+},
+{
+"n": 10,
+"s": 65.137,
+"e": 68.427,
+"para": 8,
+"text": "Then, a few years earlier, there had been Alaska's border."
+},
+{
+"n": 20,
+"s": 68.897,
+"e": 78.117,
+"para": 8,
+"text": "A tribunal of three Americans, two Canadians and one British"
+},
+{
+"n": 7,
+"s": 78.587,
+"e": 81.307,
+"para": 8,
+"text": "The British judge voted with the Americans."
+},
+{
+"n": 6,
+"s": 81.777,
+"e": 84.567,
+"para": 8,
+"text": "Canadians were furious, mostly at Britain."
+},
+{
+"n": 26,
+"s": 85.477,
+"e": 94.047,
+"para": 9,
+"text": "And slowly, Canadians learned a lesson they would keep for a"
+},
+{
+"n": 16,
+"s": 94.957,
+"e": 99.517,
+"para": 10,
+"text": "And if you're still here at the halfway point, you're exactl"
+},
+{
+"n": 14,
+"s": 99.987,
+"e": 104.497,
+"para": 10,
+"text": "Subscribing is free, and it's how YouTube knows to show you "
+},
+{
+"n": 5,
+"s": 105.407,
+"e": 107.147,
+"para": 11,
+"text": "Now, about those secret plans."
 }
 ]
 }

@@ -40,7 +40,7 @@ def parse(md):
                 units.append(dict(kind='mark', text=m.group(1), chapter=chapter)); continue
             m = re.match(r'\[(QUESTION CARD|POLL CARD|QUOTE|PAUSE)\b[^"\d]*(.*)\]$', s)   # silent holds: a card the viewer reads, no narration
             if m:
-                k, rest = m.groups(); sec = float(rest) if k == 'PAUSE' else HOLD[k] if k in HOLD else round(1.2 + .04 * len(rest.split('"')[1]), 1)
+                k, rest = m.groups(); sec = float(rest) if k == 'PAUSE' else float(re.search(r'hold ([\d.]+)s', rest).group(1)) if re.search(r'hold ([\d.]+)s', rest) else HOLD[k] if k in HOLD else round(1.2 + .04 * len(rest.split('"')[1]), 1)
                 units.append(dict(kind='hold', text=f'{k}: {rest}', sec=sec, chapter=chapter)); continue
             if re.match(r'\[SKETCH:.*\]$', s): units.append(dict(kind='mark', text=s[1:-1], chapter=chapter)); continue
             if re.match(r'\[END SCREEN:.*\]$', s): units.append(dict(kind='mark', text='END SCREEN', chapter=chapter)); continue

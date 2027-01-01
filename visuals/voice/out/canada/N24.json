@@ -3,88 +3,32 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 12,
+"n": 5,
 "s": 0.33,
-"e": 3.88,
+"e": 1.48,
 "para": 0,
-"text": "What both sides agree on is the size of what's at stake."
+"text": "So, what do you think?"
 },
 {
-"n": 11,
-"s": 4.35,
-"e": 8.26,
+"n": 13,
+"s": 1.95,
+"e": 5.81,
 "para": 0,
-"text": "Eight hundred and seventy-two billion dollars of trade a yea"
-},
-{
-"n": 11,
-"s": 8.73,
-"e": 13.03,
-"para": 0,
-"text": "Canada is the top export market for twenty-seven American st"
-},
-{
-"n": 12,
-"s": 13.5,
-"e": 17.69,
-"para": 0,
-"text": "And most of the foreign crude oil America buys comes from Ca"
-},
-{
-"n": 7,
-"s": 18.6,
-"e": 20.16,
-"para": 1,
-"text": "So let's go back to the line."
-},
-{
-"n": 15,
-"s": 21.07,
-"e": 26.19,
-"para": 2,
-"text": "For two hundred and fifty years, the United States has looke"
-},
-{
-"n": 4,
-"s": 26.66,
-"e": 27.92,
-"para": 2,
-"text": "To invite Canada in."
+"text": "Tell me in the comments, and tell me which country you're wa"
 },
 {
 "n": 3,
-"s": 28.39,
-"e": 29.15,
-"para": 2,
-"text": "To invade it."
+"s": 6.72,
+"e": 7.78,
+"para": 1,
+"text": "Remember the line."
 },
 {
-"n": 6,
-"s": 29.62,
-"e": 31.09,
-"para": 2,
-"text": "To buy it with free trade."
-},
-{
-"n": 5,
-"s": 31.56,
-"e": 33.02,
-"para": 2,
-"text": "To squeeze it with tariffs."
-},
-{
-"n": 24,
-"s": 33.93,
-"e": 42.7,
-"para": 3,
-"text": "And for two hundred and fifty years, whenever the question w"
-},
-{
-"n": 1,
-"s": 43.61,
-"e": 44.11,
-"para": 4,
-"text": "No."
+"n": 4,
+"s": 8.25,
+"e": 10.05,
+"para": 1,
+"text": "It explains almost everything."
 }
 ]
 }

@@ -30,6 +30,7 @@ if (mode === 'check') {
   console.log('missing assets:', info.missing.length ? info.missing.join(' ') : 'none');
   const long = info.tl.map((e, i) => [i, e]).filter(([i, e]) => e.d > 14 && !['sketch', 'map', 'chart'].includes(e.type)); console.log('long holds (>14s):', long.map(([i, e]) => `#${i} ${e.type} ${e.d.toFixed(1)}s "${e.at.slice(0, 40)}"`).join('\n  ') || 'none');
 }
+if (mode === 'timeline') fs.writeFileSync(path.join(OUT, 'timeline.json'), JSON.stringify(info.tl));
 if (mode === 'sheet') {
   const { execFileSync } = await import('child_process');
   const a = +(rest[0] || 0), b = +(rest[1] || info.tl.length); const tmp = fs.mkdtempSync(path.join(OUT, 'tmp'));
@@ -47,7 +48,7 @@ if (mode === 'video') {
   await Promise.all([...Array(nw)].map(async (_, w) => {
     const my = frames.slice(w * chunk, (w + 1) * chunk); if (!my.length) return; const p = w === 0 ? pg : await open();
     const part = path.join(OUT, `part_${w}.mp4`); parts[w] = part;
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', fps < 24 ? '24' : '18', '-pix_fmt', 'yuv420p', part], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', opt('crf') || (fps < 24 ? '24' : '18'), '-pix_fmt', 'yuv420p', part], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let k = 0; k < my.length; k++) { if (!ff.stdin.write(await grab(p, my[k], .88))) await new Promise(r => ff.stdin.once('drain', r)); if (w === 0 && k % 600 === 0) console.log(`worker0 ${k}/${my.length} ${((Date.now() - t0) / 1000).toFixed(0)}s`); }
     ff.stdin.end(); await new Promise(r => ff.on('close', r));
   }));
@@ -58,11 +59,11 @@ if (mode === 'video') {
   else { // voice + optional effects + optional music ducked under the voice; two-pass loudness to -14 LUFS for YouTube
     const a = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(OUT, 'parts.txt'), '-ss', String(from), '-i', aud];
     const F = 'aformat=sample_rates=48000:channel_layouts=stereo'; let n = 2, mix = ['[v]'];
-    let fc = `[1:a]${F}${mus ? ',asplit[v][sc]' : '[v]'}`;
-    if (sfx) { a.push('-ss', String(from), '-i', sfx); fc += `;[${n}:a]${F},volume=0.8[fx]`; mix.push('[fx]'); n++; }
+    const duck = sfx && opt('sfxvol'); let fc = `[1:a]${F}${mus && duck ? ',asplit=3[v][sc][sf]' : mus ? ',asplit[v][sc]' : duck ? ',asplit[v][sf]' : '[v]'}`;   // --sfxvol: effects at this level, and ducked while the narrator speaks
+    if (sfx) { a.push('-ss', String(from), '-i', sfx); fc += duck ? `;[${n}:a]${F},volume=${duck}[f0];[f0][sf]sidechaincompress=threshold=0.02:ratio=5:attack=4:release=260[fx]` : `;[${n}:a]${F},volume=0.8[fx]`; mix.push('[fx]'); n++; }
     if (mus) { a.push('-stream_loop', '-1', '-i', mus); fc += `;[${n}:a]${F},volume=${opt('musvol') || 0.32},equalizer=f=2400:width_type=o:width=1.2:g=-4[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md]`; mix.push('[md]'); n++; }
     fc += `;${mix.join('')}amix=inputs=${mix.length}:duration=first:normalize=0[mx]`;
-    const LN = 'I=-14:TP=-1.5:LRA=11';
+    const LN = `I=-14:TP=${opt('tp') || -1.5}:LRA=11`;
     const { spawnSync } = await import('child_process');
     const meas = spawnSync('ffmpeg', [...a.map(x => x === 'error' ? 'info' : x), '-filter_complex', fc + `;[mx]loudnorm=${LN}:print_format=json[out]`, '-map', '[out]', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1 << 28 }).stderr || '';
     let ln = `loudnorm=${LN}`;

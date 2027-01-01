@@ -3,207 +3,116 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 11,
-"s": 0.33,
-"e": 5.49,
-"para": 0,
-"text": "In August 1940, France had fallen, and Britain stood almost "
-},
-{
-"n": 28,
-"s": 5.96,
-"e": 19.27,
-"para": 0,
-"text": "In the American president's railway car, near the little tow"
-},
-{
-"n": 9,
-"s": 20.18,
-"e": 23.14,
-"para": 1,
-"text": "It was the moment the old enemies became allies."
-},
-{
-"n": 30,
-"s": 24.05,
-"e": 36.85,
-"para": 2,
-"text": "Two years later, American army engineers, more than ten thou"
-},
-{
-"n": 8,
-"s": 37.32,
-"e": 40.71,
-"para": 2,
-"text": "About seventeen hundred miles, in around eight months."
-},
-{
 "n": 26,
-"s": 41.62,
-"e": 53.27,
-"para": 3,
-"text": "And in 1942, the two armies created something they had never"
-},
-{
-"n": 9,
-"s": 53.74,
-"e": 56.95,
-"para": 3,
-"text": "A captured German diary called them the Black Devils."
-},
-{
-"n": 7,
-"s": 57.42,
-"e": 60.2,
-"para": 3,
-"text": "History knows them as the Devil's Brigade."
+"s": 0.33,
+"e": 11.33,
+"para": 0,
+"text": "The Auto Pact of January 1965 let cars and car parts cross t"
 },
 {
 "n": 6,
-"s": 61.11,
-"e": 63.06,
-"para": 4,
-"text": "After the war, the enemy changed."
+"s": 12.24,
+"e": 14.04,
+"para": 1,
+"text": "Remember the car in your driveway?"
+},
+{
+"n": 6,
+"s": 14.51,
+"e": 16.46,
+"para": 1,
+"text": "This is where that story begins."
 },
 {
 "n": 14,
-"s": 63.53,
-"e": 69.6,
-"para": 4,
-"text": "Soviet bombers could fly over the North Pole, straight acros"
+"s": 16.93,
+"e": 21.323,
+"para": 1,
+"text": "From here on, a North American car is built in two countries"
 },
 {
-"n": 14,
-"s": 70.07,
-"e": 76.87,
-"para": 4,
-"text": "So in 1957, the two countries merged their air defences into"
+"n": 6,
+"s": 22.233,
+"e": 24.093,
+"para": 2,
+"text": "But the friendship kept having fights."
+},
+{
+"n": 33,
+"s": 25.003,
+"e": 38.461,
+"para": 3,
+"text": "During the Vietnam War, somewhere between fifty thousand and"
 },
 {
 "n": 12,
-"s": 77.34,
-"e": 82.71,
+"s": 38.931,
+"e": 44.011,
+"para": 3,
+"text": "Prime Minister Pierre Trudeau said Canada should be \"a refug"
+},
+{
+"n": 16,
+"s": 44.921,
+"e": 52.241,
 "para": 4,
-"text": "An American commander in charge, a Canadian deputy, watching"
+"text": "In 1971, President Richard Nixon slapped a ten percent surch"
 },
 {
-"n": 3,
-"s": 83.62,
-"e": 84.71,
-"para": 5,
-"text": "It still exists."
-},
-{
-"n": 7,
-"s": 85.18,
-"e": 88.27,
-"para": 5,
-"text": "Every Christmas Eve, it famously tracks Santa."
-},
-{
-"n": 6,
-"s": 89.18,
-"e": 91.12,
-"para": 6,
-"text": "But being allies didn't mean agreeing."
-},
-{
-"n": 13,
-"s": 92.03,
-"e": 98.35,
-"para": 7,
-"text": "In 1959, Canada cancelled its own world-class fighter jet, t"
+"n": 5,
+"s": 52.711,
+"e": 54.481,
+"para": 4,
+"text": "Canada asked for an exemption."
 },
 {
 "n": 4,
-"s": 98.82,
-"e": 100.8,
-"para": 7,
-"text": "Many Canadians blamed America."
+"s": 54.951,
+"e": 55.981,
+"para": 4,
+"text": "It didn't get one."
 },
 {
-"n": 13,
-"s": 101.27,
-"e": 106.46,
-"para": 7,
-"text": "The Canadian Encyclopedia says that claim appears to be \"mor"
+"n": 15,
+"s": 56.891,
+"e": 61.721,
+"para": 5,
+"text": "And that year, on a White House tape, Nixon used a rude word"
 },
 {
-"n": 5,
-"s": 106.93,
-"e": 108.58,
-"para": 7,
-"text": "It was a Canadian decision."
-},
-{
-"n": 11,
-"s": 109.05,
-"e": 112.97,
-"para": 7,
-"text": "More than fourteen thousand people lost their jobs in a day."
-},
-{
-"n": 5,
-"s": 113.88,
-"e": 115.56,
-"para": 8,
-"text": "And then came nuclear weapons."
-},
-{
-"n": 20,
-"s": 116.03,
-"e": 124.97,
-"para": 8,
-"text": "Canada bought American Bomarc missiles, which were designed "
+"n": 17,
+"s": 62.191,
+"e": 68.151,
+"para": 5,
+"text": "Trudeau's reply, as he later told it, was that he'd been cal"
 },
 {
 "n": 10,
-"s": 125.44,
-"e": 129.66,
-"para": 8,
-"text": "The argument split the government, and in 1963 it fell."
+"s": 69.061,
+"e": 72.311,
+"para": 6,
+"text": "Then came the night that Americans still thank Canada for."
 },
 {
-"n": 21,
-"s": 130.57,
-"e": 141.92,
-"para": 9,
-"text": "In April 1965, Canada's prime minister, Lester Pearson, gave"
+"n": 17,
+"s": 73.221,
+"e": 82.071,
+"para": 7,
+"text": "In November 1979, revolutionaries in Iran seized the America"
 },
 {
-"n": 8,
-"s": 142.39,
-"e": 145.18,
-"para": 9,
-"text": "The next day he met President Lyndon Johnson."
+"n": 5,
+"s": 82.541,
+"e": 84.961,
+"para": 7,
+"text": "But six American diplomats escaped."
 },
 {
-"n": 3,
-"s": 146.09,
-"e": 147.03,
-"para": 10,
-"text": "Now, a story."
-},
-{
-"n": 29,
-"s": 147.5,
-"e": 157.49,
-"para": 10,
-"text": "Canadian accounts say Johnson grabbed Pearson by the lapel a"
-},
-{
-"n": 6,
-"s": 157.96,
-"e": 159.94,
-"para": 10,
-"text": "There's no American record of it."
-},
-{
-"n": 11,
-"s": 160.41,
-"e": 163.82,
-"para": 10,
-"text": "But it's one of the most told stories in Canadian politics."
+"n": 18,
+"s": 85.431,
+"e": 92.101,
+"para": 7,
+"text": "For almost three months, they hid in the homes of two Canadi"
 }
 ]
 }

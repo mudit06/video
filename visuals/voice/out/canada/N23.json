@@ -3,270 +3,67 @@
 "voice": "am_michael",
 "sentences": [
 {
-"n": 20,
+"n": 7,
 "s": 0.33,
-"e": 9.36,
+"e": 2.2,
 "para": 0,
-"text": "In 2018, the United States put tariffs on Canadian steel and"
+"text": "But look at what happened in between."
 },
 {
-"n": 10,
-"s": 9.83,
-"e": 15.2,
+"n": 5,
+"s": 2.67,
+"e": 4.24,
 "para": 0,
-"text": "Canada's prime minister called the national-security reasoni"
+"text": "The warships left the lakes."
+},
+{
+"n": 7,
+"s": 4.71,
+"e": 6.62,
+"para": 0,
+"text": "The pig war ended without a shot."
+},
+{
+"n": 7,
+"s": 7.09,
+"e": 9.06,
+"para": 0,
+"text": "The two armies fought side by side."
 },
 {
 "n": 13,
-"s": 15.67,
-"e": 21.34,
+"s": 9.53,
+"e": 13.62,
 "para": 0,
-"text": "Canada hit back on sixteen point six billion Canadian dollar"
+"text": "A town of under ten thousand fed six and a half thousand str"
 },
 {
-"n": 23,
-"s": 22.25,
-"e": 31.46,
+"n": 17,
+"s": 14.09,
+"e": 19.36,
+"para": 0,
+"text": "And some car parts now cross a border seven or eight times b"
+},
+{
+"n": 20,
+"s": 20.27,
+"e": 26.64,
 "para": 1,
-"text": "The tariffs came off in 2019, and NAFTA was rewritten as a n"
-},
-{
-"n": 6,
-"s": 32.37,
-"e": 34.15,
-"para": 2,
-"text": "Then came the second Trump term."
-},
-{
-"n": 25,
-"s": 35.06,
-"e": 47.62,
-"para": 3,
-"text": "In December 2024 and January 2025, the incoming American pre"
-},
-{
-"n": 12,
-"s": 48.09,
-"e": 52.76,
-"para": 3,
-"text": "Asked if he would use military force, he said no, \"economic "
-},
-{
-"n": 20,
-"s": 53.67,
-"e": 63.53,
-"para": 4,
-"text": "In 2025, America put tariffs on Canadian goods, first citing"
-},
-{
-"n": 7,
-"s": 64.0,
-"e": 66.13,
-"para": 4,
-"text": "Canada answered with tariffs of its own."
-},
-{
-"n": 5,
-"s": 67.04,
-"e": 68.76,
-"para": 5,
-"text": "And Canadians did something new."
-},
-{
-"n": 4,
-"s": 69.23,
-"e": 70.76,
-"para": 5,
-"text": "They stopped buying American."
-},
-{
-"n": 7,
-"s": 71.23,
-"e": 74.43,
-"para": 5,
-"text": "Provinces pulled American alcohol off their shelves."
-},
-{
-"n": 14,
-"s": 74.9,
-"e": 80.37,
-"para": 5,
-"text": "Canadian return trips to the United States fell by about a q"
-},
-{
-"n": 20,
-"s": 81.28,
-"e": 89.73,
-"para": 6,
-"text": "In April 2025, Canada held an election dominated by one ques"
-},
-{
-"n": 12,
-"s": 90.2,
-"e": 94.56,
-"para": 6,
-"text": "Mark Carney won, and said of any American takeover: \"That wi"
-},
-{
-"n": 2,
-"s": 95.03,
-"e": 95.88,
-"para": 6,
-"text": "ever happen.\""
-},
-{
-"n": 5,
-"s": 96.79,
-"e": 99.36,
-"para": 7,
-"text": "In 2026, the dispute deepened."
-},
-{
-"n": 19,
-"s": 99.83,
-"e": 108.72,
-"para": 7,
-"text": "In February, America's Supreme Court struck down the fentany"
-},
-{
-"n": 16,
-"s": 109.63,
-"e": 116.0,
-"para": 8,
-"text": "In July, at the first big review of the USMCA deal, America "
-},
-{
-"n": 12,
-"s": 116.47,
-"e": 120.44,
-"para": 8,
-"text": "The deal stays in force, but now faces a review every year."
-},
-{
-"n": 38,
-"s": 121.35,
-"e": 138.17,
-"para": 9,
-"text": "The same month, America used a law from 1930, Section 338 of"
-},
-{
-"n": 13,
-"s": 138.64,
-"e": 143.0,
-"para": 9,
-"text": "They started on the twenty-second of August, the day after t"
-},
-{
-"n": 8,
-"s": 143.91,
-"e": 146.79,
-"para": 10,
-"text": "That's the same 1930 law as Smoot\u2013Hawley."
-},
-{
-"n": 11,
-"s": 147.7,
-"e": 151.59,
-"para": 11,
-"text": "Canada's prime minister said, \"You're at war when you get at"
-},
-{
-"n": 13,
-"s": 152.06,
-"e": 157.73,
-"para": 11,
-"text": "Canada put tariffs on around twenty-seven billion Canadian d"
-},
-{
-"n": 10,
-"s": 158.2,
-"e": 163.08,
-"para": 11,
-"text": "America banned some Canadian dairy, some motorcycles and mos"
-},
-{
-"n": 29,
-"s": 163.99,
-"e": 175.01,
-"para": 12,
-"text": "And now, the order signed on New Year's Eve: thirty-five per"
-},
-{
-"n": 3,
-"s": 175.92,
-"e": 176.93,
-"para": 13,
-"text": "So who's right?"
+"text": "The two countries are so tangled together that a fight betwe"
 },
 {
 "n": 9,
-"s": 177.4,
-"e": 180.57,
-"para": 13,
-"text": "Here are both cases, as each government makes them."
+"s": 27.55,
+"e": 31.35,
+"para": 2,
+"text": "Will America and Canada make a deal in 2027?"
 },
 {
-"n": 3,
-"s": 181.48,
-"e": 182.65,
-"para": 14,
-"text": "The American case."
-},
-{
-"n": 12,
-"s": 183.12,
-"e": 187.011,
-"para": 14,
-"text": "The United States says Canada has been \"ripping us off for y"
-},
-{
-"n": 56,
-"s": 187.481,
-"e": 210.931,
-"para": 14,
-"text": "It points to a goods trade deficit with Canada, forty-eight "
-},
-{
-"n": 12,
-"s": 211.401,
-"e": 215.431,
-"para": 14,
-"text": "And it says trade in cars is a matter of national security."
-},
-{
-"n": 2,
-"s": 216.341,
-"e": 217.301,
-"para": 15,
-"text": "Canada's case."
-},
-{
-"n": 25,
-"s": 217.771,
-"e": 226.511,
-"para": 15,
-"text": "Canada says it is not a source of fentanyl, and points to Am"
-},
-{
-"n": 18,
-"s": 226.981,
-"e": 234.821,
-"para": 15,
-"text": "It says America also runs a surplus in services trade with C"
-},
-{
-"n": 12,
-"s": 235.291,
-"e": 239.881,
-"para": 15,
-"text": "It says these tariffs break the deal America itself signed i"
-},
-{
-"n": 21,
-"s": 240.351,
-"e": 248.131,
-"para": 15,
-"text": "And it says no country can trust a trade partner whose, in i"
+"n": 6,
+"s": 31.82,
+"e": 33.45,
+"para": 2,
+"text": "Yes, no, or not this year?"
 }
 ]
 }

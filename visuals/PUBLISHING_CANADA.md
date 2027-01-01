@@ -1,7 +1,7 @@
 # Publishing pack: America vs CANADA (video 6)
 
 Script: `08_VOICEOVER_CANADA.md` (v2, fact-checked). Fact check: `CANADA_FACT_CHECK.md`. Visual plan: `VISUAL_AND_AUDIO_PLAN_CANADA.md`.
-Runtime: **30:34** (rendered 1 January 2027). The chapter times below are the real ones, from `archive/out/final/canada_CHAPTERS.txt`. Ready-to-paste text with all credits: `archive/out/final/canada_YOUTUBE.txt`.
+Runtime: **31:40** (rendered 1 January 2027). The chapter times below are the real ones, from `archive/out/final/canada_CHAPTERS.txt`. Ready-to-paste text with all credits: `archive/out/final/canada_YOUTUBE.txt`.
 
 Altered or synthetic content: **No**, as for the first five films (TTS narration of our own script; sketches labelled "dramatised" with invented characters; no real person is shown saying anything they didn't say).
 
@@ -32,16 +32,16 @@ Chapter 9 shows what each government says, with equal room for both. Facts are a
 
 CHAPTERS
 0:00 The Longest Border on Earth
-2:28 The Fourteenth Colony (1775)
-4:33 A Mere Matter of Marching: the War of 1812
-8:11 The Pig War: Drawing the Line (1817–1872)
-10:37 Why Canada Became a Country (1854–1871)
-12:35 The Flag Over the North Pole (1891–1911)
-14:47 The Secret Invasion Plans (1921–1935)
-17:38 Allies (1940–1965)
-20:33 The Friends Who Argue (1965–2016)
-24:35 The Fifty-First State (2018–2027)
-29:08 Remember the Line
+2:35 The Fourteenth Colony (1775)
+4:45 A Mere Matter of Marching: the War of 1812
+8:37 The Pig War: Drawing the Line (1817–1872)
+11:11 Why Canada Became a Country (1854–1871)
+13:14 The Flag Over the North Pole (1891–1911)
+15:34 The Secret Invasion Plans (1921–1935)
+18:30 Allies (1940–1965)
+21:25 The Friends Who Argue (1965–2016)
+25:36 The Fifty-First State (2018–2027)
+30:08 Remember the Line
 
 SOURCES
 Trade and tariffs 2018–2027: White House fact sheets (20 Jul 2026; 31 Dec 2026); Office of the Prime Minister of Canada (31 Dec 2026); USTR, Canada country page (2025 trade data); Statistics Canada (travel, 23 Feb 2026; exports, 19 Feb 2026); US Energy Information Administration; International Boundary Commission; Global Affairs Canada; Blakes and Covington tariff timelines; White & Case on the USMCA joint review (Jul 2026).
@@ -69,10 +69,10 @@ No music under the Shorts (keeps the full revenue share). Link each to the long 
 
 | # | Span in the film | First line | On-screen text (first 2 s) | Ends on |
 |---|---|---|---|---|
-| ★ S1 | War Plan Red + Defence Scheme No. 1, starts 14:47 (the question card is at 15:01), ends 16:22; trim to ~55 s | "In 1921, Canada drew up a secret plan to invade the United States. America had one too." | BOTH HAD A PLAN | "even best friends, once, kept a plan in the drawer." |
-| S2 | The Pig War, 9:32–10:32 | "Britain and America nearly went to war over a pig." | 461 SOLDIERS. 1 PIG. | "the only casualty was a pig." |
-| S3 | Burning of Washington + question card, 5:54–6:54 | "Who burned the White House in 1814? Most people get this wrong." | WHO BURNED IT? | "York was part of the reason the White House burned." |
-| S4 | Gander on 9/11, 23:20–23:52 | "On September 11th, thirty-eight planes landed in a Canadian town of under ten thousand people." | 38 PLANES | "Their story became a Broadway musical." |
+| ★ S1 | War Plan Red + Defence Scheme No. 1, starts 15:34 (the question card is at 15:48), ends 17:14; trim to ~55 s | "In 1921, Canada drew up a secret plan to invade the United States. America had one too." | BOTH HAD A PLAN | "even best friends, once, kept a plan in the drawer." |
+| S2 | The Pig War, 9:58–11:00 | "Britain and America nearly went to war over a pig." | 461 SOLDIERS. 1 PIG. | "the only casualty was a pig." |
+| S3 | Burning of Washington + question card, 6:09–7:16 | "Who burned the White House in 1814? Most people get this wrong." | WHO BURNED IT? | "York was part of the reason the White House burned." |
+| S4 | Gander on 9/11, 24:33–24:51 | "On September 11th, thirty-eight planes landed in a Canadian town of under ten thousand people." | 38 PLANES | "Their story became a Broadway musical." |
 
 ## 4. Ad suitability note
 
